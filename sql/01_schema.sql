@@ -1,4 +1,4 @@
--- 02_modelar.sql
+-- 01_schema.sql: cria as tabelas do projeto (roda sozinho na 1ª subida do Docker)
 DROP TABLE IF EXISTS series;
 DROP TABLE IF EXISTS treinos;
 DROP TABLE IF EXISTS exercicios;

@@ -15,28 +15,26 @@ Quero **aprender enquanto o projeto evolui**: explique o que fizer e por quê, e
 - Remoto: https://github.com/matheusramos20/fitbase-analise
 - Branch de trabalho: `analise-semanal` (10 commits). A `main` está desatualizada (só o commit inicial).
 - Parte 1, meus treinos em PostgreSQL:
-  - `assets/workouts.csv` → `03_popular.py` → tabelas `exercicios`, `treinos`, `series` (`02_modelar.sql`)
-  - `03_queries.sql`, `04_queryanalise.sql` e `04_analise.ipynb`: JOINs, subqueries, CTEs, ROW_NUMBER, RANK × DENSE_RANK,
-    LAG + COALESCE, LEAD, NTILE, CASE, gráficos com seaborn/matplotlib
+  - `data/workouts.csv` → `python -m src.carregar_dados` → tabelas `exercicios`, `treinos`, `series` (`sql/01_schema.sql`)
+  - `sql/02_consultas_basicas.sql`, `sql/03_consultas_analiticas.sql` e `notebooks/02_analise_treinos_sql.ipynb`: JOINs,
+    subqueries, CTEs, ROW_NUMBER, RANK × DENSE_RANK, LAG + COALESCE, LEAD, NTILE, CASE, gráficos com seaborn/matplotlib
+  - `notebooks/01_exploracao_treinos.ipynb`: exploração inicial do CSV com pandas
 - Parte 2, dataset público de academia:
-  - `data/gym_members_exercise_tracking.csv` e `05_wrangling_gym.ipynb` (Dias 8 a 12): outliers (IQR), correlações
+  - `data/gym_members_exercise_tracking.csv` e `notebooks/03_wrangling_gym.ipynb` (Dias 8 a 12): outliers (IQR), correlações
     (duração × calorias ≈ 0,91), análise por tipo de treino, experiência e gordura corporal
-- `.env` usa as variáveis `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT`, `DB_NAME` (o 04 já lê via python-dotenv).
+- `.env` usa as variáveis `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT`, `DB_NAME`, lidas por `src/db.py`
+  (`get_connection()` / `get_engine()`). Os notebooks importam de `src` com `sys.path.append('..')`.
+- Banco do projeto: `docker compose up -d` sobe o PostgreSQL 16 na porta **5433** (o PostgreSQL 18 local do Windows usa a 5432).
 
-## Problemas encontrados
+## Problemas ainda abertos
 
-1. `03_popular.py` ainda tem a senha escrita no código (`fitbase123`) e faz `commit()` por tabela (carga pode ficar pela metade).
-2. Rodar `03_popular.py` duas vezes duplica as séries (falta UNIQUE em `series`).
-3. Não existem `.env.example` nem `requirements.txt`, apesar de o README citá-los. README muito curto.
-4. Numeração confusa (dois arquivos `03_`), `01_explorar.py` é só um esboço, `04_analise.ipynb` tem uma célula `%pip install seaborn`.
-5. `grupo_muscular` mistura categorias (Pernas × Quadriceps × Isquiotibiais), o que distorce o volume por grupo.
-6. Em `01_explorar.ipynb`: `value_counts` sem parênteses e um SettingWithCopyWarning (falta `.copy()`).
+1. A senha antiga (`fitbase123`) ficou no histórico do Git. Decisão: trocar a senha do `fituser` em vez de reescrever o histórico.
+2. Falta UNIQUE em `series` (hoje o `carregar_dados.py` só se recusa a carregar se já houver dados). Fase 2.
+3. `grupo_muscular` mistura categorias (Pernas × Quadriceps × Isquiotibiais), o que distorce o volume por grupo. Fase 2.
 
 ## Plano
 
-**Antes de tudo:** commitar e dar push no trabalho pendente (Dias 11 e 12 e a pasta `data/`).
-
-**Fase 1, organização (próxima):**
+**Fase 1, organização (feita em 16/12/2026, aguardando revisão e commit):**
 - Pastas: `data/`, `sql/`, `src/`, `notebooks/`, `assets/`
 - `src/db.py` lendo o `.env` (manter os nomes `DB_*`), com `get_connection()` e `get_engine()`
 - `src/carregar_dados.py` no lugar de `03_popular.py`: sem senha, transação única com rollback, trava contra duplicação
