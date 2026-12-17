@@ -1,4 +1,7 @@
-"""Carrega data/workouts.csv nas tabelas exercicios, treinos e series.
+"""Carrega data/workouts.csv e data/workouts_app.csv nas tabelas exercicios, treinos e series.
+
+workouts.csv     -> treinos registrados à mão
+workouts_app.csv -> treinos do app, já convertidos por src/converter_app.py
 
 Uso (a partir da raiz do projeto):
     python -m src.carregar_dados               # insere o que é novo, atualiza o que mudou
@@ -16,7 +19,10 @@ import pandas as pd
 
 from src.db import RAIZ_PROJETO, get_connection
 
-CAMINHO_CSV = RAIZ_PROJETO / "data" / "workouts.csv"
+CAMINHOS_CSV = [
+    RAIZ_PROJETO / "data" / "workouts.csv",
+    RAIZ_PROJETO / "data" / "workouts_app.csv",
+]
 
 # O CSV original não é alterado (dado bruto não se edita): a padronização
 # acontece aqui, na etapa de transformação. Músculos específicos viram o
@@ -63,9 +69,16 @@ SQL_SERIE = """
 
 
 def ler_csv() -> pd.DataFrame:
-    """Lê e limpa o CSV."""
-    df = pd.read_csv(CAMINHO_CSV)
+    """Lê os CSVs que existirem, junta e limpa."""
+    partes = [pd.read_csv(c).assign(arquivo=c.name) for c in CAMINHOS_CSV if c.exists()]
+    df = pd.concat(partes, ignore_index=True)
     df["data"] = pd.to_datetime(df["data"]).dt.date
+
+    # Um treino por dia: o mesmo dia em dois arquivos misturaria treinos diferentes
+    dias_repetidos = df.groupby("data")["arquivo"].nunique()
+    if (dias_repetidos > 1).any():
+        raise ValueError(f"Dias presentes em mais de um CSV: {list(dias_repetidos[dias_repetidos > 1].index)}")
+
     df["observacao"] = df["observacao"].fillna("")
     df["exercicio"] = df["exercicio"].str.strip().str.title()
     df["grupo_muscular"] = df["grupo_muscular"].str.strip().replace(GRUPOS_PADRONIZADOS)
@@ -134,8 +147,13 @@ def main() -> int:
     )
     args = parser.parse_args()
 
-    df = ler_csv()
-    print(f"CSV lido: {len(df)} linhas de {CAMINHO_CSV.name}")
+    try:
+        df = ler_csv()
+    except ValueError as erro:
+        print(f"ERRO: nada foi carregado.\n{erro}")
+        return 2
+    for arquivo, n in df["arquivo"].value_counts(sort=False).items():
+        print(f"CSV lido: {n} linhas de {arquivo}")
 
     conn = get_connection()
     try:

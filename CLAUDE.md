@@ -26,6 +26,14 @@ Quero **aprender enquanto o projeto evolui**: explique o que fizer e por quê, e
   - `notebooks/04_desempenho_indices.ipynb`: EXPLAIN ANALYZE com 1 milhão de linhas num schema `benchmark` temporário
     (índice em exercicio_id: 27x mais rápido)
   - Grupos padronizados na carga (`GRUPOS_PADRONIZADOS`): Quadriceps e Isquiotibiais → Pernas. O CSV bruto não é editado.
+  - **Duas fontes de treinos (17/12/2026, branch `dados-app`):** `data/workouts.csv` (registro manual, 16 treinos, jan–fev/2026)
+    e `data/workouts_app.csv` (130 treinos de dez/2025 a set/2026, gerado por `python -m src.converter_app` a partir de
+    `data/brutos/treinos_app.csv`, que fica fora do Git por ter horários). Total no banco: 146 treinos, 54 exercícios, 2.134 séries.
+  - Decisões do Matheus: nos dias que existem nas duas fontes, vale o registro manual; os dados do app são convertidos para o
+    formato do workouts.csv (sem aquecimento, sem séries de 0 reps, séries renumeradas, nome do treino em `observacao`).
+  - `data/mapa_exercicios_app.csv` traduz os exercícios do app. Os 7 que têm nome igual ao registro manual ganharam o
+    equipamento no nome (ex.: "Extensora (Máquina)") porque as cargas não são comparáveis entre as fontes.
+  - Grupos: Peito, Costas, Pernas, Ombro, Braços, Abdômen.
 - Parte 2, dataset público de academia:
   - `data/gym_members_exercise_tracking.csv` e `notebooks/03_wrangling_gym.ipynb` (Dias 8 a 12): outliers (IQR), correlações
     (duração × calorias ≈ 0,91), análise por tipo de treino, experiência e gordura corporal
@@ -40,6 +48,13 @@ Quero **aprender enquanto o projeto evolui**: explique o que fizer e por quê, e
 ## Problemas ainda abertos
 
 1. Testes dos notebooks: o `.venv` não tem nbconvert/nbclient; os notebooks foram executados por um ambiente temporário.
+2. Soma dos dois lados (confirmado pelo Matheus para halteres e máquinas articuladas): `src/converter_app.py` divide por 2
+   as séries a partir de `soma_desde` com peso acima de `soma_acima_kg` (colunas do mapa). Supino Inclinado (Halteres) 40 kg,
+   Rosca Martelo 30, Remada Alta (Halteres) 18 (desde 06/04/2026); Puxada Frente (Máquina) 50 (desde 15/04/2026);
+   Remada Articulada 60 (desde 11/12/2025). 242 séries no total. Padrão do projeto: peso por halter / por lado.
+   Rosca Martelo resolvida (Matheus, 17/12/2026): desde abril alternava halter de 16 kg e máquina (registrada como
+   soma ~50 kg), com o mesmo nome no app. A coluna `exercicio_soma` do mapa manda as séries da soma para
+   "Rosca Martelo (Máquina)"; as demais ficam em "Rosca Martelo (Halteres)". Sessão mista = erro na conversão.
 
 ## Plano
 

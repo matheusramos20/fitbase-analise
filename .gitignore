@@ -3,3 +3,7 @@
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Exportações brutas do app de treino: têm o horário de cada sessão (rotina pessoal).
+# Vai para o Git só a versão convertida (data/workouts_app.csv), sem horários.
+data/brutos/

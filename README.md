@@ -9,8 +9,15 @@ Análise de dados de treinos de academia em duas partes: **meus próprios treino
 
 ## Parte 1: meus treinos em PostgreSQL
 
-Registrei 16 treinos (jan–fev/2026): 12 exercícios e 114 séries com repetições e carga. O CSV vira um banco
-relacional normalizado, e as análises são feitas em SQL.
+**146 treinos em 9 meses** (dez/2025 a set/2026): 54 exercícios e 2.134 séries com repetições e carga, vindos de
+duas fontes:
+
+| Fonte | Arquivo | Treinos | Séries |
+|---|---|---|---|
+| Registro manual (jan–fev/2026) | `data/workouts.csv` | 16 | 114 |
+| App de treino, exportado e convertido | `data/workouts_app.csv` | 130 | 2.020 |
+
+Os dois CSVs viram um banco relacional normalizado, e as análises são feitas em SQL.
 
 **Perguntas de negócio**
 - Quais exercícios e grupos musculares concentram mais volume (carga × repetições)?
@@ -22,11 +29,43 @@ relacional normalizado, e as análises são feitas em SQL.
 `ROW_NUMBER`, `RANK` × `DENSE_RANK`, `LAG` + `COALESCE`, `LEAD` e `NTILE`.
 
 **Resultados**
-- **Progressão de carga:** Leg Press e Supino Reto têm tendência clara de subida.
-- **Desequilíbrio de volume:** "Pernas" concentra **mais que o dobro** do volume de "Peito" e de "Costas"
-  (45.195 × 20.939 × 19.834 kg·reps).
-- **Volume é puxado pela carga:** a correlação entre peso e volume da série é de 0,95. Entre peso e repetições
-  ela é negativa, mas fraca (−0,27).
+- **Frequência:** cerca de 16 treinos por mês (dez/2025 a ago/2026), com 66 minutos e 15 séries de trabalho por
+  sessão, em média.
+- **Progressão de carga em 9 meses** (carga máxima, primeira × última sessão): Supino Inclinado com halteres +46%
+  (24 → 35 kg por halter), Leg Press +25% (160 → 200 kg), Adutora +24%, Crucifixo na máquina +21%, Puxada Frente
+  na máquina +18% (35 → 41,25 kg por lado), Agachamento Hack +17% (120 → 140 kg), Extensora +17%.
+- **Desequilíbrio de volume:** "Pernas" concentra 3 vezes o volume de "Costas", e mais de 4 vezes o de "Peito"
+  (516,6 mil × 165,1 mil × 120,8 mil kg·reps). Isso acontece em parte porque os exercícios de perna usam cargas
+  maiores.
+
+**Correção da soma dos dois lados**
+
+Em alguns exercícios com halteres e máquinas articuladas (carregadas por lado), parte das séries foi registrada
+como **soma dos dois lados** (60 kg = 2 × 30 kg). Na transição, a mesma sessão chegou a ter as duas formas: no
+Supino Inclinado, série 1 com 60 kg e séries 2 e 3 com 30 e 35,5 kg. Por isso a correção olha o valor de cada
+série, e não só a data. Para cada exercício afetado, o mapa tem um limite (`soma_acima_kg`) e uma data de início
+(`soma_desde`). As séries a partir dessa data e acima do limite são divididas por 2. Tudo fica no padrão
+**"peso por halter / por lado"**:
+
+| Exercício | Limite | Desde | Séries corrigidas | Exemplo |
+|---|---|---|---|---|
+| Supino Inclinado (Halteres) | 40 kg | 06/04/2026 | 27 | 70 → 35 kg |
+| Rosca Martelo → (Máquina) | 30 kg | 06/04/2026 | 56 | 50 → 25 kg |
+| Remada Alta (Halteres) | 18 kg | 06/04/2026 | 23 | 24 → 12 kg |
+| Puxada Frente (Máquina) | 50 kg | 15/04/2026 | 56 | 82 → 41 kg |
+| Remada Articulada | 60 kg | 11/12/2025 (desde o início) | 80 | 100 → 50 kg |
+
+**Rosca Martelo: dois equipamentos com o mesmo nome no app.** A partir de abril, a Rosca Martelo foi feita às
+vezes com halteres de 16 kg e às vezes na máquina, sempre registrada no app como "Hammer Curl (Dumbbell)". As
+sessões na máquina foram registradas como soma (34–55 kg). Nenhuma sessão mistura os dois tipos, então a série
+que cai na regra da soma vai para outro exercício, indicado na coluna `exercicio_soma` do mapa:
+**Rosca Martelo (Halteres)** (73 séries, 14 → 16 kg) e **Rosca Martelo (Máquina)** (56 séries, 17–27,5 kg por
+lado). Se uma sessão misturar os dois tipos, a conversão para com erro.
+
+**Limitações dos dados**
+- As cargas do registro manual e do app não são comparáveis nos mesmos exercícios (a Extensora tem ~58 kg num e
+  ~117 kg no outro, provavelmente máquinas diferentes). Por isso os exercícios do app levam o equipamento no nome
+  e têm histórico separado.
 
 ![Análise dos treinos](assets/analise_treinos.png)
 
@@ -58,7 +97,9 @@ colunas próprias e removidos numa cópia `gym_clean`), e criação de métricas
 
 ```mermaid
 flowchart LR
+    X[Exportação do app<br/>data/brutos/] -->|src/converter_app.py<br/>+ mapa_exercicios_app.csv| Y[data/workouts_app.csv]
     A[data/workouts.csv] -->|src/carregar_dados.py| B[(PostgreSQL 16<br/>Docker)]
+    Y -->|src/carregar_dados.py| B
     S[sql/schema/<br/>tabelas · índices · views] -->|1ª subida do container| B
     B -->|src/db.py · SQLAlchemy| C[notebooks/02_analise_treinos_sql]
     B --> H[notebooks/04_desempenho_indices]
@@ -112,6 +153,20 @@ erDiagram
     consultas existentes seguem funcionando sem nenhum JOIN a mais.
   - `ON UPDATE CASCADE`: renomear um grupo atualiza todos os exercícios dele.
   - `ON DELETE RESTRICT`: não dá para apagar um grupo em uso.
+- **Conversão da exportação do app (`src/converter_app.py`):** o arquivo do app tem outro formato (nomes em
+  inglês, datas como "1 de set. de 2026, 10:30", séries de aquecimento). O conversor o transforma no formato de
+  `workouts.csv` e informa quantas linhas cada regra removeu:
+  - Sessões com menos de 10 minutos (registro iniciado e abandonado) saem.
+  - Dias que já existem no registro manual saem: o registro original prevalece.
+  - Aquecimento e séries com 0 repetições saem, porque o registro manual só tem séries de trabalho.
+  - Peso 0 só fica nos abdominais (peso do corpo). Cardio sai.
+  - Séries registradas como soma dos dois lados voltam para peso por halter / por lado (ver "Correção da soma
+    dos dois lados").
+  - As séries são renumeradas 1, 2, 3...
+  - Os nomes são traduzidos por `data/mapa_exercicios_app.csv`, uma tabela editável. Um exercício novo fora do
+    mapa interrompe a conversão, em vez de entrar com o nome errado.
+  - A exportação bruta fica em `data/brutos/`, **fora do Git**, porque tem o horário de cada treino. Só a versão
+    convertida, sem horários, é versionada.
 - **Padronização na carga, não no CSV:** "Quadriceps" e "Isquiotibiais" viram "Pernas" dentro de
   `src/carregar_dados.py`. O dado bruto (`data/workouts.csv`) não é editado: a correção fica na etapa de
   transformação, onde é visível e reproduzível.
@@ -149,12 +204,17 @@ dashboards:
 
 | Cenário | Leitura | Tempo (mediana) |
 |---|---|---|
-| Banco real (114 séries), busca por exercício | Seq Scan | 0,04 ms |
+| Banco real com 114 séries (1 página), busca por exercício | Seq Scan | 0,04 ms |
+| Banco real com 2.134 séries (16 páginas), mesma busca | Bitmap Index Scan | 0,03 ms |
 | 1 milhão de séries, busca por `treino_id` (índice composto) | Index Scan | 0,03 ms |
-| 1 milhão de séries, busca por `exercicio_id` **sem** índice | Parallel Seq Scan | 40,8 ms |
-| 1 milhão de séries, busca por `exercicio_id` **com** índice | Bitmap Index Scan | 1,5 ms (**27x mais rápido**) |
+| 1 milhão de séries, busca por `exercicio_id` **sem** índice | Parallel Seq Scan | 61 ms |
+| 1 milhão de séries, busca por `exercicio_id` **com** índice | Bitmap Index Scan | 1,5 ms (**~40x mais rápido**) |
+| 1 milhão de séries, consulta que traz 90% das linhas, **com** índice | Parallel Seq Scan | 244 ms |
 
-- Com 114 linhas o planejador **ignora** o índice, e está certo: a tabela inteira cabe numa página de 8 KB.
+- O planejador decide pelo custo. Com 114 séries numa página de 8 KB, ele **ignorava** o índice, e estava certo.
+  Depois dos dados do app, a mesma busca passou a usar o índice.
+- Se a consulta traz quase todas as linhas (baixa seletividade), o índice é ignorado mesmo numa tabela grande.
+- O ganho exato varia entre execuções (entre 27x e 40x nas rodadas feitas), por isso o notebook usa a mediana.
 - O índice tem custo: em 1 milhão de linhas, o índice do UNIQUE ocupa 30 MB, mais da metade da tabela (58 MB).
   Por isso só existem os índices que as consultas usam.
 
@@ -179,6 +239,9 @@ docker compose up -d
 # 4. Carga dos dados (pode rodar de novo quando quiser: só o que mudou é gravado)
 python -m src.carregar_dados      # use --recarregar para apagar e carregar do zero
 
+# Opcional: nova exportação do app? Salve em data/brutos/treinos_app.csv e converta antes da carga
+python -m src.converter_app
+
 # 5. Abra os notebooks em notebooks/ (VS Code ou Jupyter) e rode de cima para baixo
 ```
 
@@ -186,7 +249,12 @@ python -m src.carregar_dados      # use --recarregar para apagar e carregar do z
 
 ```
 fitbase-analise/
-├── data/                  # CSVs de entrada (treinos e dataset público)
+├── data/
+│   ├── workouts.csv               # treinos registrados à mão
+│   ├── workouts_app.csv           # treinos do app, já convertidos
+│   ├── mapa_exercicios_app.csv    # tradução dos exercícios do app (editável)
+│   ├── gym_members_exercise_tracking.csv  # dataset público (Parte 2)
+│   └── brutos/                    # exportações do app (fora do Git)
 ├── sql/
 │   ├── schema/                    # roda sozinho na criação do banco (Docker), em ordem
 │   │   ├── 01_tabelas.sql         # tabelas, FKs, CHECKs, UNIQUEs
@@ -197,6 +265,7 @@ fitbase-analise/
 │       └── 02_analiticas.sql      # CTEs e funções de janela
 ├── src/
 │   ├── db.py                      # conexão (lê o .env)
+│   ├── converter_app.py           # exportação do app → formato do workouts.csv
 │   └── carregar_dados.py          # CSV → PostgreSQL: upsert idempotente em transação única
 ├── notebooks/
 │   ├── 01_exploracao_treinos.ipynb

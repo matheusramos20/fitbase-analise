@@ -14,7 +14,7 @@ CREATE TABLE grupos_musculares (
 );
 
 INSERT INTO grupos_musculares (nome) VALUES
-  ('Peito'), ('Costas'), ('Pernas'), ('Ombro');
+  ('Peito'), ('Costas'), ('Pernas'), ('Ombro'), ('Braços'), ('Abdômen');
 
 CREATE TABLE exercicios (
   id             SERIAL PRIMARY KEY,
