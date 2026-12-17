@@ -2,6 +2,8 @@
 # Subir:   docker compose up -d
 # Parar:   docker compose down        (os dados ficam no volume)
 # Zerar:   docker compose down -v     (apaga o volume; o schema roda de novo na próxima subida)
+#          Obs.: no Docker Compose 2.0.0-beta o -v é ignorado. Nesse caso:
+#          docker compose down  e depois  docker volume rm fitbase-project_fitbase_dados
 #
 # Usuário, senha e banco vêm do .env (o Compose lê o .env da raiz automaticamente).
 
@@ -18,8 +20,9 @@ services:
       - "${DB_PORT:-5433}:5432"
     volumes:
       - fitbase_dados:/var/lib/postgresql/data
-      # Arquivos nesta pasta rodam só na 1ª subida (volume vazio): cria as tabelas.
-      - ./sql/01_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      # Os .sql desta pasta rodam em ordem alfabética só na 1ª subida (volume vazio):
+      # 01_tabelas.sql, 02_indices.sql, 03_views.sql
+      - ./sql/schema:/docker-entrypoint-initdb.d:ro
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ${DB_USER} -d ${DB_NAME}"]
       interval: 5s
