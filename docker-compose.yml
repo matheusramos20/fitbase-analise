@@ -1,0 +1,30 @@
+# PostgreSQL 16 do projeto.
+# Subir:   docker compose up -d
+# Parar:   docker compose down        (os dados ficam no volume)
+# Zerar:   docker compose down -v     (apaga o volume; o schema roda de novo na próxima subida)
+#
+# Usuário, senha e banco vêm do .env (o Compose lê o .env da raiz automaticamente).
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: fitbase-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_NAME}
+    ports:
+      - "${DB_PORT:-5433}:5432"
+    volumes:
+      - fitbase_dados:/var/lib/postgresql/data
+      # Arquivos nesta pasta rodam só na 1ª subida (volume vazio): cria as tabelas.
+      - ./sql/01_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER} -d ${DB_NAME}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  fitbase_dados:
