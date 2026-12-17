@@ -23,7 +23,8 @@ relacional normalizado, e as análises são feitas em SQL.
 
 **Resultados**
 - **Progressão de carga:** Leg Press e Supino Reto têm tendência clara de subida.
-- **Desequilíbrio de volume:** "Pernas" concentra quase o dobro do volume de "Peito" e de "Costas".
+- **Desequilíbrio de volume:** "Pernas" concentra **mais que o dobro** do volume de "Peito" e de "Costas"
+  (45.195 × 20.939 × 19.834 kg·reps).
 - **Volume é puxado pela carga:** a correlação entre peso e volume da série é de 0,95. Entre peso e repetições
   ela é negativa, mas fraca (−0,27).
 
@@ -58,8 +59,9 @@ colunas próprias e removidos numa cópia `gym_clean`), e criação de métricas
 ```mermaid
 flowchart LR
     A[data/workouts.csv] -->|src/carregar_dados.py| B[(PostgreSQL 16<br/>Docker)]
-    S[sql/01_schema.sql] -->|1ª subida do container| B
+    S[sql/schema/<br/>tabelas · índices · views] -->|1ª subida do container| B
     B -->|src/db.py · SQLAlchemy| C[notebooks/02_analise_treinos_sql]
+    B --> H[notebooks/04_desempenho_indices]
     A --> D[notebooks/01_exploracao_treinos]
     E[data/gym_members_exercise_tracking.csv] --> F[notebooks/03_wrangling_gym]
     C --> G[assets/analise_treinos.png]
@@ -69,8 +71,13 @@ flowchart LR
 
 ```mermaid
 erDiagram
+    GRUPOS_MUSCULARES ||--o{ EXERCICIOS : "classifica"
     TREINOS ||--o{ SERIES : "tem"
     EXERCICIOS ||--o{ SERIES : "aparece em"
+    GRUPOS_MUSCULARES {
+        int id PK
+        varchar nome UK
+    }
     TREINOS {
         int id PK
         date data UK
@@ -80,7 +87,7 @@ erDiagram
     EXERCICIOS {
         int id PK
         varchar nome UK
-        varchar grupo_muscular
+        varchar grupo_muscular FK
     }
     SERIES {
         int id PK
@@ -99,12 +106,57 @@ erDiagram
   treino.
 - **`ON DELETE RESTRICT` em `exercicios`:** o banco impede apagar um exercício que já tem séries, para o
   histórico não se perder por acidente.
-- **`CHECK (repeticoes > 0 AND peso_kg >= 0)`:** o próprio banco rejeita valores impossíveis, venham de onde
-  vierem.
-- **`UNIQUE` em `treinos.data` e em `exercicios.nome`:** um treino por dia e nada de exercícios duplicados. Isso
-  permite usar `ON CONFLICT DO NOTHING` na carga.
-- **Carga atômica:** `src/carregar_dados.py` roda numa transação única. Ou entra tudo, ou nada (rollback).
-  Ele também se recusa a carregar de novo se já houver dados, para evitar séries duplicadas.
+- **Lista oficial de grupos (`grupos_musculares`):** `exercicios.grupo_muscular` é chave estrangeira para ela.
+  O banco recusa grupos fora da lista, como erros de digitação ou "Quadriceps" no lugar de "Pernas".
+  - A FK aponta para a **chave natural** (`nome`), não para o `id`. A coluna continua sendo texto, e todas as
+    consultas existentes seguem funcionando sem nenhum JOIN a mais.
+  - `ON UPDATE CASCADE`: renomear um grupo atualiza todos os exercícios dele.
+  - `ON DELETE RESTRICT`: não dá para apagar um grupo em uso.
+- **Padronização na carga, não no CSV:** "Quadriceps" e "Isquiotibiais" viram "Pernas" dentro de
+  `src/carregar_dados.py`. O dado bruto (`data/workouts.csv`) não é editado: a correção fica na etapa de
+  transformação, onde é visível e reproduzível.
+- **`CHECK`s:** `repeticoes > 0`, `peso_kg >= 0`, `numero_serie > 0` e `duracao_min > 0`. O próprio banco
+  rejeita valores impossíveis, venham de onde vierem.
+- **`UNIQUE`:** um treino por dia (`treinos.data`), exercícios sem duplicata (`exercicios.nome`) e cada série
+  uma única vez (`series (treino_id, exercicio_id, numero_serie)`).
+- **Carga idempotente com upsert:** `src/carregar_dados.py` usa `INSERT ... ON CONFLICT DO UPDATE`. Rodar uma
+  ou dez vezes dá o mesmo resultado. Treinos novos no CSV são inseridos, valores corrigidos são atualizados, e
+  o que não mudou nem é reescrito (`WHERE ... IS DISTINCT FROM`). Tudo numa transação única: ou entra tudo,
+  ou nada (rollback).
+- **Índices só onde as consultas precisam:** o PostgreSQL não indexa chaves estrangeiras sozinho.
+  - `series.exercicio_id` ganhou índice próprio.
+  - `series.treino_id` não precisou: ele é a 1ª coluna do índice composto do UNIQUE, e um índice composto
+    atende buscas pela coluna da esquerda (**prefixo à esquerda**).
+- **Recriar × migrar:** como o banco é 100% reconstruível a partir do CSV, mudanças de schema são feitas
+  recriando o banco. Num sistema em produção, com dados que não podem ser perdidos, o caminho seria uma
+  **migração** (`ALTER TABLE ...`) versionada.
+
+## Views
+
+Consultas salvas no banco (`sql/schema/03_views.sql`), usadas como tabelas pelos notebooks e, depois, pelos
+dashboards:
+
+| View | O que entrega |
+|---|---|
+| `vw_series_detalhadas` | Cada série com data, exercício, grupo e volume (peso × reps): o JOIN das 3 tabelas pronto |
+| `vw_resumo_treino` | Por treino: séries, repetições, volume total e quartil de intensidade (`NTILE`) |
+| `vw_progressao_exercicio` | Carga máxima por exercício e data, comparada com o treino anterior (`LAG`) |
+| `vw_volume_por_grupo` | Volume total e ranking por grupo muscular (`RANK`) |
+
+## Desempenho
+
+`notebooks/04_desempenho_indices.ipynb` mede os índices com `EXPLAIN ANALYZE`:
+
+| Cenário | Leitura | Tempo (mediana) |
+|---|---|---|
+| Banco real (114 séries), busca por exercício | Seq Scan | 0,04 ms |
+| 1 milhão de séries, busca por `treino_id` (índice composto) | Index Scan | 0,03 ms |
+| 1 milhão de séries, busca por `exercicio_id` **sem** índice | Parallel Seq Scan | 40,8 ms |
+| 1 milhão de séries, busca por `exercicio_id` **com** índice | Bitmap Index Scan | 1,5 ms (**27x mais rápido**) |
+
+- Com 114 linhas o planejador **ignora** o índice, e está certo: a tabela inteira cabe numa página de 8 KB.
+- O índice tem custo: em 1 milhão de linhas, o índice do UNIQUE ocupa 30 MB, mais da metade da tabela (58 MB).
+  Por isso só existem os índices que as consultas usam.
 
 ---
 
@@ -121,11 +173,11 @@ pip install -r requirements.txt
 # 2. Credenciais (edite a senha no .env)
 copy .env.example .env            # Linux/Mac: cp .env.example .env
 
-# 3. Banco: sobe o PostgreSQL 16 na porta 5433 e cria as tabelas
+# 3. Banco: sobe o PostgreSQL 16 na porta 5433 e cria tabelas, índices e views
 docker compose up -d
 
-# 4. Carga dos dados
-python -m src.carregar_dados      # use --recarregar para apagar e carregar de novo
+# 4. Carga dos dados (pode rodar de novo quando quiser: só o que mudou é gravado)
+python -m src.carregar_dados      # use --recarregar para apagar e carregar do zero
 
 # 5. Abra os notebooks em notebooks/ (VS Code ou Jupyter) e rode de cima para baixo
 ```
@@ -136,16 +188,21 @@ python -m src.carregar_dados      # use --recarregar para apagar e carregar de n
 fitbase-analise/
 ├── data/                  # CSVs de entrada (treinos e dataset público)
 ├── sql/
-│   ├── 01_schema.sql              # criação das tabelas
-│   ├── 02_consultas_basicas.sql   # contagens, máximos, JOINs simples
-│   └── 03_consultas_analiticas.sql# CTEs e funções de janela
+│   ├── schema/                    # roda sozinho na criação do banco (Docker), em ordem
+│   │   ├── 01_tabelas.sql         # tabelas, FKs, CHECKs, UNIQUEs
+│   │   ├── 02_indices.sql         # índices
+│   │   └── 03_views.sql           # views
+│   └── consultas/                 # SQLs de estudo, para rodar à mão
+│       ├── 01_basicas.sql         # contagens, máximos, JOINs simples
+│       └── 02_analiticas.sql      # CTEs e funções de janela
 ├── src/
 │   ├── db.py                      # conexão (lê o .env)
-│   └── carregar_dados.py          # CSV → PostgreSQL em transação única
+│   └── carregar_dados.py          # CSV → PostgreSQL: upsert idempotente em transação única
 ├── notebooks/
 │   ├── 01_exploracao_treinos.ipynb
 │   ├── 02_analise_treinos_sql.ipynb
-│   └── 03_wrangling_gym.ipynb
+│   ├── 03_wrangling_gym.ipynb
+│   └── 04_desempenho_indices.ipynb # EXPLAIN ANALYZE com 1 milhão de linhas
 ├── assets/                # imagens geradas pelos notebooks
 ├── docker-compose.yml
 ├── requirements.txt
@@ -154,9 +211,7 @@ fitbase-analise/
 
 ## Próximos passos
 
-1. **Banco:** unificar os grupos musculares (hoje "Pernas", "Quadriceps" e "Isquiotibiais" se misturam e
-   distorcem o volume por grupo), criar UNIQUE em `series`, índices com `EXPLAIN ANALYZE` e views.
-2. **Machine Learning:** estimar a 1RM (fórmula de Epley) e criar um modelo baseline de previsão de carga.
+1. **Machine Learning:** estimar a 1RM (fórmula de Epley) e criar um modelo baseline de previsão de carga.
    Na Parte 2, uma regressão de calorias.
-3. **Dashboard:** Streamlit e depois Power BI ligado ao PostgreSQL.
-4. **IA generativa:** perguntas em português viram SQL, com um usuário de banco só de leitura.
+2. **Dashboard:** Streamlit e depois Power BI, lendo as views do PostgreSQL.
+3. **IA generativa:** perguntas em português viram SQL, com um usuário de banco só de leitura.
