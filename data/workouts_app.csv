@@ -1,0 +1,2021 @@
+data,exercicio,grupo_muscular,serie,repeticoes,peso_kg,duracao_min,observacao
+2025-12-11,Remada Curvada (Barra),Costas,1,10,50.0,52,Costas e bíceps
+2025-12-11,Remada Curvada (Barra),Costas,2,10,50.0,52,Costas e bíceps
+2025-12-11,Remada Curvada (Barra),Costas,3,8,60.0,52,Costas e bíceps
+2025-12-11,Remada Articulada,Costas,1,10,40.0,52,Costas e bíceps
+2025-12-11,Remada Articulada,Costas,2,7,50.0,52,Costas e bíceps
+2025-12-11,Remada Articulada,Costas,3,5,50.0,52,Costas e bíceps
+2025-12-11,Puxada Frente (Máquina),Costas,1,8,35.0,52,Costas e bíceps
+2025-12-11,Puxada Frente (Máquina),Costas,2,9,35.0,52,Costas e bíceps
+2025-12-11,Puxada Frente (Máquina),Costas,3,8,35.0,52,Costas e bíceps
+2025-12-11,Puxada Frente (Máquina),Costas,4,9,35.0,52,Costas e bíceps
+2025-12-11,Rosca Martelo (Halteres),Braços,1,10,14.0,52,Costas e bíceps
+2025-12-11,Rosca Martelo (Halteres),Braços,2,8,14.0,52,Costas e bíceps
+2025-12-11,Rosca Martelo (Halteres),Braços,3,9,14.0,52,Costas e bíceps
+2025-12-11,Rosca Bayesiana (Cabo),Braços,1,11,9.5,52,Costas e bíceps
+2025-12-11,Rosca Bayesiana (Cabo),Braços,2,11,11.0,52,Costas e bíceps
+2025-12-11,Rosca Bayesiana (Cabo),Braços,3,9,11.5,52,Costas e bíceps
+2025-12-11,Rosca Scott (Halter),Braços,1,7,25.0,52,Costas e bíceps
+2025-12-11,Rosca Scott (Halter),Braços,2,7,25.0,52,Costas e bíceps
+2025-12-11,Rosca Scott (Halter),Braços,3,5,25.0,52,Costas e bíceps
+2025-12-11,Pulldown (Corda),Costas,1,10,23.5,52,Costas e bíceps
+2025-12-12,Desenvolvimento (Máquina),Ombro,1,11,20.0,79,Peito/Triceps/Ombro
+2025-12-12,Desenvolvimento (Máquina),Ombro,2,7,30.0,79,Peito/Triceps/Ombro
+2025-12-12,Desenvolvimento (Máquina),Ombro,3,8,30.0,79,Peito/Triceps/Ombro
+2025-12-12,Crossover,Peito,1,10,12.0,79,Peito/Triceps/Ombro
+2025-12-12,Crossover,Peito,2,10,11.5,79,Peito/Triceps/Ombro
+2025-12-12,Crossover,Peito,3,10,13.0,79,Peito/Triceps/Ombro
+2025-12-12,Crossover Baixo,Peito,1,11,11.5,79,Peito/Triceps/Ombro
+2025-12-12,Crossover Baixo,Peito,2,10,11.5,79,Peito/Triceps/Ombro
+2025-12-12,Crossover Baixo,Peito,3,8,11.5,79,Peito/Triceps/Ombro
+2025-12-12,Supino Inclinado (Halteres),Peito,1,10,22.0,79,Peito/Triceps/Ombro
+2025-12-12,Supino Inclinado (Halteres),Peito,2,9,24.0,79,Peito/Triceps/Ombro
+2025-12-12,Supino Inclinado (Halteres),Peito,3,8,24.0,79,Peito/Triceps/Ombro
+2025-12-12,Tríceps Francês (Cabo),Braços,1,10,16.5,79,Peito/Triceps/Ombro
+2025-12-12,Tríceps Francês (Cabo),Braços,2,8,18.0,79,Peito/Triceps/Ombro
+2025-12-12,Tríceps Francês (Cabo),Braços,3,8,18.0,79,Peito/Triceps/Ombro
+2025-12-12,Tríceps Pulley,Braços,1,9,28.5,79,Peito/Triceps/Ombro
+2025-12-12,Tríceps Pulley,Braços,2,10,28.5,79,Peito/Triceps/Ombro
+2025-12-12,Tríceps Pulley,Braços,3,10,28.5,79,Peito/Triceps/Ombro
+2025-12-12,Tríceps Pulley,Braços,4,6,31.0,79,Peito/Triceps/Ombro
+2025-12-12,Tríceps (Cabo),Braços,1,7,9.0,79,Peito/Triceps/Ombro
+2025-12-12,Tríceps (Cabo),Braços,2,7,9.0,79,Peito/Triceps/Ombro
+2025-12-12,Tríceps (Cabo),Braços,3,7,9.0,79,Peito/Triceps/Ombro
+2025-12-12,Tríceps (Cabo),Braços,4,7,9.0,79,Peito/Triceps/Ombro
+2025-12-12,Tríceps (Cabo),Braços,5,7,9.0,79,Peito/Triceps/Ombro
+2025-12-12,Tríceps (Cabo),Braços,6,7,9.0,79,Peito/Triceps/Ombro
+2025-12-16,Puxada Frente (Cabo),Costas,1,8,75.0,84,Upper
+2025-12-16,Puxada Frente (Cabo),Costas,2,8,75.0,84,Upper
+2025-12-16,Puxada Frente (Cabo),Costas,3,6,80.0,84,Upper
+2025-12-16,Crucifixo (Máquina),Peito,1,10,65.0,84,Upper
+2025-12-16,Crucifixo (Máquina),Peito,2,10,65.0,84,Upper
+2025-12-16,Crucifixo (Máquina),Peito,3,7,72.5,84,Upper
+2025-12-16,Remada Articulada,Costas,1,10,40.0,84,Upper
+2025-12-16,Remada Articulada,Costas,2,8,50.0,84,Upper
+2025-12-16,Rosca Martelo (Halteres),Braços,1,9,14.0,84,Upper
+2025-12-16,Rosca Martelo (Halteres),Braços,2,10,14.0,84,Upper
+2025-12-16,Rosca Martelo (Halteres),Braços,3,10,14.0,84,Upper
+2025-12-16,Supino Inclinado (Halteres),Peito,1,8,22.0,84,Upper
+2025-12-16,Supino Inclinado (Halteres),Peito,2,8,22.0,84,Upper
+2025-12-16,Supino Inclinado (Halteres),Peito,3,8,24.0,84,Upper
+2025-12-16,Elevação Lateral (Cabo),Ombro,1,10,10.0,84,Upper
+2025-12-16,Elevação Lateral (Cabo),Ombro,2,10,10.0,84,Upper
+2025-12-16,Elevação Lateral (Cabo),Ombro,3,10,10.0,84,Upper
+2025-12-16,Tríceps Pulley,Braços,1,8,28.5,84,Upper
+2025-12-16,Tríceps Pulley,Braços,2,8,28.5,84,Upper
+2025-12-16,Tríceps Pulley,Braços,3,10,28.5,84,Upper
+2025-12-17,Flexora (Máquina),Pernas,1,8,70.0,81,Lower
+2025-12-17,Flexora (Máquina),Pernas,2,7,75.0,81,Lower
+2025-12-17,Flexora (Máquina),Pernas,3,8,75.0,81,Lower
+2025-12-17,Extensora (Máquina),Pernas,1,8,102.5,81,Lower
+2025-12-17,Extensora (Máquina),Pernas,2,7,107.5,81,Lower
+2025-12-17,Extensora (Máquina),Pernas,3,6,107.5,81,Lower
+2025-12-17,Agachamento Hack,Pernas,1,7,100.0,81,Lower
+2025-12-17,Agachamento Hack,Pernas,2,6,120.0,81,Lower
+2025-12-17,Agachamento Hack,Pernas,3,8,120.0,81,Lower
+2025-12-17,Afundo (Halteres),Pernas,1,8,30.0,81,Lower
+2025-12-17,Afundo (Halteres),Pernas,2,8,40.0,81,Lower
+2025-12-17,Afundo (Halteres),Pernas,3,6,40.0,81,Lower
+2025-12-17,Stiff (Halteres),Pernas,1,6,48.0,81,Lower
+2025-12-17,Stiff (Halteres),Pernas,2,5,40.0,81,Lower
+2025-12-17,Stiff (Halteres),Pernas,3,4,50.0,81,Lower
+2025-12-17,Leg Press (Máquina),Pernas,1,8,160.0,81,Lower
+2025-12-17,Leg Press (Máquina),Pernas,2,8,160.0,81,Lower
+2025-12-17,Panturrilha (Máquina),Pernas,1,12,80.0,81,Lower
+2025-12-17,Panturrilha (Máquina),Pernas,2,12,80.0,81,Lower
+2025-12-17,Panturrilha (Máquina),Pernas,3,12,80.0,81,Lower
+2025-12-17,Panturrilha (Máquina),Pernas,4,12,80.0,81,Lower
+2025-12-18,Remada Curvada (Barra),Costas,1,10,30.0,71,Costas e bíceps
+2025-12-18,Remada Curvada (Barra),Costas,2,10,50.0,71,Costas e bíceps
+2025-12-18,Remada Curvada (Barra),Costas,3,7,60.0,71,Costas e bíceps
+2025-12-18,Remada Articulada,Costas,1,8,40.0,71,Costas e bíceps
+2025-12-18,Remada Articulada,Costas,2,6,50.0,71,Costas e bíceps
+2025-12-18,Remada Articulada,Costas,3,5,50.0,71,Costas e bíceps
+2025-12-18,Puxada Frente (Máquina),Costas,1,7,35.0,71,Costas e bíceps
+2025-12-18,Puxada Frente (Máquina),Costas,2,9,35.0,71,Costas e bíceps
+2025-12-18,Puxada Frente (Máquina),Costas,3,8,35.0,71,Costas e bíceps
+2025-12-18,Puxada Frente (Máquina),Costas,4,9,35.0,71,Costas e bíceps
+2025-12-18,Rosca Martelo (Halteres),Braços,1,8,14.0,71,Costas e bíceps
+2025-12-18,Rosca Martelo (Halteres),Braços,2,8,14.0,71,Costas e bíceps
+2025-12-18,Rosca Martelo (Halteres),Braços,3,9,14.0,71,Costas e bíceps
+2025-12-18,Rosca Scott (Halter),Braços,1,7,25.0,71,Costas e bíceps
+2025-12-18,Rosca Scott (Halter),Braços,2,8,25.0,71,Costas e bíceps
+2025-12-18,Rosca Scott (Halter),Braços,3,6,25.0,71,Costas e bíceps
+2025-12-18,Pulldown (Corda),Costas,1,10,28.5,71,Costas e bíceps
+2025-12-19,Desenvolvimento (Máquina),Ombro,1,9,20.0,95,Peito/Triceps/Ombro
+2025-12-19,Desenvolvimento (Máquina),Ombro,2,8,30.0,95,Peito/Triceps/Ombro
+2025-12-19,Desenvolvimento (Máquina),Ombro,3,8,30.0,95,Peito/Triceps/Ombro
+2025-12-19,Crossover,Peito,1,10,11.0,95,Peito/Triceps/Ombro
+2025-12-19,Crossover,Peito,2,10,11.5,95,Peito/Triceps/Ombro
+2025-12-19,Crossover,Peito,3,10,13.0,95,Peito/Triceps/Ombro
+2025-12-19,Crossover Baixo,Peito,1,10,11.5,95,Peito/Triceps/Ombro
+2025-12-19,Crossover Baixo,Peito,2,10,11.5,95,Peito/Triceps/Ombro
+2025-12-19,Crossover Baixo,Peito,3,8,11.5,95,Peito/Triceps/Ombro
+2025-12-19,Supino Inclinado (Halteres),Peito,1,9,22.0,95,Peito/Triceps/Ombro
+2025-12-19,Supino Inclinado (Halteres),Peito,2,8,24.0,95,Peito/Triceps/Ombro
+2025-12-19,Supino Inclinado (Halteres),Peito,3,8,24.0,95,Peito/Triceps/Ombro
+2025-12-19,Tríceps Francês (Cabo),Braços,1,11,15.0,95,Peito/Triceps/Ombro
+2025-12-19,Tríceps Francês (Cabo),Braços,2,9,17.5,95,Peito/Triceps/Ombro
+2025-12-19,Tríceps Francês (Cabo),Braços,3,8,18.0,95,Peito/Triceps/Ombro
+2025-12-19,Tríceps Pulley,Braços,1,9,28.5,95,Peito/Triceps/Ombro
+2025-12-19,Tríceps Pulley,Braços,2,8,28.5,95,Peito/Triceps/Ombro
+2025-12-19,Tríceps Pulley,Braços,3,10,28.5,95,Peito/Triceps/Ombro
+2025-12-19,Elevação Lateral Unilateral (Cabo),Ombro,1,10,10.0,95,Peito/Triceps/Ombro
+2025-12-19,Elevação Lateral Unilateral (Cabo),Ombro,2,10,10.0,95,Peito/Triceps/Ombro
+2025-12-19,Elevação Lateral Unilateral (Cabo),Ombro,3,9,10.0,95,Peito/Triceps/Ombro
+2025-12-19,Elevação Lateral Unilateral (Cabo),Ombro,4,9,10.0,95,Peito/Triceps/Ombro
+2025-12-19,Elevação Lateral Unilateral (Cabo),Ombro,5,10,10.0,95,Peito/Triceps/Ombro
+2025-12-19,Elevação Lateral Unilateral (Cabo),Ombro,6,10,10.0,95,Peito/Triceps/Ombro
+2025-12-22,Puxada Frente (Cabo),Costas,1,9,75.0,75,Upper
+2025-12-22,Puxada Frente (Cabo),Costas,2,9,75.0,75,Upper
+2025-12-22,Puxada Frente (Cabo),Costas,3,6,80.0,75,Upper
+2025-12-22,Crucifixo (Máquina),Peito,1,10,65.0,75,Upper
+2025-12-22,Crucifixo (Máquina),Peito,2,10,65.0,75,Upper
+2025-12-22,Crucifixo (Máquina),Peito,3,7,72.5,75,Upper
+2025-12-22,Remada Articulada,Costas,1,10,40.0,75,Upper
+2025-12-22,Remada Articulada,Costas,2,8,50.0,75,Upper
+2025-12-22,Rosca Martelo (Halteres),Braços,1,9,14.0,75,Upper
+2025-12-22,Rosca Martelo (Halteres),Braços,2,15,14.0,75,Upper
+2025-12-22,Rosca Martelo (Halteres),Braços,3,10,14.0,75,Upper
+2025-12-22,Rosca Martelo (Halteres),Braços,4,10,14.0,75,Upper
+2025-12-22,Rosca Martelo (Halteres),Braços,5,10,14.0,75,Upper
+2025-12-22,Rosca Martelo (Halteres),Braços,6,10,14.0,75,Upper
+2025-12-22,Supino Inclinado (Halteres),Peito,1,8,30.0,75,Upper
+2025-12-22,Supino Inclinado (Halteres),Peito,2,8,30.5,75,Upper
+2025-12-22,Supino Inclinado (Halteres),Peito,3,8,24.0,75,Upper
+2025-12-22,Elevação Lateral (Cabo),Ombro,1,10,10.0,75,Upper
+2025-12-22,Elevação Lateral (Cabo),Ombro,2,10,10.0,75,Upper
+2025-12-22,Elevação Lateral (Cabo),Ombro,3,10,10.0,75,Upper
+2025-12-22,Elevação Lateral (Cabo),Ombro,4,10,10.0,75,Upper
+2025-12-22,Elevação Lateral (Cabo),Ombro,5,10,10.0,75,Upper
+2025-12-22,Elevação Lateral (Cabo),Ombro,6,10,10.0,75,Upper
+2025-12-22,Tríceps Pulley,Braços,1,8,28.5,75,Upper
+2025-12-22,Tríceps Pulley,Braços,2,8,28.5,75,Upper
+2025-12-22,Tríceps Pulley,Braços,3,8,31.0,75,Upper
+2025-12-22,Tríceps Pulley,Braços,4,5,31.0,75,Upper
+2025-12-23,Flexora (Máquina),Pernas,1,7,72.5,72,Lower
+2025-12-23,Flexora (Máquina),Pernas,2,6,75.0,72,Lower
+2025-12-23,Flexora (Máquina),Pernas,3,8,75.0,72,Lower
+2025-12-23,Extensora (Máquina),Pernas,1,10,102.5,72,Lower
+2025-12-23,Extensora (Máquina),Pernas,2,9,107.5,72,Lower
+2025-12-23,Extensora (Máquina),Pernas,3,8,110.0,72,Lower
+2025-12-23,Agachamento Hack,Pernas,1,10,100.0,72,Lower
+2025-12-23,Agachamento Hack,Pernas,2,7,120.0,72,Lower
+2025-12-23,Agachamento Hack,Pernas,3,6,120.0,72,Lower
+2025-12-23,Afundo (Halteres),Pernas,1,8,30.0,72,Lower
+2025-12-23,Afundo (Halteres),Pernas,2,8,40.0,72,Lower
+2025-12-23,Afundo (Halteres),Pernas,3,6,40.0,72,Lower
+2025-12-24,Remada Curvada (Barra),Costas,1,10,30.0,76,Costas e bíceps
+2025-12-24,Remada Curvada (Barra),Costas,2,8,50.0,76,Costas e bíceps
+2025-12-24,Remada Curvada (Barra),Costas,3,8,50.0,76,Costas e bíceps
+2025-12-24,Remada Curvada (Barra),Costas,4,4,60.0,76,Costas e bíceps
+2025-12-24,Remada Articulada,Costas,1,9,40.0,76,Costas e bíceps
+2025-12-24,Remada Articulada,Costas,2,7,50.0,76,Costas e bíceps
+2025-12-24,Remada Articulada,Costas,3,5,50.0,76,Costas e bíceps
+2025-12-24,Rosca Martelo (Halteres),Braços,1,8,14.0,76,Costas e bíceps
+2025-12-24,Rosca Martelo (Halteres),Braços,2,8,14.0,76,Costas e bíceps
+2025-12-24,Rosca Martelo (Halteres),Braços,3,9,14.0,76,Costas e bíceps
+2025-12-24,Rosca Bayesiana (Cabo),Braços,1,12,10.0,76,Costas e bíceps
+2025-12-24,Rosca Bayesiana (Cabo),Braços,2,10,10.0,76,Costas e bíceps
+2025-12-24,Rosca Bayesiana (Cabo),Braços,3,9,10.0,76,Costas e bíceps
+2025-12-24,Rosca Scott (Halter),Braços,1,6,28.0,76,Costas e bíceps
+2025-12-24,Rosca Scott (Halter),Braços,2,6,28.0,76,Costas e bíceps
+2025-12-24,Rosca Scott (Halter),Braços,3,6,28.0,76,Costas e bíceps
+2025-12-24,Pulldown (Corda),Costas,1,10,28.5,76,Costas e bíceps
+2025-12-24,Abdominal Tesoura,Abdômen,1,30,0.0,76,Costas e bíceps
+2025-12-29,Puxada Frente (Cabo),Costas,1,9,75.0,83,Upper
+2025-12-29,Puxada Frente (Cabo),Costas,2,9,75.0,83,Upper
+2025-12-29,Puxada Frente (Cabo),Costas,3,6,80.0,83,Upper
+2025-12-29,Crucifixo (Máquina),Peito,1,8,65.0,83,Upper
+2025-12-29,Crucifixo (Máquina),Peito,2,9,65.0,83,Upper
+2025-12-29,Crucifixo (Máquina),Peito,3,7,72.5,83,Upper
+2025-12-29,Rosca Martelo (Halteres),Braços,1,9,14.0,83,Upper
+2025-12-29,Rosca Martelo (Halteres),Braços,2,8,14.0,83,Upper
+2025-12-29,Rosca Martelo (Halteres),Braços,3,7,14.0,83,Upper
+2025-12-29,Rosca Martelo (Halteres),Braços,4,10,14.0,83,Upper
+2025-12-29,Supino Inclinado (Halteres),Peito,1,8,30.0,83,Upper
+2025-12-29,Supino Inclinado (Halteres),Peito,2,8,30.0,83,Upper
+2025-12-29,Supino Inclinado (Halteres),Peito,3,8,30.0,83,Upper
+2025-12-29,Tríceps Pulley,Braços,1,8,28.5,83,Upper
+2025-12-29,Tríceps Pulley,Braços,2,9,28.5,83,Upper
+2025-12-29,Tríceps Pulley,Braços,3,6,31.0,83,Upper
+2025-12-29,Tríceps Pulley,Braços,4,5,31.0,83,Upper
+2025-12-29,Desenvolvimento (Smith),Ombro,1,2,20.0,83,Upper
+2025-12-30,Flexora (Máquina),Pernas,1,9,72.5,62,Lower
+2025-12-30,Flexora (Máquina),Pernas,2,7,75.0,62,Lower
+2025-12-30,Flexora (Máquina),Pernas,3,8,75.0,62,Lower
+2025-12-30,Extensora (Máquina),Pernas,1,11,102.5,62,Lower
+2025-12-30,Extensora (Máquina),Pernas,2,9,107.5,62,Lower
+2025-12-30,Extensora (Máquina),Pernas,3,7,110.0,62,Lower
+2025-12-30,Agachamento Hack,Pernas,1,12,100.0,62,Lower
+2025-12-30,Agachamento Hack,Pernas,2,9,120.0,62,Lower
+2025-12-30,Agachamento Hack,Pernas,3,4,140.0,62,Lower
+2025-12-30,Panturrilha (Máquina),Pernas,1,12,80.0,62,Lower
+2025-12-30,Panturrilha (Máquina),Pernas,2,11,80.0,62,Lower
+2025-12-30,Panturrilha (Máquina),Pernas,3,10,80.0,62,Lower
+2025-12-30,Panturrilha (Máquina),Pernas,4,8,87.5,62,Lower
+2025-12-30,Adutora,Pernas,1,13,50.5,62,Lower
+2025-12-30,Adutora,Pernas,2,9,85.0,62,Lower
+2025-12-30,Adutora,Pernas,3,10,85.0,62,Lower
+2025-12-31,Desenvolvimento (Máquina),Ombro,1,9,20.0,110,Peito/Triceps/Ombro
+2025-12-31,Desenvolvimento (Máquina),Ombro,2,7,30.0,110,Peito/Triceps/Ombro
+2025-12-31,Desenvolvimento (Máquina),Ombro,3,6,30.0,110,Peito/Triceps/Ombro
+2025-12-31,Crossover,Peito,1,10,10.0,110,Peito/Triceps/Ombro
+2025-12-31,Crossover,Peito,2,10,10.0,110,Peito/Triceps/Ombro
+2025-12-31,Crossover,Peito,3,10,10.0,110,Peito/Triceps/Ombro
+2025-12-31,Crossover Baixo,Peito,1,10,11.5,110,Peito/Triceps/Ombro
+2025-12-31,Crossover Baixo,Peito,2,10,11.5,110,Peito/Triceps/Ombro
+2025-12-31,Crossover Baixo,Peito,3,8,11.5,110,Peito/Triceps/Ombro
+2025-12-31,Supino Inclinado (Halteres),Peito,1,9,30.0,110,Peito/Triceps/Ombro
+2025-12-31,Supino Inclinado (Halteres),Peito,2,6,30.0,110,Peito/Triceps/Ombro
+2025-12-31,Supino Inclinado (Halteres),Peito,3,8,24.0,110,Peito/Triceps/Ombro
+2025-12-31,Tríceps Francês (Cabo),Braços,1,12,15.0,110,Peito/Triceps/Ombro
+2025-12-31,Tríceps Francês (Cabo),Braços,2,9,17.5,110,Peito/Triceps/Ombro
+2025-12-31,Tríceps Francês (Cabo),Braços,3,8,17.5,110,Peito/Triceps/Ombro
+2025-12-31,Tríceps Pulley,Braços,1,9,28.5,110,Peito/Triceps/Ombro
+2025-12-31,Tríceps Pulley,Braços,2,8,28.5,110,Peito/Triceps/Ombro
+2025-12-31,Tríceps Pulley,Braços,3,9,28.5,110,Peito/Triceps/Ombro
+2025-12-31,Tríceps Pulley,Braços,4,5,31.0,110,Peito/Triceps/Ombro
+2025-12-31,Tríceps (Cabo),Braços,1,7,9.0,110,Peito/Triceps/Ombro
+2025-12-31,Tríceps (Cabo),Braços,2,7,9.0,110,Peito/Triceps/Ombro
+2025-12-31,Tríceps (Cabo),Braços,3,7,9.0,110,Peito/Triceps/Ombro
+2025-12-31,Tríceps (Cabo),Braços,4,7,9.0,110,Peito/Triceps/Ombro
+2025-12-31,Elevação Lateral Unilateral (Cabo),Ombro,1,10,7.0,110,Peito/Triceps/Ombro
+2025-12-31,Elevação Lateral Unilateral (Cabo),Ombro,2,10,7.5,110,Peito/Triceps/Ombro
+2025-12-31,Elevação Lateral Unilateral (Cabo),Ombro,3,9,7.5,110,Peito/Triceps/Ombro
+2025-12-31,Elevação Lateral Unilateral (Cabo),Ombro,4,9,7.5,110,Peito/Triceps/Ombro
+2025-12-31,Elevação Lateral Unilateral (Cabo),Ombro,5,7,10.0,110,Peito/Triceps/Ombro
+2025-12-31,Elevação Lateral Unilateral (Cabo),Ombro,6,5,10.0,110,Peito/Triceps/Ombro
+2025-12-31,Supino (Máquina),Peito,1,8,50.0,110,Peito/Triceps/Ombro
+2025-12-31,Supino (Máquina),Peito,2,6,55.0,110,Peito/Triceps/Ombro
+2026-01-02,Remada Articulada,Costas,1,9,40.0,66,Costas e bíceps
+2026-01-02,Remada Articulada,Costas,2,7,50.0,66,Costas e bíceps
+2026-01-02,Remada Articulada,Costas,3,5,50.0,66,Costas e bíceps
+2026-01-02,Puxada Frente (Máquina),Costas,1,10,20.0,66,Costas e bíceps
+2026-01-02,Puxada Frente (Máquina),Costas,2,8,35.0,66,Costas e bíceps
+2026-01-02,Puxada Frente (Máquina),Costas,3,8,35.0,66,Costas e bíceps
+2026-01-02,Puxada Frente (Máquina),Costas,4,7,35.0,66,Costas e bíceps
+2026-01-02,Rosca Martelo (Halteres),Braços,1,9,14.0,66,Costas e bíceps
+2026-01-02,Rosca Martelo (Halteres),Braços,2,7,14.0,66,Costas e bíceps
+2026-01-02,Rosca Martelo (Halteres),Braços,3,9,14.0,66,Costas e bíceps
+2026-01-02,Rosca Bayesiana (Cabo),Braços,1,12,10.0,66,Costas e bíceps
+2026-01-02,Rosca Bayesiana (Cabo),Braços,2,10,10.0,66,Costas e bíceps
+2026-01-02,Rosca Bayesiana (Cabo),Braços,3,9,10.0,66,Costas e bíceps
+2026-01-02,Rosca Scott (Halter),Braços,1,8,25.0,66,Costas e bíceps
+2026-01-02,Rosca Scott (Halter),Braços,2,7,25.0,66,Costas e bíceps
+2026-01-02,Rosca Scott (Halter),Braços,3,6,28.0,66,Costas e bíceps
+2026-01-02,Pulldown (Corda),Costas,1,10,28.5,66,Costas e bíceps
+2026-01-03,Flexora (Máquina),Pernas,1,8,72.5,83,Lower
+2026-01-03,Flexora (Máquina),Pernas,2,8,72.5,83,Lower
+2026-01-03,Extensora (Máquina),Pernas,1,9,107.5,83,Lower
+2026-01-03,Extensora (Máquina),Pernas,2,8,107.5,83,Lower
+2026-01-03,Extensora (Máquina),Pernas,3,8,110.0,83,Lower
+2026-01-03,Agachamento Hack,Pernas,1,8,120.0,83,Lower
+2026-01-03,Agachamento Hack,Pernas,2,8,120.0,83,Lower
+2026-01-03,Agachamento Hack,Pernas,3,9,140.0,83,Lower
+2026-01-03,Stiff (Halteres),Pernas,1,6,40.0,83,Lower
+2026-01-03,Stiff (Halteres),Pernas,2,6,40.0,83,Lower
+2026-01-03,Stiff (Halteres),Pernas,3,4,50.0,83,Lower
+2026-01-03,Leg Press (Máquina),Pernas,1,8,160.0,83,Lower
+2026-01-03,Leg Press (Máquina),Pernas,2,8,160.0,83,Lower
+2026-01-03,Panturrilha (Máquina),Pernas,1,12,80.0,83,Lower
+2026-01-03,Panturrilha (Máquina),Pernas,2,11,80.0,83,Lower
+2026-01-03,Panturrilha (Máquina),Pernas,3,10,80.0,83,Lower
+2026-01-06,Flexora (Máquina),Pernas,1,10,72.5,70,Lower
+2026-01-06,Flexora (Máquina),Pernas,2,9,72.5,70,Lower
+2026-01-06,Flexora (Máquina),Pernas,3,7,75.0,70,Lower
+2026-01-06,Extensora (Máquina),Pernas,1,10,107.5,70,Lower
+2026-01-06,Extensora (Máquina),Pernas,2,9,107.5,70,Lower
+2026-01-06,Extensora (Máquina),Pernas,3,7,110.0,70,Lower
+2026-01-06,Agachamento Hack,Pernas,1,8,120.0,70,Lower
+2026-01-06,Agachamento Hack,Pernas,2,8,120.0,70,Lower
+2026-01-06,Agachamento Hack,Pernas,3,8,140.0,70,Lower
+2026-01-06,Stiff (Halteres),Pernas,1,6,48.0,70,Lower
+2026-01-06,Stiff (Halteres),Pernas,2,6,48.0,70,Lower
+2026-01-06,Stiff (Halteres),Pernas,3,4,50.0,70,Lower
+2026-01-06,Adutora,Pernas,1,15,65.0,70,Lower
+2026-01-06,Adutora,Pernas,2,10,80.5,70,Lower
+2026-01-06,Adutora,Pernas,3,10,85.0,70,Lower
+2026-01-08,Remada Curvada (Barra),Costas,1,10,30.0,72,Costas e bíceps
+2026-01-08,Remada Curvada (Barra),Costas,2,10,50.0,72,Costas e bíceps
+2026-01-08,Remada Curvada (Barra),Costas,3,7,50.0,72,Costas e bíceps
+2026-01-08,Remada Curvada (Barra),Costas,4,6,60.0,72,Costas e bíceps
+2026-01-08,Puxada Frente (Máquina),Costas,1,10,20.0,72,Costas e bíceps
+2026-01-08,Puxada Frente (Máquina),Costas,2,9,35.0,72,Costas e bíceps
+2026-01-08,Puxada Frente (Máquina),Costas,3,8,35.0,72,Costas e bíceps
+2026-01-08,Puxada Frente (Máquina),Costas,4,7,35.0,72,Costas e bíceps
+2026-01-08,Rosca Martelo (Halteres),Braços,1,9,14.0,72,Costas e bíceps
+2026-01-08,Rosca Martelo (Halteres),Braços,2,8,14.0,72,Costas e bíceps
+2026-01-08,Rosca Martelo (Halteres),Braços,3,9,14.0,72,Costas e bíceps
+2026-01-08,Rosca Bayesiana (Cabo),Braços,1,13,11.5,72,Costas e bíceps
+2026-01-08,Rosca Bayesiana (Cabo),Braços,2,10,11.5,72,Costas e bíceps
+2026-01-08,Rosca Bayesiana (Cabo),Braços,3,9,11.5,72,Costas e bíceps
+2026-01-08,Rosca Scott (Halter),Braços,1,8,25.0,72,Costas e bíceps
+2026-01-08,Rosca Scott (Halter),Braços,2,7,25.0,72,Costas e bíceps
+2026-01-08,Rosca Scott (Halter),Braços,3,6,28.0,72,Costas e bíceps
+2026-01-08,Pulldown (Corda),Costas,1,10,28.5,72,Costas e bíceps
+2026-01-08,Pulldown (Corda),Costas,2,10,28.5,72,Costas e bíceps
+2026-01-13,Flexora (Máquina),Pernas,1,10,72.5,61,Lower
+2026-01-13,Flexora (Máquina),Pernas,2,10,72.5,61,Lower
+2026-01-13,Flexora (Máquina),Pernas,3,7,75.0,61,Lower
+2026-01-13,Extensora (Máquina),Pernas,1,11,107.5,61,Lower
+2026-01-13,Extensora (Máquina),Pernas,2,10,107.5,61,Lower
+2026-01-13,Extensora (Máquina),Pernas,3,8,110.0,61,Lower
+2026-01-13,Agachamento Hack,Pernas,1,7,120.0,61,Lower
+2026-01-13,Agachamento Hack,Pernas,2,8,120.0,61,Lower
+2026-01-13,Agachamento Hack,Pernas,3,5,140.0,61,Lower
+2026-01-13,Stiff (Halteres),Pernas,1,6,48.0,61,Lower
+2026-01-13,Stiff (Halteres),Pernas,2,6,48.0,61,Lower
+2026-01-13,Stiff (Halteres),Pernas,3,4,50.0,61,Lower
+2026-01-13,Adutora,Pernas,1,15,65.0,61,Lower
+2026-01-13,Adutora,Pernas,2,12,80.5,61,Lower
+2026-01-13,Adutora,Pernas,3,10,87.0,61,Lower
+2026-01-15,Remada Curvada (Barra),Costas,1,10,30.0,85,Costas e bíceps
+2026-01-15,Remada Curvada (Barra),Costas,2,10,50.0,85,Costas e bíceps
+2026-01-15,Remada Curvada (Barra),Costas,3,7,50.0,85,Costas e bíceps
+2026-01-15,Remada Curvada (Barra),Costas,4,5,50.0,85,Costas e bíceps
+2026-01-15,Remada Articulada,Costas,1,10,40.0,85,Costas e bíceps
+2026-01-15,Remada Articulada,Costas,2,7,50.0,85,Costas e bíceps
+2026-01-15,Remada Articulada,Costas,3,5,50.0,85,Costas e bíceps
+2026-01-15,Puxada Frente (Máquina),Costas,1,10,20.0,85,Costas e bíceps
+2026-01-15,Puxada Frente (Máquina),Costas,2,9,35.0,85,Costas e bíceps
+2026-01-15,Puxada Frente (Máquina),Costas,3,8,35.0,85,Costas e bíceps
+2026-01-15,Puxada Frente (Máquina),Costas,4,7,35.0,85,Costas e bíceps
+2026-01-15,Rosca Martelo (Halteres),Braços,1,12,14.0,85,Costas e bíceps
+2026-01-15,Rosca Martelo (Halteres),Braços,2,10,14.0,85,Costas e bíceps
+2026-01-15,Rosca Martelo (Halteres),Braços,3,7,16.0,85,Costas e bíceps
+2026-01-15,Rosca Bayesiana (Cabo),Braços,1,11,11.5,85,Costas e bíceps
+2026-01-15,Rosca Bayesiana (Cabo),Braços,2,10,11.5,85,Costas e bíceps
+2026-01-15,Rosca Bayesiana (Cabo),Braços,3,9,11.5,85,Costas e bíceps
+2026-01-15,Rosca Scott (Halter),Braços,1,8,25.0,85,Costas e bíceps
+2026-01-15,Rosca Scott (Halter),Braços,2,7,25.0,85,Costas e bíceps
+2026-01-15,Rosca Scott (Halter),Braços,3,6,28.0,85,Costas e bíceps
+2026-01-15,Pulldown (Corda),Costas,1,10,26.5,85,Costas e bíceps
+2026-01-15,Pulldown (Corda),Costas,2,10,28.5,85,Costas e bíceps
+2026-01-20,Flexora (Máquina),Pernas,1,10,72.5,81,Lower
+2026-01-20,Flexora (Máquina),Pernas,2,9,75.0,81,Lower
+2026-01-20,Flexora (Máquina),Pernas,3,7,75.0,81,Lower
+2026-01-20,Extensora (Máquina),Pernas,1,9,110.0,81,Lower
+2026-01-20,Extensora (Máquina),Pernas,2,9,110.0,81,Lower
+2026-01-20,Extensora (Máquina),Pernas,3,7,115.0,81,Lower
+2026-01-20,Agachamento Hack,Pernas,1,7,120.0,81,Lower
+2026-01-20,Agachamento Hack,Pernas,2,7,120.0,81,Lower
+2026-01-20,Agachamento Hack,Pernas,3,4,140.0,81,Lower
+2026-01-20,Panturrilha (Máquina),Pernas,1,12,80.0,81,Lower
+2026-01-20,Panturrilha (Máquina),Pernas,2,11,80.0,81,Lower
+2026-01-20,Panturrilha (Máquina),Pernas,3,10,80.0,81,Lower
+2026-01-20,Panturrilha (Máquina),Pernas,4,8,87.5,81,Lower
+2026-01-20,Adutora,Pernas,1,15,65.0,81,Lower
+2026-01-20,Adutora,Pernas,2,10,85.0,81,Lower
+2026-01-20,Adutora,Pernas,3,9,95.0,81,Lower
+2026-01-20,Abdutora,Pernas,1,9,50.0,81,Lower
+2026-01-20,Abdutora,Pernas,2,12,57.5,81,Lower
+2026-01-20,Abdutora,Pernas,3,10,65.0,81,Lower
+2026-01-24,Desenvolvimento (Máquina),Ombro,1,10,20.0,66,Peito/Triceps/Ombro
+2026-01-24,Desenvolvimento (Máquina),Ombro,2,7,30.0,66,Peito/Triceps/Ombro
+2026-01-24,Desenvolvimento (Máquina),Ombro,3,6,30.0,66,Peito/Triceps/Ombro
+2026-01-24,Crossover,Peito,1,10,11.0,66,Peito/Triceps/Ombro
+2026-01-24,Crossover,Peito,2,11,11.5,66,Peito/Triceps/Ombro
+2026-01-24,Crossover,Peito,3,10,13.5,66,Peito/Triceps/Ombro
+2026-01-24,Supino Inclinado (Halteres),Peito,1,9,24.0,66,Peito/Triceps/Ombro
+2026-01-24,Supino Inclinado (Halteres),Peito,2,8,24.0,66,Peito/Triceps/Ombro
+2026-01-24,Supino Inclinado (Halteres),Peito,3,9,24.0,66,Peito/Triceps/Ombro
+2026-01-24,Tríceps Francês (Cabo),Braços,1,9,16.5,66,Peito/Triceps/Ombro
+2026-01-24,Tríceps Francês (Cabo),Braços,2,8,18.5,66,Peito/Triceps/Ombro
+2026-01-24,Tríceps Francês (Cabo),Braços,3,6,18.5,66,Peito/Triceps/Ombro
+2026-01-24,Tríceps Pulley,Braços,1,9,28.5,66,Peito/Triceps/Ombro
+2026-01-24,Supino (Máquina),Peito,1,7,50.0,66,Peito/Triceps/Ombro
+2026-01-24,Supino (Máquina),Peito,2,5,55.0,66,Peito/Triceps/Ombro
+2026-01-24,Tríceps Testa,Braços,1,8,18.0,66,Peito/Triceps/Ombro
+2026-01-24,Tríceps Testa,Braços,2,8,18.0,66,Peito/Triceps/Ombro
+2026-01-24,Tríceps Testa,Braços,3,8,18.0,66,Peito/Triceps/Ombro
+2026-01-27,Flexora (Máquina),Pernas,1,10,72.5,60,Lower
+2026-01-27,Flexora (Máquina),Pernas,2,14,75.0,60,Lower
+2026-01-27,Flexora (Máquina),Pernas,3,5,75.0,60,Lower
+2026-01-27,Extensora (Máquina),Pernas,1,10,110.0,60,Lower
+2026-01-27,Extensora (Máquina),Pernas,2,9,110.0,60,Lower
+2026-01-27,Extensora (Máquina),Pernas,3,7,115.0,60,Lower
+2026-01-27,Agachamento Hack,Pernas,1,6,120.0,60,Lower
+2026-01-27,Agachamento Hack,Pernas,2,6,120.0,60,Lower
+2026-01-27,Afundo (Halteres),Pernas,1,8,30.0,60,Lower
+2026-01-27,Afundo (Halteres),Pernas,2,7,40.0,60,Lower
+2026-01-27,Afundo (Halteres),Pernas,3,6,40.0,60,Lower
+2026-01-27,Adutora,Pernas,1,15,65.0,60,Lower
+2026-01-27,Adutora,Pernas,2,10,85.0,60,Lower
+2026-01-27,Adutora,Pernas,3,9,95.0,60,Lower
+2026-01-29,Remada Curvada (Barra),Costas,1,10,30.0,93,Costas e bíceps
+2026-01-29,Remada Curvada (Barra),Costas,2,8,40.0,93,Costas e bíceps
+2026-01-29,Remada Curvada (Barra),Costas,3,6,50.0,93,Costas e bíceps
+2026-01-29,Remada Curvada (Barra),Costas,4,5,50.0,93,Costas e bíceps
+2026-01-29,Remada Articulada,Costas,1,10,40.0,93,Costas e bíceps
+2026-01-29,Remada Articulada,Costas,2,7,50.0,93,Costas e bíceps
+2026-01-29,Remada Articulada,Costas,3,5,50.0,93,Costas e bíceps
+2026-01-29,Puxada Frente (Máquina),Costas,1,10,20.0,93,Costas e bíceps
+2026-01-29,Puxada Frente (Máquina),Costas,2,10,35.0,93,Costas e bíceps
+2026-01-29,Puxada Frente (Máquina),Costas,3,10,35.0,93,Costas e bíceps
+2026-01-29,Puxada Frente (Máquina),Costas,4,5,37.5,93,Costas e bíceps
+2026-01-29,Rosca Martelo (Halteres),Braços,1,10,14.0,93,Costas e bíceps
+2026-01-29,Rosca Martelo (Halteres),Braços,2,10,14.0,93,Costas e bíceps
+2026-01-29,Rosca Martelo (Halteres),Braços,3,7,16.0,93,Costas e bíceps
+2026-01-29,Rosca Bayesiana (Cabo),Braços,1,11,11.0,93,Costas e bíceps
+2026-01-29,Rosca Bayesiana (Cabo),Braços,2,10,11.5,93,Costas e bíceps
+2026-01-29,Rosca Bayesiana (Cabo),Braços,3,9,11.5,93,Costas e bíceps
+2026-01-29,Rosca Scott (Halter),Braços,1,7,25.0,93,Costas e bíceps
+2026-01-29,Rosca Scott (Halter),Braços,2,6,25.0,93,Costas e bíceps
+2026-01-29,Rosca Scott (Halter),Braços,3,6,25.0,93,Costas e bíceps
+2026-01-29,Pulldown (Corda),Costas,1,10,26.5,93,Costas e bíceps
+2026-01-29,Pulldown (Corda),Costas,2,10,26.5,93,Costas e bíceps
+2026-01-29,Abdominal Tesoura,Abdômen,1,30,0.0,93,Costas e bíceps
+2026-01-31,Flexora (Máquina),Pernas,1,8,72.5,67,Lower
+2026-01-31,Flexora (Máquina),Pernas,2,8,75.0,67,Lower
+2026-01-31,Flexora (Máquina),Pernas,3,6,75.0,67,Lower
+2026-01-31,Extensora (Máquina),Pernas,1,8,110.0,67,Lower
+2026-01-31,Extensora (Máquina),Pernas,2,8,110.0,67,Lower
+2026-01-31,Extensora (Máquina),Pernas,3,7,115.0,67,Lower
+2026-01-31,Agachamento Hack,Pernas,1,8,120.0,67,Lower
+2026-01-31,Agachamento Hack,Pernas,2,6,120.0,67,Lower
+2026-01-31,Agachamento Hack,Pernas,3,6,140.0,67,Lower
+2026-01-31,Afundo (Halteres),Pernas,1,9,30.0,67,Lower
+2026-01-31,Afundo (Halteres),Pernas,2,7,40.0,67,Lower
+2026-01-31,Afundo (Halteres),Pernas,3,6,40.0,67,Lower
+2026-01-31,Panturrilha (Máquina),Pernas,1,12,80.0,67,Lower
+2026-02-10,Flexora (Máquina),Pernas,1,9,72.5,63,Lower
+2026-02-10,Flexora (Máquina),Pernas,2,9,72.5,63,Lower
+2026-02-10,Flexora (Máquina),Pernas,3,7,75.0,63,Lower
+2026-02-10,Extensora (Máquina),Pernas,1,6,110.0,63,Lower
+2026-02-10,Extensora (Máquina),Pernas,2,6,110.0,63,Lower
+2026-02-10,Afundo (Halteres),Pernas,1,9,30.0,63,Lower
+2026-02-10,Afundo (Halteres),Pernas,2,7,40.0,63,Lower
+2026-02-10,Afundo (Halteres),Pernas,3,6,40.0,63,Lower
+2026-02-10,Stiff (Halteres),Pernas,1,6,48.0,63,Lower
+2026-02-10,Stiff (Halteres),Pernas,2,6,48.0,63,Lower
+2026-02-10,Stiff (Halteres),Pernas,3,6,48.0,63,Lower
+2026-02-10,Adutora,Pernas,1,12,65.0,63,Lower
+2026-02-10,Adutora,Pernas,2,10,85.0,63,Lower
+2026-02-10,Adutora,Pernas,3,9,95.0,63,Lower
+2026-02-13,Desenvolvimento (Máquina),Ombro,1,9,30.0,77,Peito/Triceps/Ombro
+2026-02-13,Desenvolvimento (Máquina),Ombro,2,9,30.0,77,Peito/Triceps/Ombro
+2026-02-13,Desenvolvimento (Máquina),Ombro,3,6,30.0,77,Peito/Triceps/Ombro
+2026-02-13,Crossover,Peito,1,10,11.0,77,Peito/Triceps/Ombro
+2026-02-13,Crossover,Peito,2,10,11.5,77,Peito/Triceps/Ombro
+2026-02-13,Crossover,Peito,3,10,13.5,77,Peito/Triceps/Ombro
+2026-02-13,Crossover Baixo,Peito,1,10,9.5,77,Peito/Triceps/Ombro
+2026-02-13,Crossover Baixo,Peito,2,8,11.5,77,Peito/Triceps/Ombro
+2026-02-13,Crossover Baixo,Peito,3,8,11.5,77,Peito/Triceps/Ombro
+2026-02-13,Supino Inclinado (Halteres),Peito,1,8,24.0,77,Peito/Triceps/Ombro
+2026-02-13,Supino Inclinado (Halteres),Peito,2,9,24.0,77,Peito/Triceps/Ombro
+2026-02-13,Supino Inclinado (Halteres),Peito,3,9,24.0,77,Peito/Triceps/Ombro
+2026-02-13,Tríceps Pulley,Braços,1,9,28.5,77,Peito/Triceps/Ombro
+2026-02-13,Tríceps Pulley,Braços,2,8,28.5,77,Peito/Triceps/Ombro
+2026-02-13,Tríceps Pulley,Braços,3,7,28.5,77,Peito/Triceps/Ombro
+2026-02-13,Tríceps Pulley,Braços,4,5,31.0,77,Peito/Triceps/Ombro
+2026-02-13,Supino (Máquina),Peito,1,9,50.0,77,Peito/Triceps/Ombro
+2026-02-13,Supino (Máquina),Peito,2,8,50.0,77,Peito/Triceps/Ombro
+2026-02-13,Tríceps Testa,Braços,1,9,18.0,77,Peito/Triceps/Ombro
+2026-02-13,Tríceps Testa,Braços,2,9,21.0,77,Peito/Triceps/Ombro
+2026-02-13,Tríceps Testa,Braços,3,8,21.0,77,Peito/Triceps/Ombro
+2026-02-16,Puxada Frente (Cabo),Costas,1,9,75.0,93,Upper
+2026-02-16,Puxada Frente (Cabo),Costas,2,9,75.0,93,Upper
+2026-02-16,Puxada Frente (Cabo),Costas,3,7,77.5,93,Upper
+2026-02-16,Crucifixo (Máquina),Peito,1,14,70.5,93,Upper
+2026-02-16,Crucifixo (Máquina),Peito,2,6,80.0,93,Upper
+2026-02-16,Crucifixo (Máquina),Peito,3,7,85.0,93,Upper
+2026-02-16,Remada Articulada,Costas,1,9,40.0,93,Upper
+2026-02-16,Remada Articulada,Costas,2,8,40.0,93,Upper
+2026-02-16,Remada Articulada,Costas,3,10,50.0,93,Upper
+2026-02-16,Rosca Martelo (Halteres),Braços,1,10,16.0,93,Upper
+2026-02-16,Rosca Martelo (Halteres),Braços,2,8,16.0,93,Upper
+2026-02-16,Rosca Martelo (Halteres),Braços,3,7,16.0,93,Upper
+2026-02-16,Rosca Martelo (Halteres),Braços,4,5,16.0,93,Upper
+2026-02-16,Supino Inclinado (Halteres),Peito,1,9,26.0,93,Upper
+2026-02-16,Supino Inclinado (Halteres),Peito,2,8,26.0,93,Upper
+2026-02-16,Supino Inclinado (Halteres),Peito,3,7,27.0,93,Upper
+2026-02-16,Elevação Lateral (Cabo),Ombro,1,10,10.0,93,Upper
+2026-02-16,Elevação Lateral (Cabo),Ombro,2,10,10.0,93,Upper
+2026-02-16,Elevação Lateral (Cabo),Ombro,3,10,11.5,93,Upper
+2026-02-16,Elevação Lateral (Cabo),Ombro,4,9,11.0,93,Upper
+2026-02-16,Elevação Lateral (Cabo),Ombro,5,9,12.0,93,Upper
+2026-02-16,Elevação Lateral (Cabo),Ombro,6,8,12.0,93,Upper
+2026-02-16,Tríceps Pulley,Braços,1,10,28.5,93,Upper
+2026-02-18,Flexora (Máquina),Pernas,1,9,72.5,89,Lower
+2026-02-18,Flexora (Máquina),Pernas,2,9,72.5,89,Lower
+2026-02-18,Flexora (Máquina),Pernas,3,9,75.0,89,Lower
+2026-02-18,Extensora (Máquina),Pernas,1,10,110.0,89,Lower
+2026-02-18,Extensora (Máquina),Pernas,2,9,110.0,89,Lower
+2026-02-18,Extensora (Máquina),Pernas,3,7,115.0,89,Lower
+2026-02-18,Agachamento Hack,Pernas,1,12,120.0,89,Lower
+2026-02-18,Agachamento Hack,Pernas,2,8,120.0,89,Lower
+2026-02-18,Agachamento Hack,Pernas,3,6,140.0,89,Lower
+2026-02-18,Stiff (Halteres),Pernas,1,6,48.0,89,Lower
+2026-02-18,Stiff (Halteres),Pernas,2,6,48.0,89,Lower
+2026-02-18,Stiff (Halteres),Pernas,3,6,48.0,89,Lower
+2026-02-18,Leg Press (Máquina),Pernas,1,8,160.0,89,Lower
+2026-02-19,Remada Curvada (Barra),Costas,1,10,30.0,71,Costas e bíceps
+2026-02-19,Remada Curvada (Barra),Costas,2,9,40.0,71,Costas e bíceps
+2026-02-19,Remada Curvada (Barra),Costas,3,7,50.0,71,Costas e bíceps
+2026-02-19,Remada Curvada (Barra),Costas,4,7,50.0,71,Costas e bíceps
+2026-02-19,Remada Articulada,Costas,1,10,40.0,71,Costas e bíceps
+2026-02-19,Remada Articulada,Costas,2,9,45.0,71,Costas e bíceps
+2026-02-19,Remada Articulada,Costas,3,5,50.0,71,Costas e bíceps
+2026-02-19,Puxada Frente (Máquina),Costas,1,10,20.0,71,Costas e bíceps
+2026-02-19,Puxada Frente (Máquina),Costas,2,9,37.5,71,Costas e bíceps
+2026-02-19,Puxada Frente (Máquina),Costas,3,9,37.5,71,Costas e bíceps
+2026-02-19,Puxada Frente (Máquina),Costas,4,4,41.0,71,Costas e bíceps
+2026-02-19,Rosca Martelo (Halteres),Braços,1,9,16.0,71,Costas e bíceps
+2026-02-19,Rosca Martelo (Halteres),Braços,2,8,16.0,71,Costas e bíceps
+2026-02-19,Rosca Martelo (Halteres),Braços,3,7,16.0,71,Costas e bíceps
+2026-02-19,Rosca Scott (Halter),Braços,1,7,25.0,71,Costas e bíceps
+2026-02-19,Rosca Scott (Halter),Braços,2,7,25.0,71,Costas e bíceps
+2026-02-19,Rosca Scott (Halter),Braços,3,6,25.0,71,Costas e bíceps
+2026-02-19,Pulldown (Corda),Costas,1,8,26.5,71,Costas e bíceps
+2026-02-19,Pulldown (Corda),Costas,2,10,26.5,71,Costas e bíceps
+2026-02-19,Abdominal Tesoura,Abdômen,1,30,0.0,71,Costas e bíceps
+2026-02-20,Crossover,Peito,1,10,11.0,77,Peito/Triceps/Ombro
+2026-02-20,Crossover,Peito,2,11,13.5,77,Peito/Triceps/Ombro
+2026-02-20,Crossover,Peito,3,7,14.0,77,Peito/Triceps/Ombro
+2026-02-20,Crossover Baixo,Peito,1,10,9.5,77,Peito/Triceps/Ombro
+2026-02-20,Crossover Baixo,Peito,2,10,11.5,77,Peito/Triceps/Ombro
+2026-02-20,Crossover Baixo,Peito,3,10,11.5,77,Peito/Triceps/Ombro
+2026-02-20,Supino Inclinado (Halteres),Peito,1,8,24.0,77,Peito/Triceps/Ombro
+2026-02-20,Supino Inclinado (Halteres),Peito,2,7,24.0,77,Peito/Triceps/Ombro
+2026-02-20,Tríceps Francês (Cabo),Braços,1,7,18.5,77,Peito/Triceps/Ombro
+2026-02-20,Tríceps Francês (Cabo),Braços,2,8,18.5,77,Peito/Triceps/Ombro
+2026-02-20,Tríceps Francês (Cabo),Braços,3,8,18.5,77,Peito/Triceps/Ombro
+2026-02-20,Elevação Lateral (Halteres),Ombro,1,9,10.0,77,Peito/Triceps/Ombro
+2026-02-20,Elevação Lateral (Halteres),Ombro,2,8,10.0,77,Peito/Triceps/Ombro
+2026-02-20,Elevação Lateral (Halteres),Ombro,3,8,10.0,77,Peito/Triceps/Ombro
+2026-02-20,Supino (Máquina),Peito,1,9,50.0,77,Peito/Triceps/Ombro
+2026-02-20,Supino (Máquina),Peito,2,8,55.0,77,Peito/Triceps/Ombro
+2026-02-20,Tríceps Testa,Braços,1,9,18.0,77,Peito/Triceps/Ombro
+2026-02-20,Tríceps Testa,Braços,2,9,21.0,77,Peito/Triceps/Ombro
+2026-02-20,Tríceps Testa,Braços,3,8,21.0,77,Peito/Triceps/Ombro
+2026-02-21,Flexora (Máquina),Pernas,1,15,72.5,71,Lower
+2026-02-21,Extensora (Máquina),Pernas,1,7,115.0,71,Lower
+2026-02-21,Extensora (Máquina),Pernas,2,8,115.0,71,Lower
+2026-02-21,Extensora (Máquina),Pernas,3,5,117.5,71,Lower
+2026-02-21,Agachamento Hack,Pernas,1,9,100.0,71,Lower
+2026-02-21,Agachamento Hack,Pernas,2,10,120.0,71,Lower
+2026-02-21,Agachamento Hack,Pernas,3,6,140.0,71,Lower
+2026-02-21,Leg Press (Máquina),Pernas,1,8,160.0,71,Lower
+2026-02-21,Leg Press (Máquina),Pernas,2,8,160.0,71,Lower
+2026-02-21,Panturrilha (Máquina),Pernas,1,12,80.0,71,Lower
+2026-02-21,Panturrilha (Máquina),Pernas,2,11,80.0,71,Lower
+2026-02-21,Panturrilha (Máquina),Pernas,3,10,80.0,71,Lower
+2026-02-21,Panturrilha (Máquina),Pernas,4,8,87.5,71,Lower
+2026-02-24,Puxada Frente (Cabo),Costas,1,9,75.0,72,Upper
+2026-02-24,Puxada Frente (Cabo),Costas,2,9,75.0,72,Upper
+2026-02-24,Puxada Frente (Cabo),Costas,3,7,77.5,72,Upper
+2026-02-24,Crucifixo (Máquina),Peito,1,9,72.5,72,Upper
+2026-02-24,Crucifixo (Máquina),Peito,2,7,80.0,72,Upper
+2026-02-24,Crucifixo (Máquina),Peito,3,7,85.0,72,Upper
+2026-02-24,Rosca Martelo (Halteres),Braços,1,10,16.0,72,Upper
+2026-02-24,Rosca Martelo (Halteres),Braços,2,8,16.0,72,Upper
+2026-02-24,Rosca Martelo (Halteres),Braços,3,5,16.0,72,Upper
+2026-02-24,Rosca Martelo (Halteres),Braços,4,5,16.0,72,Upper
+2026-02-24,Supino Inclinado (Halteres),Peito,1,9,26.0,72,Upper
+2026-02-24,Supino Inclinado (Halteres),Peito,2,6,26.0,72,Upper
+2026-02-24,Supino Inclinado (Halteres),Peito,3,7,27.0,72,Upper
+2026-02-24,Elevação Lateral (Cabo),Ombro,1,10,10.0,72,Upper
+2026-02-24,Elevação Lateral (Cabo),Ombro,2,10,10.0,72,Upper
+2026-02-24,Elevação Lateral (Cabo),Ombro,3,10,11.5,72,Upper
+2026-02-24,Elevação Lateral (Cabo),Ombro,4,9,11.0,72,Upper
+2026-02-24,Elevação Lateral (Cabo),Ombro,5,9,12.0,72,Upper
+2026-02-24,Elevação Lateral (Cabo),Ombro,6,8,12.0,72,Upper
+2026-02-25,Flexora (Máquina),Pernas,1,9,77.5,69,Lower
+2026-02-25,Flexora (Máquina),Pernas,2,8,77.5,69,Lower
+2026-02-25,Flexora (Máquina),Pernas,3,8,77.5,69,Lower
+2026-02-25,Extensora (Máquina),Pernas,1,6,115.0,69,Lower
+2026-02-25,Extensora (Máquina),Pernas,2,7,115.0,69,Lower
+2026-02-25,Extensora (Máquina),Pernas,3,5,117.5,69,Lower
+2026-02-25,Agachamento Hack,Pernas,1,12,100.0,69,Lower
+2026-02-25,Agachamento Hack,Pernas,2,8,120.0,69,Lower
+2026-02-25,Agachamento Hack,Pernas,3,10,140.0,69,Lower
+2026-02-25,Panturrilha (Máquina),Pernas,1,12,80.0,69,Lower
+2026-02-25,Panturrilha (Máquina),Pernas,2,9,87.5,69,Lower
+2026-02-25,Panturrilha (Máquina),Pernas,3,8,87.5,69,Lower
+2026-02-25,Panturrilha (Máquina),Pernas,4,8,95.0,69,Lower
+2026-02-25,Adutora,Pernas,1,11,82.0,69,Lower
+2026-02-25,Adutora,Pernas,2,10,95.0,69,Lower
+2026-02-25,Adutora,Pernas,3,9,95.0,69,Lower
+2026-02-27,Desenvolvimento (Máquina),Ombro,1,10,30.0,78,Peito/Triceps/Ombro
+2026-02-27,Desenvolvimento (Máquina),Ombro,2,7,35.0,78,Peito/Triceps/Ombro
+2026-02-27,Desenvolvimento (Máquina),Ombro,3,7,35.0,78,Peito/Triceps/Ombro
+2026-02-27,Crossover,Peito,1,10,11.0,78,Peito/Triceps/Ombro
+2026-02-27,Crossover,Peito,2,11,13.5,78,Peito/Triceps/Ombro
+2026-02-27,Crossover,Peito,3,8,14.0,78,Peito/Triceps/Ombro
+2026-02-27,Crossover Baixo,Peito,1,10,9.5,78,Peito/Triceps/Ombro
+2026-02-27,Crossover Baixo,Peito,2,8,11.5,78,Peito/Triceps/Ombro
+2026-02-27,Crossover Baixo,Peito,3,10,11.5,78,Peito/Triceps/Ombro
+2026-02-27,Supino Inclinado (Halteres),Peito,1,8,24.0,78,Peito/Triceps/Ombro
+2026-02-27,Supino Inclinado (Halteres),Peito,2,7,30.0,78,Peito/Triceps/Ombro
+2026-02-27,Supino Inclinado (Halteres),Peito,3,5,35.0,78,Peito/Triceps/Ombro
+2026-02-27,Tríceps Francês (Cabo),Braços,1,10,18.5,78,Peito/Triceps/Ombro
+2026-02-27,Tríceps Francês (Cabo),Braços,2,8,21.5,78,Peito/Triceps/Ombro
+2026-02-27,Tríceps Francês (Cabo),Braços,3,4,21.5,78,Peito/Triceps/Ombro
+2026-02-27,Supino (Máquina),Peito,1,8,55.0,78,Peito/Triceps/Ombro
+2026-02-27,Supino (Máquina),Peito,2,6,57.5,78,Peito/Triceps/Ombro
+2026-02-27,Tríceps Testa,Braços,1,10,21.5,78,Peito/Triceps/Ombro
+2026-02-27,Tríceps Testa,Braços,2,8,23.5,78,Peito/Triceps/Ombro
+2026-02-27,Tríceps Testa,Braços,3,8,23.5,78,Peito/Triceps/Ombro
+2026-03-02,Puxada Frente (Cabo),Costas,1,9,75.0,67,Upper
+2026-03-02,Puxada Frente (Cabo),Costas,2,9,75.0,67,Upper
+2026-03-02,Puxada Frente (Cabo),Costas,3,9,77.5,67,Upper
+2026-03-02,Crucifixo (Máquina),Peito,1,11,77.5,67,Upper
+2026-03-02,Crucifixo (Máquina),Peito,2,8,80.0,67,Upper
+2026-03-02,Crucifixo (Máquina),Peito,3,7,85.0,67,Upper
+2026-03-02,Remada Articulada,Costas,1,9,40.0,67,Upper
+2026-03-02,Remada Articulada,Costas,2,8,40.0,67,Upper
+2026-03-02,Remada Articulada,Costas,3,7,40.0,67,Upper
+2026-03-02,Rosca Martelo (Halteres),Braços,1,10,16.0,67,Upper
+2026-03-02,Rosca Martelo (Halteres),Braços,2,8,16.0,67,Upper
+2026-03-02,Rosca Martelo (Halteres),Braços,3,5,16.0,67,Upper
+2026-03-02,Supino Inclinado (Halteres),Peito,1,9,26.5,67,Upper
+2026-03-02,Supino Inclinado (Halteres),Peito,2,6,26.0,67,Upper
+2026-03-02,Supino Inclinado (Halteres),Peito,3,7,27.0,67,Upper
+2026-03-02,Tríceps Pulley,Braços,1,9,28.5,67,Upper
+2026-03-02,Tríceps Pulley,Braços,2,9,28.5,67,Upper
+2026-03-02,Tríceps Pulley,Braços,3,5,32.5,67,Upper
+2026-03-02,Tríceps Pulley,Braços,4,5,32.5,67,Upper
+2026-03-04,Extensora (Máquina),Pernas,1,8,115.0,50,Lower
+2026-03-04,Extensora (Máquina),Pernas,2,7,115.0,50,Lower
+2026-03-04,Extensora (Máquina),Pernas,3,5,117.5,50,Lower
+2026-03-04,Afundo (Halteres),Pernas,1,9,30.0,50,Lower
+2026-03-04,Afundo (Halteres),Pernas,2,8,40.0,50,Lower
+2026-03-04,Afundo (Halteres),Pernas,3,6,40.0,50,Lower
+2026-03-04,Leg Press (Máquina),Pernas,1,8,160.0,50,Lower
+2026-03-05,Remada Curvada (Barra),Costas,1,10,40.0,55,Costas e bíceps
+2026-03-05,Remada Curvada (Barra),Costas,2,7,50.0,55,Costas e bíceps
+2026-03-05,Remada Curvada (Barra),Costas,3,6,50.0,55,Costas e bíceps
+2026-03-05,Remada Articulada,Costas,1,10,40.0,55,Costas e bíceps
+2026-03-05,Remada Articulada,Costas,2,9,45.0,55,Costas e bíceps
+2026-03-05,Remada Articulada,Costas,3,5,50.0,55,Costas e bíceps
+2026-03-05,Puxada Frente (Máquina),Costas,1,10,20.0,55,Costas e bíceps
+2026-03-05,Puxada Frente (Máquina),Costas,2,9,37.5,55,Costas e bíceps
+2026-03-05,Puxada Frente (Máquina),Costas,3,9,37.5,55,Costas e bíceps
+2026-03-05,Puxada Frente (Máquina),Costas,4,6,41.0,55,Costas e bíceps
+2026-03-05,Rosca Bayesiana (Cabo),Braços,1,11,11.0,55,Costas e bíceps
+2026-03-05,Rosca Bayesiana (Cabo),Braços,2,10,11.5,55,Costas e bíceps
+2026-03-05,Rosca Bayesiana (Cabo),Braços,3,9,11.5,55,Costas e bíceps
+2026-03-05,Rosca Scott (Halter),Braços,1,7,25.0,55,Costas e bíceps
+2026-03-05,Rosca Scott (Halter),Braços,2,8,25.0,55,Costas e bíceps
+2026-03-05,Rosca Scott (Halter),Braços,3,6,25.0,55,Costas e bíceps
+2026-03-06,Desenvolvimento (Máquina),Ombro,1,10,30.0,75,Peito/Triceps/Ombro
+2026-03-06,Desenvolvimento (Máquina),Ombro,2,7,35.0,75,Peito/Triceps/Ombro
+2026-03-06,Desenvolvimento (Máquina),Ombro,3,7,35.0,75,Peito/Triceps/Ombro
+2026-03-06,Crossover,Peito,1,10,11.0,75,Peito/Triceps/Ombro
+2026-03-06,Crossover,Peito,2,10,13.5,75,Peito/Triceps/Ombro
+2026-03-06,Crossover,Peito,3,6,16.5,75,Peito/Triceps/Ombro
+2026-03-06,Crossover Baixo,Peito,1,8,13.5,75,Peito/Triceps/Ombro
+2026-03-06,Crossover Baixo,Peito,2,8,13.5,75,Peito/Triceps/Ombro
+2026-03-06,Crossover Baixo,Peito,3,7,13.5,75,Peito/Triceps/Ombro
+2026-03-06,Supino Inclinado (Halteres),Peito,1,8,24.0,75,Peito/Triceps/Ombro
+2026-03-06,Supino Inclinado (Halteres),Peito,2,7,30.0,75,Peito/Triceps/Ombro
+2026-03-06,Tríceps Francês (Cabo),Braços,1,6,21.5,75,Peito/Triceps/Ombro
+2026-03-06,Tríceps Francês (Cabo),Braços,2,6,21.5,75,Peito/Triceps/Ombro
+2026-03-06,Tríceps Francês (Cabo),Braços,3,7,21.5,75,Peito/Triceps/Ombro
+2026-03-06,Supino (Máquina),Peito,1,6,55.0,75,Peito/Triceps/Ombro
+2026-03-06,Supino (Máquina),Peito,2,6,57.5,75,Peito/Triceps/Ombro
+2026-03-06,Tríceps Testa,Braços,1,10,21.5,75,Peito/Triceps/Ombro
+2026-03-06,Tríceps Testa,Braços,2,8,23.5,75,Peito/Triceps/Ombro
+2026-03-06,Tríceps Testa,Braços,3,8,23.5,75,Peito/Triceps/Ombro
+2026-03-09,Puxada Frente (Cabo),Costas,1,9,75.0,75,Upper
+2026-03-09,Puxada Frente (Cabo),Costas,2,9,75.0,75,Upper
+2026-03-09,Puxada Frente (Cabo),Costas,3,9,77.5,75,Upper
+2026-03-09,Crucifixo (Máquina),Peito,1,11,77.5,75,Upper
+2026-03-09,Crucifixo (Máquina),Peito,2,8,80.0,75,Upper
+2026-03-09,Crucifixo (Máquina),Peito,3,7,85.0,75,Upper
+2026-03-09,Rosca Martelo (Halteres),Braços,1,10,16.0,75,Upper
+2026-03-09,Rosca Martelo (Halteres),Braços,2,8,16.0,75,Upper
+2026-03-09,Rosca Martelo (Halteres),Braços,3,5,16.0,75,Upper
+2026-03-09,Supino Inclinado (Halteres),Peito,1,7,26.5,75,Upper
+2026-03-09,Supino Inclinado (Halteres),Peito,2,6,26.0,75,Upper
+2026-03-09,Elevação Lateral (Cabo),Ombro,1,10,10.0,75,Upper
+2026-03-09,Elevação Lateral (Cabo),Ombro,2,10,10.0,75,Upper
+2026-03-09,Elevação Lateral (Cabo),Ombro,3,10,11.5,75,Upper
+2026-03-09,Elevação Lateral (Cabo),Ombro,4,9,11.0,75,Upper
+2026-03-09,Elevação Lateral (Cabo),Ombro,5,9,12.0,75,Upper
+2026-03-09,Elevação Lateral (Cabo),Ombro,6,8,12.0,75,Upper
+2026-03-10,Extensora (Máquina),Pernas,1,9,115.0,74,Lower
+2026-03-10,Extensora (Máquina),Pernas,2,7,117.5,74,Lower
+2026-03-10,Extensora (Máquina),Pernas,3,7,117.5,74,Lower
+2026-03-10,Agachamento Hack,Pernas,1,8,100.0,74,Lower
+2026-03-10,Agachamento Hack,Pernas,2,6,120.0,74,Lower
+2026-03-10,Agachamento Hack,Pernas,3,8,140.0,74,Lower
+2026-03-10,Stiff (Halteres),Pernas,1,8,48.0,74,Lower
+2026-03-10,Stiff (Halteres),Pernas,2,6,48.0,74,Lower
+2026-03-10,Panturrilha (Máquina),Pernas,1,12,80.0,74,Lower
+2026-03-10,Panturrilha (Máquina),Pernas,2,9,87.5,74,Lower
+2026-03-10,Panturrilha (Máquina),Pernas,3,8,87.5,74,Lower
+2026-03-10,Panturrilha (Máquina),Pernas,4,8,95.0,74,Lower
+2026-03-10,Adutora,Pernas,1,11,72.5,74,Lower
+2026-03-10,Adutora,Pernas,2,10,95.0,74,Lower
+2026-03-10,Adutora,Pernas,3,9,95.0,74,Lower
+2026-03-10,Abdutora,Pernas,1,10,72.5,74,Lower
+2026-03-16,Puxada Frente (Cabo),Costas,1,9,75.0,58,Upper
+2026-03-16,Puxada Frente (Cabo),Costas,2,9,75.0,58,Upper
+2026-03-16,Puxada Frente (Cabo),Costas,3,9,77.5,58,Upper
+2026-03-16,Crucifixo (Máquina),Peito,1,9,80.0,58,Upper
+2026-03-16,Crucifixo (Máquina),Peito,2,6,87.5,58,Upper
+2026-03-16,Crucifixo (Máquina),Peito,3,6,87.5,58,Upper
+2026-03-16,Remada Articulada,Costas,1,9,40.0,58,Upper
+2026-03-16,Remada Articulada,Costas,2,8,40.0,58,Upper
+2026-03-16,Remada Articulada,Costas,3,7,40.0,58,Upper
+2026-03-16,Rosca Martelo (Halteres),Braços,1,10,16.0,58,Upper
+2026-03-16,Rosca Martelo (Halteres),Braços,2,8,16.0,58,Upper
+2026-03-16,Supino Inclinado (Halteres),Peito,1,7,26.5,58,Upper
+2026-03-16,Supino Inclinado (Halteres),Peito,2,6,26.0,58,Upper
+2026-03-16,Supino Inclinado (Halteres),Peito,3,7,27.0,58,Upper
+2026-03-16,Tríceps Pulley,Braços,1,9,28.5,58,Upper
+2026-03-16,Tríceps Pulley,Braços,2,9,28.5,58,Upper
+2026-03-16,Tríceps Pulley,Braços,3,5,32.5,58,Upper
+2026-03-17,Flexora (Máquina),Pernas,1,9,77.5,81,Lower
+2026-03-17,Flexora (Máquina),Pernas,2,6,80.0,81,Lower
+2026-03-17,Flexora (Máquina),Pernas,3,6,80.0,81,Lower
+2026-03-17,Extensora (Máquina),Pernas,1,9,115.0,81,Lower
+2026-03-17,Extensora (Máquina),Pernas,2,7,117.5,81,Lower
+2026-03-17,Extensora (Máquina),Pernas,3,9,117.5,81,Lower
+2026-03-17,Agachamento Hack,Pernas,1,12,100.0,81,Lower
+2026-03-17,Agachamento Hack,Pernas,2,8,120.0,81,Lower
+2026-03-17,Agachamento Hack,Pernas,3,6,140.0,81,Lower
+2026-03-17,Panturrilha (Máquina),Pernas,1,12,80.0,81,Lower
+2026-03-17,Panturrilha (Máquina),Pernas,2,9,87.5,81,Lower
+2026-03-17,Adutora,Pernas,1,14,72.5,81,Lower
+2026-03-17,Adutora,Pernas,2,12,95.0,81,Lower
+2026-03-17,Adutora,Pernas,3,9,95.0,81,Lower
+2026-03-19,Remada Curvada (Barra),Costas,1,10,40.0,65,Costas e bíceps
+2026-03-19,Remada Curvada (Barra),Costas,2,9,40.0,65,Costas e bíceps
+2026-03-19,Remada Curvada (Barra),Costas,3,7,50.0,65,Costas e bíceps
+2026-03-19,Remada Curvada (Barra),Costas,4,6,50.0,65,Costas e bíceps
+2026-03-19,Remada Articulada,Costas,1,10,40.0,65,Costas e bíceps
+2026-03-19,Remada Articulada,Costas,2,9,45.0,65,Costas e bíceps
+2026-03-19,Remada Articulada,Costas,3,5,50.0,65,Costas e bíceps
+2026-03-19,Rosca Martelo (Halteres),Braços,1,9,16.0,65,Costas e bíceps
+2026-03-19,Rosca Martelo (Halteres),Braços,2,8,16.0,65,Costas e bíceps
+2026-03-19,Rosca Martelo (Halteres),Braços,3,7,16.0,65,Costas e bíceps
+2026-03-19,Rosca Bayesiana (Cabo),Braços,1,11,11.0,65,Costas e bíceps
+2026-03-19,Rosca Bayesiana (Cabo),Braços,2,10,11.5,65,Costas e bíceps
+2026-03-19,Rosca Bayesiana (Cabo),Braços,3,9,11.5,65,Costas e bíceps
+2026-03-19,Pulldown (Corda),Costas,1,8,26.5,65,Costas e bíceps
+2026-03-19,Pulldown (Corda),Costas,2,10,26.5,65,Costas e bíceps
+2026-03-20,Desenvolvimento (Máquina),Ombro,1,10,30.0,49,Peito/Triceps/Ombro
+2026-03-20,Desenvolvimento (Máquina),Ombro,2,7,35.0,49,Peito/Triceps/Ombro
+2026-03-20,Desenvolvimento (Máquina),Ombro,3,7,35.0,49,Peito/Triceps/Ombro
+2026-03-20,Crossover,Peito,1,10,11.0,49,Peito/Triceps/Ombro
+2026-03-20,Crossover,Peito,2,10,13.5,49,Peito/Triceps/Ombro
+2026-03-20,Tríceps Francês (Cabo),Braços,1,6,21.5,49,Peito/Triceps/Ombro
+2026-03-20,Tríceps Francês (Cabo),Braços,2,6,21.5,49,Peito/Triceps/Ombro
+2026-03-20,Supino (Máquina),Peito,1,7,55.0,49,Peito/Triceps/Ombro
+2026-03-20,Supino (Máquina),Peito,2,6,57.5,49,Peito/Triceps/Ombro
+2026-03-20,Tríceps Testa,Braços,1,10,21.5,49,Peito/Triceps/Ombro
+2026-03-20,Tríceps Testa,Braços,2,8,23.5,49,Peito/Triceps/Ombro
+2026-03-23,Puxada Frente (Cabo),Costas,1,8,75.0,77,Upper
+2026-03-23,Puxada Frente (Cabo),Costas,2,7,75.0,77,Upper
+2026-03-23,Puxada Frente (Cabo),Costas,3,7,77.5,77,Upper
+2026-03-23,Supino Inclinado (Halteres),Peito,1,8,30.0,77,Upper
+2026-03-23,Supino Inclinado (Halteres),Peito,2,7,30.0,77,Upper
+2026-03-23,Supino Inclinado (Halteres),Peito,3,5,35.5,77,Upper
+2026-03-23,Crucifixo (Máquina),Peito,1,8,80.0,77,Upper
+2026-03-23,Crucifixo (Máquina),Peito,2,6,87.5,77,Upper
+2026-03-23,Crucifixo (Máquina),Peito,3,5,87.5,77,Upper
+2026-03-23,Remada Baixa (Triângulo),Costas,1,9,38.5,77,Upper
+2026-03-23,Remada Baixa (Triângulo),Costas,2,6,52.5,77,Upper
+2026-03-23,Remada Alta (Halteres),Ombro,1,6,12.0,77,Upper
+2026-03-23,Remada Alta (Halteres),Ombro,2,7,12.0,77,Upper
+2026-03-23,Remada Alta (Halteres),Ombro,3,8,12.0,77,Upper
+2026-03-23,Rosca Martelo (Halteres),Braços,1,9,16.0,77,Upper
+2026-03-23,Rosca Martelo (Halteres),Braços,2,8,16.0,77,Upper
+2026-03-23,Rosca Martelo (Halteres),Braços,3,5,16.0,77,Upper
+2026-03-23,Tríceps Pulley,Braços,1,9,28.5,77,Upper
+2026-03-23,Tríceps Pulley,Braços,2,9,28.5,77,Upper
+2026-03-23,Tríceps Pulley,Braços,3,5,32.5,77,Upper
+2026-03-24,Flexora (Máquina),Pernas,1,9,77.5,61,Lower
+2026-03-24,Flexora (Máquina),Pernas,2,6,80.0,61,Lower
+2026-03-24,Flexora (Máquina),Pernas,3,7,80.0,61,Lower
+2026-03-24,Agachamento Hack,Pernas,1,7,120.0,61,Lower
+2026-03-24,Agachamento Hack,Pernas,2,7,120.0,61,Lower
+2026-03-24,Agachamento Hack,Pernas,3,4,140.0,61,Lower
+2026-03-24,Stiff (Halteres),Pernas,1,7,44.0,61,Lower
+2026-03-24,Stiff (Halteres),Pernas,2,6,44.0,61,Lower
+2026-03-24,Stiff (Halteres),Pernas,3,6,48.0,61,Lower
+2026-03-24,Panturrilha (Máquina),Pernas,1,12,80.0,61,Lower
+2026-03-24,Panturrilha (Máquina),Pernas,2,9,87.5,61,Lower
+2026-03-24,Panturrilha (Máquina),Pernas,3,8,87.5,61,Lower
+2026-03-24,Panturrilha (Máquina),Pernas,4,8,95.0,61,Lower
+2026-03-24,Adutora,Pernas,1,12,90.0,61,Lower
+2026-03-24,Adutora,Pernas,2,8,95.0,61,Lower
+2026-03-24,Adutora,Pernas,3,9,95.0,61,Lower
+2026-03-30,Puxada Frente (Cabo),Costas,1,8,75.0,59,Upper
+2026-03-30,Puxada Frente (Cabo),Costas,2,7,75.0,59,Upper
+2026-03-30,Puxada Frente (Cabo),Costas,3,5,82.5,59,Upper
+2026-03-30,Supino Inclinado (Halteres),Peito,1,6,30.0,59,Upper
+2026-03-30,Supino Inclinado (Halteres),Peito,2,7,30.0,59,Upper
+2026-03-30,Supino Inclinado (Halteres),Peito,3,5,35.5,59,Upper
+2026-03-30,Crucifixo (Máquina),Peito,1,9,80.0,59,Upper
+2026-03-30,Crucifixo (Máquina),Peito,2,6,87.5,59,Upper
+2026-03-30,Crucifixo (Máquina),Peito,3,5,87.5,59,Upper
+2026-03-30,Remada Baixa (Triângulo),Costas,1,7,52.5,59,Upper
+2026-03-30,Remada Baixa (Triângulo),Costas,2,5,52.5,59,Upper
+2026-03-30,Rosca Martelo (Halteres),Braços,1,9,16.0,59,Upper
+2026-03-30,Rosca Martelo (Halteres),Braços,2,9,16.0,59,Upper
+2026-03-30,Tríceps Pulley,Braços,1,7,28.5,59,Upper
+2026-03-30,Tríceps Pulley,Braços,2,8,28.5,59,Upper
+2026-03-30,Tríceps Pulley,Braços,3,5,32.5,59,Upper
+2026-03-31,Flexora (Máquina),Pernas,1,7,77.5,54,Lower
+2026-03-31,Flexora (Máquina),Pernas,2,5,80.0,54,Lower
+2026-03-31,Flexora (Máquina),Pernas,3,4,80.0,54,Lower
+2026-03-31,Agachamento Hack,Pernas,1,7,120.0,54,Lower
+2026-03-31,Agachamento Hack,Pernas,2,8,120.0,54,Lower
+2026-03-31,Agachamento Hack,Pernas,3,5,140.0,54,Lower
+2026-03-31,Stiff (Halteres),Pernas,1,8,44.0,54,Lower
+2026-03-31,Stiff (Halteres),Pernas,2,8,44.0,54,Lower
+2026-03-31,Stiff (Halteres),Pernas,3,6,48.0,54,Lower
+2026-03-31,Panturrilha (Máquina),Pernas,1,12,80.0,54,Lower
+2026-03-31,Panturrilha (Máquina),Pernas,2,11,87.5,54,Lower
+2026-03-31,Panturrilha (Máquina),Pernas,3,8,87.5,54,Lower
+2026-03-31,Panturrilha (Máquina),Pernas,4,8,87.5,54,Lower
+2026-03-31,Adutora,Pernas,1,15,60.0,54,Lower
+2026-03-31,Adutora,Pernas,2,12,95.0,54,Lower
+2026-03-31,Adutora,Pernas,3,9,100.5,54,Lower
+2026-04-01,Remada Curvada (Barra),Costas,1,10,40.0,76,Costas e bíceps
+2026-04-01,Remada Curvada (Barra),Costas,2,9,40.0,76,Costas e bíceps
+2026-04-01,Remada Curvada (Barra),Costas,3,7,50.0,76,Costas e bíceps
+2026-04-01,Remada Curvada (Barra),Costas,4,6,50.0,76,Costas e bíceps
+2026-04-01,Remada Articulada,Costas,1,10,40.0,76,Costas e bíceps
+2026-04-01,Remada Articulada,Costas,2,9,45.0,76,Costas e bíceps
+2026-04-01,Remada Articulada,Costas,3,8,50.0,76,Costas e bíceps
+2026-04-01,Puxada Frente (Máquina),Costas,1,10,20.0,76,Costas e bíceps
+2026-04-01,Puxada Frente (Máquina),Costas,2,8,37.5,76,Costas e bíceps
+2026-04-01,Puxada Frente (Máquina),Costas,3,7,37.5,76,Costas e bíceps
+2026-04-01,Puxada Frente (Máquina),Costas,4,6,41.0,76,Costas e bíceps
+2026-04-01,Rosca Martelo (Halteres),Braços,1,9,16.0,76,Costas e bíceps
+2026-04-01,Rosca Martelo (Halteres),Braços,2,8,16.0,76,Costas e bíceps
+2026-04-01,Rosca Bayesiana (Cabo),Braços,1,11,11.0,76,Costas e bíceps
+2026-04-01,Rosca Bayesiana (Cabo),Braços,2,7,12.5,76,Costas e bíceps
+2026-04-01,Rosca Bayesiana (Cabo),Braços,3,7,12.5,76,Costas e bíceps
+2026-04-01,Rosca Scott (Halter),Braços,1,10,25.0,76,Costas e bíceps
+2026-04-01,Rosca Scott (Halter),Braços,2,8,25.0,76,Costas e bíceps
+2026-04-01,Pulldown (Corda),Costas,1,8,26.5,76,Costas e bíceps
+2026-04-01,Pulldown (Corda),Costas,2,10,26.5,76,Costas e bíceps
+2026-04-06,Puxada Frente (Cabo),Costas,1,10,75.0,63,Upper
+2026-04-06,Puxada Frente (Cabo),Costas,2,8,75.0,63,Upper
+2026-04-06,Puxada Frente (Cabo),Costas,3,4,82.5,63,Upper
+2026-04-06,Supino Inclinado (Halteres),Peito,1,8,30.0,63,Upper
+2026-04-06,Supino Inclinado (Halteres),Peito,2,7,30.0,63,Upper
+2026-04-06,Supino Inclinado (Halteres),Peito,3,5,35.5,63,Upper
+2026-04-06,Crucifixo (Máquina),Peito,1,9,80.0,63,Upper
+2026-04-06,Crucifixo (Máquina),Peito,2,5,87.5,63,Upper
+2026-04-06,Crucifixo (Máquina),Peito,3,4,87.5,63,Upper
+2026-04-06,Remada Baixa (Triângulo),Costas,1,7,52.5,63,Upper
+2026-04-06,Remada Baixa (Triângulo),Costas,2,5,52.5,63,Upper
+2026-04-06,Remada Alta (Halteres),Ombro,1,6,12.0,63,Upper
+2026-04-06,Remada Alta (Halteres),Ombro,2,9,12.0,63,Upper
+2026-04-06,Remada Alta (Halteres),Ombro,3,8,12.0,63,Upper
+2026-04-06,Rosca Martelo (Máquina),Braços,1,8,22.5,63,Upper
+2026-04-06,Rosca Martelo (Máquina),Braços,2,8,22.5,63,Upper
+2026-04-06,Rosca Martelo (Máquina),Braços,3,6,25.0,63,Upper
+2026-04-06,Tríceps Pulley,Braços,1,8,28.5,63,Upper
+2026-04-06,Tríceps Pulley,Braços,2,8,28.5,63,Upper
+2026-04-06,Tríceps Pulley,Braços,3,4,32.5,63,Upper
+2026-04-07,Flexora (Máquina),Pernas,1,9,77.5,60,Lower
+2026-04-07,Flexora (Máquina),Pernas,2,7,80.0,60,Lower
+2026-04-07,Flexora (Máquina),Pernas,3,7,80.0,60,Lower
+2026-04-07,Agachamento Hack,Pernas,1,8,120.0,60,Lower
+2026-04-07,Agachamento Hack,Pernas,2,8,120.0,60,Lower
+2026-04-07,Agachamento Hack,Pernas,3,6,140.0,60,Lower
+2026-04-07,Stiff (Halteres),Pernas,1,9,44.0,60,Lower
+2026-04-07,Stiff (Halteres),Pernas,2,8,44.0,60,Lower
+2026-04-07,Stiff (Halteres),Pernas,3,6,48.0,60,Lower
+2026-04-07,Panturrilha (Máquina),Pernas,1,12,80.0,60,Lower
+2026-04-07,Panturrilha (Máquina),Pernas,2,11,87.5,60,Lower
+2026-04-07,Panturrilha (Máquina),Pernas,3,8,87.5,60,Lower
+2026-04-07,Adutora,Pernas,1,15,60.0,60,Lower
+2026-04-07,Adutora,Pernas,2,8,95.0,60,Lower
+2026-04-07,Adutora,Pernas,3,10,100.5,60,Lower
+2026-04-13,Puxada Frente (Cabo),Costas,1,8,75.0,66,Upper
+2026-04-13,Puxada Frente (Cabo),Costas,2,8,75.0,66,Upper
+2026-04-13,Puxada Frente (Cabo),Costas,3,5,82.5,66,Upper
+2026-04-13,Supino Inclinado (Halteres),Peito,1,8,30.0,66,Upper
+2026-04-13,Supino Inclinado (Halteres),Peito,2,6,30.0,66,Upper
+2026-04-13,Supino Inclinado (Halteres),Peito,3,4,35.5,66,Upper
+2026-04-13,Crucifixo (Máquina),Peito,1,7,80.0,66,Upper
+2026-04-13,Crucifixo (Máquina),Peito,2,5,87.5,66,Upper
+2026-04-13,Crucifixo (Máquina),Peito,3,5,87.5,66,Upper
+2026-04-13,Remada Baixa (Triângulo),Costas,1,8,52.5,66,Upper
+2026-04-13,Remada Baixa (Triângulo),Costas,2,7,52.5,66,Upper
+2026-04-13,Remada Alta (Halteres),Ombro,1,7,10.0,66,Upper
+2026-04-13,Remada Alta (Halteres),Ombro,2,9,10.0,66,Upper
+2026-04-13,Remada Alta (Halteres),Ombro,3,8,12.0,66,Upper
+2026-04-13,Rosca Martelo (Máquina),Braços,1,10,19.0,66,Upper
+2026-04-13,Rosca Martelo (Máquina),Braços,2,7,17.0,66,Upper
+2026-04-13,Rosca Martelo (Máquina),Braços,3,6,19.0,66,Upper
+2026-04-13,Tríceps Pulley,Braços,1,8,33.0,66,Upper
+2026-04-13,Tríceps Pulley,Braços,2,8,33.0,66,Upper
+2026-04-13,Tríceps Pulley,Braços,3,7,32.5,66,Upper
+2026-04-14,Flexora (Máquina),Pernas,1,9,77.5,61,Lower
+2026-04-14,Flexora (Máquina),Pernas,2,6,80.0,61,Lower
+2026-04-14,Flexora (Máquina),Pernas,3,7,80.0,61,Lower
+2026-04-14,Agachamento Hack,Pernas,1,8,120.0,61,Lower
+2026-04-14,Agachamento Hack,Pernas,2,6,120.0,61,Lower
+2026-04-14,Agachamento Hack,Pernas,3,5,140.0,61,Lower
+2026-04-14,Stiff (Halteres),Pernas,1,7,48.0,61,Lower
+2026-04-14,Stiff (Halteres),Pernas,2,7,48.0,61,Lower
+2026-04-14,Stiff (Halteres),Pernas,3,6,48.0,61,Lower
+2026-04-14,Panturrilha (Máquina),Pernas,1,10,82.5,61,Lower
+2026-04-14,Panturrilha (Máquina),Pernas,2,9,87.5,61,Lower
+2026-04-14,Panturrilha (Máquina),Pernas,3,8,95.0,61,Lower
+2026-04-14,Panturrilha (Máquina),Pernas,4,8,87.5,61,Lower
+2026-04-14,Adutora,Pernas,1,11,95.0,61,Lower
+2026-04-14,Adutora,Pernas,2,9,102.5,61,Lower
+2026-04-14,Adutora,Pernas,3,5,102.5,61,Lower
+2026-04-15,Remada Curvada (Barra),Costas,1,8,40.0,80,Costas e bíceps
+2026-04-15,Remada Curvada (Barra),Costas,2,9,40.0,80,Costas e bíceps
+2026-04-15,Remada Curvada (Barra),Costas,3,6,50.0,80,Costas e bíceps
+2026-04-15,Remada Curvada (Barra),Costas,4,6,50.0,80,Costas e bíceps
+2026-04-15,Remada Articulada,Costas,1,9,40.0,80,Costas e bíceps
+2026-04-15,Remada Articulada,Costas,2,8,50.0,80,Costas e bíceps
+2026-04-15,Remada Articulada,Costas,3,8,50.0,80,Costas e bíceps
+2026-04-15,Puxada Frente (Máquina),Costas,1,10,20.0,80,Costas e bíceps
+2026-04-15,Puxada Frente (Máquina),Costas,2,9,37.5,80,Costas e bíceps
+2026-04-15,Puxada Frente (Máquina),Costas,3,9,37.5,80,Costas e bíceps
+2026-04-15,Puxada Frente (Máquina),Costas,4,6,41.0,80,Costas e bíceps
+2026-04-15,Rosca Martelo (Halteres),Braços,1,10,16.0,80,Costas e bíceps
+2026-04-15,Rosca Martelo (Halteres),Braços,2,8,16.0,80,Costas e bíceps
+2026-04-15,Rosca Bayesiana (Cabo),Braços,1,11,11.0,80,Costas e bíceps
+2026-04-15,Rosca Bayesiana (Cabo),Braços,2,7,12.5,80,Costas e bíceps
+2026-04-15,Rosca Bayesiana (Cabo),Braços,3,7,12.5,80,Costas e bíceps
+2026-04-15,Rosca Scott (Halter),Braços,1,8,25.0,80,Costas e bíceps
+2026-04-15,Rosca Scott (Halter),Braços,2,8,25.0,80,Costas e bíceps
+2026-04-15,Pulldown (Corda),Costas,1,7,28.5,80,Costas e bíceps
+2026-04-15,Pulldown (Corda),Costas,2,8,28.5,80,Costas e bíceps
+2026-04-16,Desenvolvimento (Máquina),Ombro,1,8,35.0,63,Peito/Triceps/Ombro
+2026-04-16,Desenvolvimento (Máquina),Ombro,2,8,35.0,63,Peito/Triceps/Ombro
+2026-04-16,Desenvolvimento (Máquina),Ombro,3,7,35.0,63,Peito/Triceps/Ombro
+2026-04-16,Crossover,Peito,1,10,11.0,63,Peito/Triceps/Ombro
+2026-04-16,Crossover,Peito,2,5,13.5,63,Peito/Triceps/Ombro
+2026-04-16,Crossover Baixo,Peito,1,8,13.5,63,Peito/Triceps/Ombro
+2026-04-16,Crossover Baixo,Peito,2,7,13.5,63,Peito/Triceps/Ombro
+2026-04-16,Crossover Baixo,Peito,3,6,13.5,63,Peito/Triceps/Ombro
+2026-04-16,Tríceps Francês (Cabo),Braços,1,7,21.5,63,Peito/Triceps/Ombro
+2026-04-16,Tríceps Francês (Cabo),Braços,2,8,21.5,63,Peito/Triceps/Ombro
+2026-04-16,Elevação Lateral (Halteres),Ombro,1,11,10.0,63,Peito/Triceps/Ombro
+2026-04-16,Elevação Lateral (Halteres),Ombro,2,8,10.0,63,Peito/Triceps/Ombro
+2026-04-16,Elevação Lateral (Halteres),Ombro,3,8,10.0,63,Peito/Triceps/Ombro
+2026-04-16,Tríceps Testa,Braços,1,10,21.5,63,Peito/Triceps/Ombro
+2026-04-16,Tríceps Testa,Braços,2,7,23.5,63,Peito/Triceps/Ombro
+2026-04-16,Supino Inclinado (Smith),Peito,1,8,30.0,63,Peito/Triceps/Ombro
+2026-04-16,Supino Inclinado (Smith),Peito,2,5,35.0,63,Peito/Triceps/Ombro
+2026-04-17,Extensora (Máquina),Pernas,1,8,115.0,60,Lower
+2026-04-17,Extensora (Máquina),Pernas,2,6,122.5,60,Lower
+2026-04-17,Extensora (Máquina),Pernas,3,5,122.5,60,Lower
+2026-04-17,Agachamento Hack,Pernas,1,7,120.0,60,Lower
+2026-04-17,Agachamento Hack,Pernas,2,7,140.0,60,Lower
+2026-04-17,Leg Press (Máquina),Pernas,1,7,160.0,60,Lower
+2026-04-17,Leg Press (Máquina),Pernas,2,6,180.0,60,Lower
+2026-04-17,Panturrilha (Máquina),Pernas,1,9,87.5,60,Lower
+2026-04-17,Panturrilha (Máquina),Pernas,2,9,87.5,60,Lower
+2026-04-17,Panturrilha (Máquina),Pernas,3,8,95.0,60,Lower
+2026-04-17,Panturrilha (Máquina),Pernas,4,8,87.5,60,Lower
+2026-04-17,Afundo Cruzado (Halteres),Pernas,1,6,40.0,60,Lower
+2026-04-17,Afundo Cruzado (Halteres),Pernas,2,6,40.0,60,Lower
+2026-04-22,Puxada Frente (Cabo),Costas,1,10,75.0,71,Upper
+2026-04-22,Puxada Frente (Cabo),Costas,2,8,75.0,71,Upper
+2026-04-22,Puxada Frente (Cabo),Costas,3,6,82.5,71,Upper
+2026-04-22,Supino Inclinado (Halteres),Peito,1,8,30.0,71,Upper
+2026-04-22,Supino Inclinado (Halteres),Peito,2,6,30.0,71,Upper
+2026-04-22,Supino Inclinado (Halteres),Peito,3,5,35.5,71,Upper
+2026-04-22,Crucifixo (Máquina),Peito,1,7,80.0,71,Upper
+2026-04-22,Crucifixo (Máquina),Peito,2,6,87.5,71,Upper
+2026-04-22,Crucifixo (Máquina),Peito,3,5,87.5,71,Upper
+2026-04-22,Remada Baixa (Triângulo),Costas,1,8,52.5,71,Upper
+2026-04-22,Remada Baixa (Triângulo),Costas,2,7,52.5,71,Upper
+2026-04-22,Remada Alta (Halteres),Ombro,1,10,10.0,71,Upper
+2026-04-22,Remada Alta (Halteres),Ombro,2,10,10.0,71,Upper
+2026-04-22,Remada Alta (Halteres),Ombro,3,8,12.0,71,Upper
+2026-04-22,Rosca Martelo (Máquina),Braços,1,10,21.0,71,Upper
+2026-04-22,Rosca Martelo (Máquina),Braços,2,8,22.5,71,Upper
+2026-04-22,Rosca Martelo (Máquina),Braços,3,6,22.75,71,Upper
+2026-04-22,Tríceps Pulley,Braços,1,8,28.0,71,Upper
+2026-04-22,Tríceps Pulley,Braços,2,8,28.5,71,Upper
+2026-04-22,Tríceps Pulley,Braços,3,7,32.5,71,Upper
+2026-04-23,Flexora (Máquina),Pernas,1,10,77.5,64,Lower
+2026-04-23,Flexora (Máquina),Pernas,2,9,80.0,64,Lower
+2026-04-23,Flexora (Máquina),Pernas,3,7,80.0,64,Lower
+2026-04-23,Agachamento Hack,Pernas,1,9,120.0,64,Lower
+2026-04-23,Agachamento Hack,Pernas,2,6,140.0,64,Lower
+2026-04-23,Agachamento Hack,Pernas,3,5,140.0,64,Lower
+2026-04-23,Stiff (Halteres),Pernas,1,7,48.0,64,Lower
+2026-04-23,Stiff (Halteres),Pernas,2,7,48.0,64,Lower
+2026-04-23,Stiff (Halteres),Pernas,3,6,48.0,64,Lower
+2026-04-23,Panturrilha (Máquina),Pernas,1,9,87.5,64,Lower
+2026-04-23,Panturrilha (Máquina),Pernas,2,9,87.5,64,Lower
+2026-04-23,Adutora,Pernas,1,10,95.0,64,Lower
+2026-04-23,Adutora,Pernas,2,9,102.5,64,Lower
+2026-04-23,Adutora,Pernas,3,7,102.5,64,Lower
+2026-04-24,Remada Articulada,Costas,1,8,50.0,60,Costas e bíceps
+2026-04-24,Remada Articulada,Costas,2,8,50.0,60,Costas e bíceps
+2026-04-24,Puxada Frente (Máquina),Costas,1,10,20.0,60,Costas e bíceps
+2026-04-24,Puxada Frente (Máquina),Costas,2,9,38.75,60,Costas e bíceps
+2026-04-24,Puxada Frente (Máquina),Costas,3,9,38.75,60,Costas e bíceps
+2026-04-24,Puxada Frente (Máquina),Costas,4,7,41.0,60,Costas e bíceps
+2026-04-24,Rosca Martelo (Halteres),Braços,1,9,16.0,60,Costas e bíceps
+2026-04-24,Rosca Martelo (Halteres),Braços,2,8,16.0,60,Costas e bíceps
+2026-04-24,Rosca Bayesiana (Cabo),Braços,1,11,11.0,60,Costas e bíceps
+2026-04-24,Rosca Bayesiana (Cabo),Braços,2,9,12.5,60,Costas e bíceps
+2026-04-24,Rosca Bayesiana (Cabo),Braços,3,7,12.5,60,Costas e bíceps
+2026-04-24,Rosca Scott (Halter),Braços,1,8,25.0,60,Costas e bíceps
+2026-04-24,Rosca Scott (Halter),Braços,2,8,25.0,60,Costas e bíceps
+2026-04-24,Pulldown (Corda),Costas,1,8,28.5,60,Costas e bíceps
+2026-04-24,Pulldown (Corda),Costas,2,8,28.5,60,Costas e bíceps
+2026-04-27,Desenvolvimento (Máquina),Ombro,1,8,35.0,62,Peito/Triceps/Ombro
+2026-04-27,Desenvolvimento (Máquina),Ombro,2,8,35.0,62,Peito/Triceps/Ombro
+2026-04-27,Desenvolvimento (Máquina),Ombro,3,7,35.0,62,Peito/Triceps/Ombro
+2026-04-27,Crossover,Peito,1,10,11.0,62,Peito/Triceps/Ombro
+2026-04-27,Crossover,Peito,2,7,13.5,62,Peito/Triceps/Ombro
+2026-04-27,Crossover Baixo,Peito,1,8,13.5,62,Peito/Triceps/Ombro
+2026-04-27,Crossover Baixo,Peito,2,7,13.5,62,Peito/Triceps/Ombro
+2026-04-27,Crossover Baixo,Peito,3,6,13.5,62,Peito/Triceps/Ombro
+2026-04-27,Tríceps Francês (Cabo),Braços,1,7,21.5,62,Peito/Triceps/Ombro
+2026-04-27,Tríceps Francês (Cabo),Braços,2,8,21.5,62,Peito/Triceps/Ombro
+2026-04-27,Supino (Máquina),Peito,1,7,55.0,62,Peito/Triceps/Ombro
+2026-04-27,Supino (Máquina),Peito,2,6,57.5,62,Peito/Triceps/Ombro
+2026-04-27,Tríceps Testa,Braços,1,8,23.5,62,Peito/Triceps/Ombro
+2026-04-27,Tríceps Testa,Braços,2,7,23.5,62,Peito/Triceps/Ombro
+2026-04-27,Supino Inclinado (Smith),Peito,1,8,30.0,62,Peito/Triceps/Ombro
+2026-04-27,Supino Inclinado (Smith),Peito,2,5,35.0,62,Peito/Triceps/Ombro
+2026-04-29,Flexora (Máquina),Pernas,1,10,77.5,65,Lower
+2026-04-29,Flexora (Máquina),Pernas,2,8,80.0,65,Lower
+2026-04-29,Flexora (Máquina),Pernas,3,7,80.0,65,Lower
+2026-04-29,Agachamento Hack,Pernas,1,8,120.0,65,Lower
+2026-04-29,Agachamento Hack,Pernas,2,6,140.0,65,Lower
+2026-04-29,Agachamento Hack,Pernas,3,4,140.0,65,Lower
+2026-04-29,Stiff (Halteres),Pernas,1,7,48.0,65,Lower
+2026-04-29,Stiff (Halteres),Pernas,2,7,48.0,65,Lower
+2026-04-29,Stiff (Halteres),Pernas,3,6,48.0,65,Lower
+2026-04-29,Panturrilha (Máquina),Pernas,1,9,87.5,65,Lower
+2026-04-29,Panturrilha (Máquina),Pernas,2,9,87.5,65,Lower
+2026-04-29,Panturrilha (Máquina),Pernas,3,8,95.0,65,Lower
+2026-04-29,Panturrilha (Máquina),Pernas,4,8,87.5,65,Lower
+2026-04-29,Adutora,Pernas,1,10,95.0,65,Lower
+2026-04-29,Adutora,Pernas,2,8,102.5,65,Lower
+2026-04-29,Adutora,Pernas,3,7,102.5,65,Lower
+2026-04-30,Remada Articulada,Costas,1,10,40.0,63,Costas e bíceps
+2026-04-30,Remada Articulada,Costas,2,7,50.0,63,Costas e bíceps
+2026-04-30,Remada Articulada,Costas,3,7,50.0,63,Costas e bíceps
+2026-04-30,Puxada Frente (Máquina),Costas,1,10,20.0,63,Costas e bíceps
+2026-04-30,Puxada Frente (Máquina),Costas,2,9,38.75,63,Costas e bíceps
+2026-04-30,Puxada Frente (Máquina),Costas,3,9,38.75,63,Costas e bíceps
+2026-04-30,Puxada Frente (Máquina),Costas,4,7,41.0,63,Costas e bíceps
+2026-04-30,Rosca Martelo (Halteres),Braços,1,8,16.0,63,Costas e bíceps
+2026-04-30,Rosca Martelo (Halteres),Braços,2,8,16.0,63,Costas e bíceps
+2026-04-30,Rosca Bayesiana (Cabo),Braços,1,11,11.0,63,Costas e bíceps
+2026-04-30,Rosca Bayesiana (Cabo),Braços,2,8,12.5,63,Costas e bíceps
+2026-04-30,Rosca Bayesiana (Cabo),Braços,3,7,12.5,63,Costas e bíceps
+2026-04-30,Pulldown (Corda),Costas,1,8,28.5,63,Costas e bíceps
+2026-04-30,Pulldown (Corda),Costas,2,8,28.5,63,Costas e bíceps
+2026-05-01,Extensora (Máquina),Pernas,1,7,115.0,66,Lower
+2026-05-01,Extensora (Máquina),Pernas,2,6,122.5,66,Lower
+2026-05-01,Extensora (Máquina),Pernas,3,5,122.5,66,Lower
+2026-05-01,Agachamento Hack,Pernas,1,7,120.0,66,Lower
+2026-05-01,Agachamento Hack,Pernas,2,6,140.0,66,Lower
+2026-05-01,Leg Press (Máquina),Pernas,1,8,160.0,66,Lower
+2026-05-01,Leg Press (Máquina),Pernas,2,6,180.0,66,Lower
+2026-05-01,Panturrilha (Máquina),Pernas,1,9,87.5,66,Lower
+2026-05-01,Panturrilha (Máquina),Pernas,2,9,87.5,66,Lower
+2026-05-01,Panturrilha (Máquina),Pernas,3,8,95.0,66,Lower
+2026-05-01,Afundo Cruzado (Halteres),Pernas,1,8,40.0,66,Lower
+2026-05-01,Afundo Cruzado (Halteres),Pernas,2,5,40.0,66,Lower
+2026-05-04,Puxada Frente (Cabo),Costas,1,12,75.0,59,Upper
+2026-05-04,Puxada Frente (Cabo),Costas,2,8,75.0,59,Upper
+2026-05-04,Supino Inclinado (Halteres),Peito,1,8,30.0,59,Upper
+2026-05-04,Supino Inclinado (Halteres),Peito,2,6,30.0,59,Upper
+2026-05-04,Supino Inclinado (Halteres),Peito,3,5,35.5,59,Upper
+2026-05-04,Crucifixo (Máquina),Peito,1,8,80.0,59,Upper
+2026-05-04,Crucifixo (Máquina),Peito,2,6,87.5,59,Upper
+2026-05-04,Crucifixo (Máquina),Peito,3,5,87.5,59,Upper
+2026-05-04,Remada Baixa (Triângulo),Costas,1,8,52.5,59,Upper
+2026-05-04,Remada Baixa (Triângulo),Costas,2,7,52.5,59,Upper
+2026-05-04,Rosca Martelo (Máquina),Braços,1,8,21.0,59,Upper
+2026-05-04,Rosca Martelo (Máquina),Braços,2,8,22.5,59,Upper
+2026-05-04,Rosca Martelo (Máquina),Braços,3,6,22.75,59,Upper
+2026-05-06,Extensora (Máquina),Pernas,1,8,115.0,68,Lower
+2026-05-06,Extensora (Máquina),Pernas,2,7,122.5,68,Lower
+2026-05-06,Extensora (Máquina),Pernas,3,6,122.5,68,Lower
+2026-05-06,Agachamento Hack,Pernas,1,5,140.0,68,Lower
+2026-05-06,Agachamento Hack,Pernas,2,3,140.0,68,Lower
+2026-05-06,Leg Press (Máquina),Pernas,1,6,180.0,68,Lower
+2026-05-06,Leg Press (Máquina),Pernas,2,5,180.0,68,Lower
+2026-05-06,Panturrilha (Máquina),Pernas,1,9,87.5,68,Lower
+2026-05-06,Panturrilha (Máquina),Pernas,2,9,87.5,68,Lower
+2026-05-07,Remada Curvada (Barra),Costas,1,8,40.0,72,Costas e bíceps
+2026-05-07,Remada Curvada (Barra),Costas,2,9,40.0,72,Costas e bíceps
+2026-05-07,Remada Curvada (Barra),Costas,3,6,50.0,72,Costas e bíceps
+2026-05-07,Remada Curvada (Barra),Costas,4,5,50.0,72,Costas e bíceps
+2026-05-07,Remada Articulada,Costas,1,7,50.0,72,Costas e bíceps
+2026-05-07,Remada Articulada,Costas,2,6,50.0,72,Costas e bíceps
+2026-05-07,Puxada Frente (Máquina),Costas,1,10,20.0,72,Costas e bíceps
+2026-05-07,Puxada Frente (Máquina),Costas,2,8,38.75,72,Costas e bíceps
+2026-05-07,Puxada Frente (Máquina),Costas,3,8,38.75,72,Costas e bíceps
+2026-05-07,Puxada Frente (Máquina),Costas,4,6,41.0,72,Costas e bíceps
+2026-05-07,Rosca Martelo (Halteres),Braços,1,8,16.0,72,Costas e bíceps
+2026-05-07,Rosca Martelo (Halteres),Braços,2,8,16.0,72,Costas e bíceps
+2026-05-07,Rosca Bayesiana (Cabo),Braços,1,10,11.0,72,Costas e bíceps
+2026-05-07,Rosca Bayesiana (Cabo),Braços,2,8,11.5,72,Costas e bíceps
+2026-05-07,Rosca Bayesiana (Cabo),Braços,3,7,12.5,72,Costas e bíceps
+2026-05-07,Rosca Scott (Halter),Braços,1,9,25.0,72,Costas e bíceps
+2026-05-07,Rosca Scott (Halter),Braços,2,7,25.0,72,Costas e bíceps
+2026-05-07,Pulldown (Corda),Costas,1,8,30.0,72,Costas e bíceps
+2026-05-07,Pulldown (Corda),Costas,2,8,28.5,72,Costas e bíceps
+2026-05-08,Desenvolvimento (Máquina),Ombro,1,8,35.0,62,Peito/Triceps/Ombro
+2026-05-08,Desenvolvimento (Máquina),Ombro,2,7,35.0,62,Peito/Triceps/Ombro
+2026-05-08,Desenvolvimento (Máquina),Ombro,3,7,35.0,62,Peito/Triceps/Ombro
+2026-05-08,Crossover,Peito,1,8,11.0,62,Peito/Triceps/Ombro
+2026-05-08,Crossover,Peito,2,5,13.5,62,Peito/Triceps/Ombro
+2026-05-08,Crossover Baixo,Peito,1,8,13.5,62,Peito/Triceps/Ombro
+2026-05-08,Tríceps Francês (Cabo),Braços,1,7,21.5,62,Peito/Triceps/Ombro
+2026-05-08,Tríceps Francês (Cabo),Braços,2,8,21.5,62,Peito/Triceps/Ombro
+2026-05-08,Elevação Lateral (Halteres),Ombro,1,11,10.0,62,Peito/Triceps/Ombro
+2026-05-08,Elevação Lateral (Halteres),Ombro,2,10,10.0,62,Peito/Triceps/Ombro
+2026-05-08,Elevação Lateral (Halteres),Ombro,3,8,10.0,62,Peito/Triceps/Ombro
+2026-05-08,Supino (Máquina),Peito,1,9,55.0,62,Peito/Triceps/Ombro
+2026-05-08,Supino (Máquina),Peito,2,5,60.0,62,Peito/Triceps/Ombro
+2026-05-08,Tríceps Testa,Braços,1,10,23.5,62,Peito/Triceps/Ombro
+2026-05-08,Tríceps Testa,Braços,2,9,23.5,62,Peito/Triceps/Ombro
+2026-05-08,Supino Inclinado (Smith),Peito,1,8,30.0,62,Peito/Triceps/Ombro
+2026-05-08,Supino Inclinado (Smith),Peito,2,5,35.0,62,Peito/Triceps/Ombro
+2026-05-11,Puxada Frente (Cabo),Costas,1,10,77.5,73,Upper
+2026-05-11,Puxada Frente (Cabo),Costas,2,9,77.5,73,Upper
+2026-05-11,Puxada Frente (Cabo),Costas,3,6,82.5,73,Upper
+2026-05-11,Supino Inclinado (Halteres),Peito,1,8,30.0,73,Upper
+2026-05-11,Supino Inclinado (Halteres),Peito,2,9,30.0,73,Upper
+2026-05-11,Supino Inclinado (Halteres),Peito,3,6,35.5,73,Upper
+2026-05-11,Crucifixo (Máquina),Peito,1,9,80.0,73,Upper
+2026-05-11,Crucifixo (Máquina),Peito,2,6,87.5,73,Upper
+2026-05-11,Crucifixo (Máquina),Peito,3,5,87.5,73,Upper
+2026-05-11,Remada Baixa (Triângulo),Costas,1,6,59.0,73,Upper
+2026-05-11,Remada Baixa (Triângulo),Costas,2,9,52.5,73,Upper
+2026-05-11,Remada Alta (Halteres),Ombro,1,10,10.0,73,Upper
+2026-05-11,Remada Alta (Halteres),Ombro,2,10,10.0,73,Upper
+2026-05-11,Remada Alta (Halteres),Ombro,3,8,12.0,73,Upper
+2026-05-11,Rosca Martelo (Máquina),Braços,1,10,21.0,73,Upper
+2026-05-11,Rosca Martelo (Máquina),Braços,2,8,23.75,73,Upper
+2026-05-11,Rosca Martelo (Máquina),Braços,3,6,22.75,73,Upper
+2026-05-11,Tríceps Pulley,Braços,1,8,28.0,73,Upper
+2026-05-11,Tríceps Pulley,Braços,2,8,28.5,73,Upper
+2026-05-11,Tríceps Pulley,Braços,3,7,32.5,73,Upper
+2026-05-12,Flexora (Máquina),Pernas,1,8,80.0,75,Lower
+2026-05-12,Flexora (Máquina),Pernas,2,9,80.0,75,Lower
+2026-05-12,Flexora (Máquina),Pernas,3,7,80.0,75,Lower
+2026-05-12,Agachamento Hack,Pernas,1,5,140.0,75,Lower
+2026-05-12,Agachamento Hack,Pernas,2,6,140.0,75,Lower
+2026-05-12,Agachamento Hack,Pernas,3,6,140.0,75,Lower
+2026-05-12,Stiff (Halteres),Pernas,1,8,48.0,75,Lower
+2026-05-12,Stiff (Halteres),Pernas,2,7,48.0,75,Lower
+2026-05-12,Stiff (Halteres),Pernas,3,6,48.0,75,Lower
+2026-05-12,Panturrilha (Máquina),Pernas,1,9,87.5,75,Lower
+2026-05-12,Panturrilha (Máquina),Pernas,2,9,87.5,75,Lower
+2026-05-12,Panturrilha (Máquina),Pernas,3,8,95.0,75,Lower
+2026-05-12,Panturrilha (Máquina),Pernas,4,8,87.5,75,Lower
+2026-05-12,Adutora,Pernas,1,10,95.0,75,Lower
+2026-05-12,Adutora,Pernas,2,9,102.5,75,Lower
+2026-05-12,Adutora,Pernas,3,7,102.5,75,Lower
+2026-05-13,Remada Curvada (Barra),Costas,1,9,40.0,62,Costas e bíceps
+2026-05-13,Remada Curvada (Barra),Costas,2,6,50.0,62,Costas e bíceps
+2026-05-13,Remada Curvada (Barra),Costas,3,6,50.0,62,Costas e bíceps
+2026-05-13,Remada Articulada,Costas,1,7,50.0,62,Costas e bíceps
+2026-05-13,Remada Articulada,Costas,2,6,50.0,62,Costas e bíceps
+2026-05-13,Puxada Frente (Máquina),Costas,1,10,20.0,62,Costas e bíceps
+2026-05-13,Puxada Frente (Máquina),Costas,2,10,38.75,62,Costas e bíceps
+2026-05-13,Puxada Frente (Máquina),Costas,3,8,41.0,62,Costas e bíceps
+2026-05-13,Rosca Martelo (Halteres),Braços,1,9,16.0,62,Costas e bíceps
+2026-05-13,Rosca Martelo (Halteres),Braços,2,7,16.0,62,Costas e bíceps
+2026-05-13,Rosca Bayesiana (Cabo),Braços,1,10,11.0,62,Costas e bíceps
+2026-05-13,Rosca Bayesiana (Cabo),Braços,2,8,12.0,62,Costas e bíceps
+2026-05-13,Rosca Bayesiana (Cabo),Braços,3,6,12.5,62,Costas e bíceps
+2026-05-13,Rosca Scott (Halter),Braços,1,7,25.0,62,Costas e bíceps
+2026-05-13,Rosca Scott (Halter),Braços,2,7,25.0,62,Costas e bíceps
+2026-05-13,Pulldown (Corda),Costas,1,10,29.0,62,Costas e bíceps
+2026-05-13,Pulldown (Corda),Costas,2,6,32.5,62,Costas e bíceps
+2026-05-14,Desenvolvimento (Máquina),Ombro,1,8,35.0,66,Peito/Triceps/Ombro
+2026-05-14,Desenvolvimento (Máquina),Ombro,2,8,35.0,66,Peito/Triceps/Ombro
+2026-05-14,Desenvolvimento (Máquina),Ombro,3,7,35.0,66,Peito/Triceps/Ombro
+2026-05-14,Crossover,Peito,1,8,11.0,66,Peito/Triceps/Ombro
+2026-05-14,Crossover,Peito,2,6,13.5,66,Peito/Triceps/Ombro
+2026-05-14,Crossover Baixo,Peito,1,5,13.5,66,Peito/Triceps/Ombro
+2026-05-14,Tríceps Francês (Cabo),Braços,1,9,21.5,66,Peito/Triceps/Ombro
+2026-05-14,Tríceps Francês (Cabo),Braços,2,9,21.5,66,Peito/Triceps/Ombro
+2026-05-14,Tríceps Francês (Cabo),Braços,3,5,21.5,66,Peito/Triceps/Ombro
+2026-05-14,Elevação Lateral (Halteres),Ombro,1,11,10.0,66,Peito/Triceps/Ombro
+2026-05-14,Elevação Lateral (Halteres),Ombro,2,9,10.0,66,Peito/Triceps/Ombro
+2026-05-14,Elevação Lateral (Halteres),Ombro,3,9,10.0,66,Peito/Triceps/Ombro
+2026-05-14,Supino (Máquina),Peito,1,7,57.5,66,Peito/Triceps/Ombro
+2026-05-14,Supino (Máquina),Peito,2,6,60.0,66,Peito/Triceps/Ombro
+2026-05-14,Tríceps Testa,Braços,1,9,23.5,66,Peito/Triceps/Ombro
+2026-05-14,Tríceps Testa,Braços,2,8,23.5,66,Peito/Triceps/Ombro
+2026-05-14,Supino Inclinado (Smith),Peito,1,8,30.0,66,Peito/Triceps/Ombro
+2026-05-14,Supino Inclinado (Smith),Peito,2,5,35.0,66,Peito/Triceps/Ombro
+2026-05-15,Extensora (Máquina),Pernas,1,8,115.0,58,Lower
+2026-05-15,Extensora (Máquina),Pernas,2,7,122.5,58,Lower
+2026-05-15,Extensora (Máquina),Pernas,3,6,122.5,58,Lower
+2026-05-15,Agachamento Hack,Pernas,1,7,140.0,58,Lower
+2026-05-15,Agachamento Hack,Pernas,2,5,140.0,58,Lower
+2026-05-15,Leg Press (Máquina),Pernas,1,5,180.0,58,Lower
+2026-05-15,Leg Press (Máquina),Pernas,2,7,180.0,58,Lower
+2026-05-15,Afundo Cruzado (Halteres),Pernas,1,8,40.0,58,Lower
+2026-05-15,Afundo Cruzado (Halteres),Pernas,2,7,40.0,58,Lower
+2026-05-18,Puxada Frente (Cabo),Costas,1,9,77.5,68,Upper
+2026-05-18,Puxada Frente (Cabo),Costas,2,8,82.5,68,Upper
+2026-05-18,Supino Inclinado (Halteres),Peito,1,9,30.0,68,Upper
+2026-05-18,Supino Inclinado (Halteres),Peito,2,6,35.0,68,Upper
+2026-05-18,Crucifixo (Máquina),Peito,1,9,80.0,68,Upper
+2026-05-18,Crucifixo (Máquina),Peito,2,7,87.5,68,Upper
+2026-05-18,Remada Baixa (Triângulo),Costas,1,6,59.0,68,Upper
+2026-05-18,Remada Baixa (Triângulo),Costas,2,7,58.5,68,Upper
+2026-05-18,Remada Alta (Halteres),Ombro,1,10,10.0,68,Upper
+2026-05-18,Remada Alta (Halteres),Ombro,2,10,10.0,68,Upper
+2026-05-18,Rosca Martelo (Máquina),Braços,1,9,25.0,68,Upper
+2026-05-18,Rosca Martelo (Máquina),Braços,2,8,25.0,68,Upper
+2026-05-18,Tríceps Pulley,Braços,1,8,28.0,68,Upper
+2026-05-18,Tríceps Pulley,Braços,2,7,32.5,68,Upper
+2026-05-19,Flexora (Máquina),Pernas,1,8,80.0,66,Lower
+2026-05-19,Flexora (Máquina),Pernas,2,8,80.0,66,Lower
+2026-05-19,Flexora (Máquina),Pernas,3,7,82.5,66,Lower
+2026-05-19,Agachamento Hack,Pernas,1,5,140.0,66,Lower
+2026-05-19,Agachamento Hack,Pernas,2,5,140.0,66,Lower
+2026-05-19,Stiff (Halteres),Pernas,1,7,52.0,66,Lower
+2026-05-19,Stiff (Halteres),Pernas,2,6,52.0,66,Lower
+2026-05-19,Stiff (Halteres),Pernas,3,4,52.0,66,Lower
+2026-05-19,Panturrilha (Máquina),Pernas,1,11,67.0,66,Lower
+2026-05-19,Panturrilha (Máquina),Pernas,2,10,87.5,66,Lower
+2026-05-19,Panturrilha (Máquina),Pernas,3,8,95.0,66,Lower
+2026-05-19,Panturrilha (Máquina),Pernas,4,8,95.0,66,Lower
+2026-05-19,Adutora,Pernas,1,9,100.0,66,Lower
+2026-05-19,Adutora,Pernas,2,7,105.0,66,Lower
+2026-05-19,Adutora,Pernas,3,7,105.0,66,Lower
+2026-05-20,Remada Curvada (Barra),Costas,1,10,40.0,61,Costas e bíceps
+2026-05-20,Remada Curvada (Barra),Costas,2,6,50.0,61,Costas e bíceps
+2026-05-20,Remada Curvada (Barra),Costas,3,6,50.0,61,Costas e bíceps
+2026-05-20,Remada Articulada,Costas,1,7,50.0,61,Costas e bíceps
+2026-05-20,Remada Articulada,Costas,2,7,50.0,61,Costas e bíceps
+2026-05-20,Puxada Frente (Máquina),Costas,1,10,20.0,61,Costas e bíceps
+2026-05-20,Puxada Frente (Máquina),Costas,2,9,38.75,61,Costas e bíceps
+2026-05-20,Puxada Frente (Máquina),Costas,3,7,41.0,61,Costas e bíceps
+2026-05-20,Rosca Martelo (Máquina),Braços,1,8,25.0,61,Costas e bíceps
+2026-05-20,Rosca Martelo (Máquina),Braços,2,8,25.0,61,Costas e bíceps
+2026-05-20,Rosca Bayesiana (Cabo),Braços,1,10,11.0,61,Costas e bíceps
+2026-05-20,Rosca Bayesiana (Cabo),Braços,2,9,12.5,61,Costas e bíceps
+2026-05-20,Rosca Bayesiana (Cabo),Braços,3,7,12.5,61,Costas e bíceps
+2026-05-20,Rosca Scott (Halter),Braços,1,7,25.0,61,Costas e bíceps
+2026-05-20,Rosca Scott (Halter),Braços,2,7,25.0,61,Costas e bíceps
+2026-05-20,Pulldown (Corda),Costas,1,6,32.5,61,Costas e bíceps
+2026-05-20,Pulldown (Corda),Costas,2,6,32.5,61,Costas e bíceps
+2026-05-21,Desenvolvimento (Máquina),Ombro,1,8,35.0,69,Peito/Triceps/Ombro
+2026-05-21,Desenvolvimento (Máquina),Ombro,2,8,35.0,69,Peito/Triceps/Ombro
+2026-05-21,Desenvolvimento (Máquina),Ombro,3,7,35.0,69,Peito/Triceps/Ombro
+2026-05-21,Crossover,Peito,1,9,11.0,69,Peito/Triceps/Ombro
+2026-05-21,Crossover,Peito,2,6,13.5,69,Peito/Triceps/Ombro
+2026-05-21,Crossover Baixo,Peito,1,5,13.5,69,Peito/Triceps/Ombro
+2026-05-21,Tríceps Francês (Cabo),Braços,1,8,21.5,69,Peito/Triceps/Ombro
+2026-05-21,Tríceps Francês (Cabo),Braços,2,9,21.5,69,Peito/Triceps/Ombro
+2026-05-21,Elevação Lateral (Halteres),Ombro,1,9,12.0,69,Peito/Triceps/Ombro
+2026-05-21,Elevação Lateral (Halteres),Ombro,2,9,12.0,69,Peito/Triceps/Ombro
+2026-05-21,Elevação Lateral (Halteres),Ombro,3,7,12.0,69,Peito/Triceps/Ombro
+2026-05-21,Supino (Máquina),Peito,1,7,57.5,69,Peito/Triceps/Ombro
+2026-05-21,Supino (Máquina),Peito,2,6,60.0,69,Peito/Triceps/Ombro
+2026-05-21,Tríceps Testa,Braços,1,12,21.5,69,Peito/Triceps/Ombro
+2026-05-21,Tríceps Testa,Braços,2,9,25.0,69,Peito/Triceps/Ombro
+2026-05-21,Supino Inclinado (Smith),Peito,1,8,30.0,69,Peito/Triceps/Ombro
+2026-05-21,Supino Inclinado (Smith),Peito,2,4,35.0,69,Peito/Triceps/Ombro
+2026-05-22,Extensora (Máquina),Pernas,1,7,117.5,64,Lower
+2026-05-22,Extensora (Máquina),Pernas,2,7,122.5,64,Lower
+2026-05-22,Extensora (Máquina),Pernas,3,7,122.5,64,Lower
+2026-05-22,Agachamento Hack,Pernas,1,5,140.0,64,Lower
+2026-05-22,Leg Press (Máquina),Pernas,1,7,180.0,64,Lower
+2026-05-22,Leg Press (Máquina),Pernas,2,7,180.0,64,Lower
+2026-05-22,Panturrilha (Máquina),Pernas,1,11,67.0,64,Lower
+2026-05-22,Afundo Cruzado (Halteres),Pernas,1,8,40.0,64,Lower
+2026-05-22,Afundo Cruzado (Halteres),Pernas,2,7,40.0,64,Lower
+2026-05-25,Puxada Frente (Cabo),Costas,1,9,77.5,68,Upper
+2026-05-25,Puxada Frente (Cabo),Costas,2,8,82.5,68,Upper
+2026-05-25,Puxada Frente (Cabo),Costas,3,6,82.5,68,Upper
+2026-05-25,Supino Inclinado (Halteres),Peito,1,9,30.0,68,Upper
+2026-05-25,Supino Inclinado (Halteres),Peito,2,6,35.0,68,Upper
+2026-05-25,Crucifixo (Máquina),Peito,1,7,82.5,68,Upper
+2026-05-25,Crucifixo (Máquina),Peito,2,6,87.5,68,Upper
+2026-05-25,Remada Baixa (Triângulo),Costas,1,7,59.0,68,Upper
+2026-05-25,Remada Baixa (Triângulo),Costas,2,7,59.0,68,Upper
+2026-05-25,Remada Alta (Halteres),Ombro,1,8,12.0,68,Upper
+2026-05-25,Remada Alta (Halteres),Ombro,2,7,12.0,68,Upper
+2026-05-25,Remada Alta (Halteres),Ombro,3,7,12.0,68,Upper
+2026-05-25,Rosca Martelo (Máquina),Braços,1,8,25.0,68,Upper
+2026-05-25,Rosca Martelo (Máquina),Braços,2,8,25.0,68,Upper
+2026-05-25,Rosca Martelo (Máquina),Braços,3,6,22.75,68,Upper
+2026-05-25,Tríceps Pulley,Braços,1,8,28.0,68,Upper
+2026-05-25,Tríceps Pulley,Braços,2,7,28.5,68,Upper
+2026-05-25,Tríceps Pulley,Braços,3,7,32.5,68,Upper
+2026-05-26,Flexora (Máquina),Pernas,1,9,80.0,67,Lower
+2026-05-26,Flexora (Máquina),Pernas,2,9,80.0,67,Lower
+2026-05-26,Flexora (Máquina),Pernas,3,8,82.5,67,Lower
+2026-05-26,Agachamento Hack,Pernas,1,7,140.0,67,Lower
+2026-05-26,Agachamento Hack,Pernas,2,6,140.0,67,Lower
+2026-05-26,Agachamento Hack,Pernas,3,4,140.0,67,Lower
+2026-05-26,Stiff (Halteres),Pernas,1,7,52.0,67,Lower
+2026-05-26,Stiff (Halteres),Pernas,2,7,52.0,67,Lower
+2026-05-26,Stiff (Halteres),Pernas,3,6,52.0,67,Lower
+2026-05-26,Panturrilha (Máquina),Pernas,1,10,87.5,67,Lower
+2026-05-26,Panturrilha (Máquina),Pernas,2,10,87.5,67,Lower
+2026-05-26,Panturrilha (Máquina),Pernas,3,8,95.0,67,Lower
+2026-05-26,Panturrilha (Máquina),Pernas,4,8,95.0,67,Lower
+2026-05-26,Adutora,Pernas,1,9,100.0,67,Lower
+2026-05-26,Adutora,Pernas,2,7,105.0,67,Lower
+2026-05-26,Adutora,Pernas,3,7,105.0,67,Lower
+2026-05-28,Desenvolvimento (Máquina),Ombro,1,8,35.0,67,Peito/Triceps/Ombro
+2026-05-28,Desenvolvimento (Máquina),Ombro,2,8,35.0,67,Peito/Triceps/Ombro
+2026-05-28,Desenvolvimento (Máquina),Ombro,3,7,37.5,67,Peito/Triceps/Ombro
+2026-05-28,Crossover,Peito,1,9,14.0,67,Peito/Triceps/Ombro
+2026-05-28,Crossover,Peito,2,7,14.5,67,Peito/Triceps/Ombro
+2026-05-28,Crossover Baixo,Peito,1,8,13.5,67,Peito/Triceps/Ombro
+2026-05-28,Crossover Baixo,Peito,2,7,13.5,67,Peito/Triceps/Ombro
+2026-05-28,Crossover Baixo,Peito,3,6,13.5,67,Peito/Triceps/Ombro
+2026-05-28,Supino Inclinado (Smith),Peito,1,7,30.0,67,Peito/Triceps/Ombro
+2026-05-28,Supino Inclinado (Smith),Peito,2,5,35.0,67,Peito/Triceps/Ombro
+2026-05-28,Tríceps Francês (Cabo),Braços,1,8,21.5,67,Peito/Triceps/Ombro
+2026-05-28,Tríceps Francês (Cabo),Braços,2,8,21.5,67,Peito/Triceps/Ombro
+2026-05-28,Tríceps Testa,Braços,1,9,23.5,67,Peito/Triceps/Ombro
+2026-05-28,Tríceps Testa,Braços,2,7,25.0,67,Peito/Triceps/Ombro
+2026-05-28,Elevação Lateral (Halteres),Ombro,1,10,12.0,67,Peito/Triceps/Ombro
+2026-05-28,Elevação Lateral (Halteres),Ombro,2,9,12.0,67,Peito/Triceps/Ombro
+2026-05-28,Elevação Lateral (Halteres),Ombro,3,9,12.0,67,Peito/Triceps/Ombro
+2026-05-29,Remada Curvada (Barra),Costas,1,10,40.0,55,Costas e bíceps
+2026-05-29,Remada Curvada (Barra),Costas,2,7,50.0,55,Costas e bíceps
+2026-05-29,Remada Curvada (Barra),Costas,3,7,50.0,55,Costas e bíceps
+2026-05-29,Remada Articulada,Costas,1,6,50.0,55,Costas e bíceps
+2026-05-29,Remada Articulada,Costas,2,7,50.0,55,Costas e bíceps
+2026-05-29,Puxada Frente (Máquina),Costas,1,7,41.25,55,Costas e bíceps
+2026-05-29,Puxada Frente (Máquina),Costas,2,6,41.25,55,Costas e bíceps
+2026-05-29,Puxada Frente (Máquina),Costas,3,6,41.0,55,Costas e bíceps
+2026-05-29,Rosca Bayesiana (Cabo),Braços,1,8,12.0,55,Costas e bíceps
+2026-05-29,Rosca Bayesiana (Cabo),Braços,2,9,12.5,55,Costas e bíceps
+2026-05-29,Rosca Bayesiana (Cabo),Braços,3,7,12.5,55,Costas e bíceps
+2026-05-29,Rosca Scott (Halter),Braços,1,8,25.0,55,Costas e bíceps
+2026-05-29,Rosca Scott (Halter),Braços,2,7,25.0,55,Costas e bíceps
+2026-05-30,Extensora (Máquina),Pernas,1,8,117.5,77,Lower
+2026-05-30,Extensora (Máquina),Pernas,2,8,122.5,77,Lower
+2026-05-30,Extensora (Máquina),Pernas,3,6,122.5,77,Lower
+2026-05-30,Agachamento Hack,Pernas,1,6,140.0,77,Lower
+2026-05-30,Agachamento Hack,Pernas,2,5,140.0,77,Lower
+2026-05-30,Agachamento Hack,Pernas,3,5,140.0,77,Lower
+2026-05-30,Leg Press (Máquina),Pernas,1,7,180.0,77,Lower
+2026-05-30,Leg Press (Máquina),Pernas,2,6,180.0,77,Lower
+2026-05-30,Afundo Cruzado (Halteres),Pernas,1,9,40.0,77,Lower
+2026-05-30,Afundo Cruzado (Halteres),Pernas,2,7,45.0,77,Lower
+2026-06-01,Puxada Frente (Cabo),Costas,1,8,80.0,67,Upper
+2026-06-01,Puxada Frente (Cabo),Costas,2,7,82.5,67,Upper
+2026-06-01,Puxada Frente (Cabo),Costas,3,7,82.5,67,Upper
+2026-06-01,Supino Inclinado (Halteres),Peito,1,9,30.0,67,Upper
+2026-06-01,Supino Inclinado (Halteres),Peito,2,6,35.0,67,Upper
+2026-06-01,Crucifixo (Máquina),Peito,1,9,82.5,67,Upper
+2026-06-01,Crucifixo (Máquina),Peito,2,5,87.5,67,Upper
+2026-06-01,Crucifixo (Máquina),Peito,3,5,87.5,67,Upper
+2026-06-01,Remada Baixa (Triângulo),Costas,1,7,59.0,67,Upper
+2026-06-01,Remada Baixa (Triângulo),Costas,2,7,59.0,67,Upper
+2026-06-01,Remada Alta (Halteres),Ombro,1,8,12.0,67,Upper
+2026-06-01,Remada Alta (Halteres),Ombro,2,7,12.0,67,Upper
+2026-06-01,Remada Alta (Halteres),Ombro,3,7,12.0,67,Upper
+2026-06-01,Rosca Martelo (Máquina),Braços,1,10,25.0,67,Upper
+2026-06-01,Rosca Martelo (Máquina),Braços,2,8,25.0,67,Upper
+2026-06-01,Rosca Martelo (Máquina),Braços,3,6,25.0,67,Upper
+2026-06-01,Tríceps Pulley,Braços,1,9,28.5,67,Upper
+2026-06-01,Tríceps Pulley,Braços,2,7,28.5,67,Upper
+2026-06-01,Tríceps Pulley,Braços,3,5,32.5,67,Upper
+2026-06-02,Flexora (Máquina),Pernas,1,9,82.5,65,Lower
+2026-06-02,Flexora (Máquina),Pernas,2,8,82.5,65,Lower
+2026-06-02,Flexora (Máquina),Pernas,3,7,82.5,65,Lower
+2026-06-02,Agachamento Hack,Pernas,1,6,140.0,65,Lower
+2026-06-02,Agachamento Hack,Pernas,2,6,140.0,65,Lower
+2026-06-02,Agachamento Hack,Pernas,3,5,140.0,65,Lower
+2026-06-02,Stiff (Halteres),Pernas,1,7,52.0,65,Lower
+2026-06-02,Stiff (Halteres),Pernas,2,7,52.0,65,Lower
+2026-06-02,Stiff (Halteres),Pernas,3,7,52.0,65,Lower
+2026-06-02,Panturrilha (Máquina),Pernas,1,10,87.5,65,Lower
+2026-06-02,Panturrilha (Máquina),Pernas,2,10,87.5,65,Lower
+2026-06-02,Panturrilha (Máquina),Pernas,3,8,95.0,65,Lower
+2026-06-02,Panturrilha (Máquina),Pernas,4,8,95.0,65,Lower
+2026-06-02,Adutora,Pernas,1,9,102.5,65,Lower
+2026-06-02,Adutora,Pernas,2,7,105.0,65,Lower
+2026-06-02,Adutora,Pernas,3,7,105.0,65,Lower
+2026-06-04,Remada Curvada (Barra),Costas,1,10,45.0,64,Costas e bíceps
+2026-06-04,Remada Curvada (Barra),Costas,2,8,50.0,64,Costas e bíceps
+2026-06-04,Remada Curvada (Barra),Costas,3,5,55.0,64,Costas e bíceps
+2026-06-04,Remada Articulada,Costas,1,6,50.0,64,Costas e bíceps
+2026-06-04,Remada Articulada,Costas,2,7,50.0,64,Costas e bíceps
+2026-06-04,Puxada Frente (Máquina),Costas,1,7,41.25,64,Costas e bíceps
+2026-06-04,Puxada Frente (Máquina),Costas,2,7,41.25,64,Costas e bíceps
+2026-06-04,Puxada Frente (Máquina),Costas,3,6,41.0,64,Costas e bíceps
+2026-06-04,Rosca Martelo (Máquina),Braços,1,9,25.0,64,Costas e bíceps
+2026-06-04,Rosca Martelo (Máquina),Braços,2,8,25.0,64,Costas e bíceps
+2026-06-04,Rosca Bayesiana (Cabo),Braços,1,8,12.0,64,Costas e bíceps
+2026-06-04,Rosca Bayesiana (Cabo),Braços,2,9,12.5,64,Costas e bíceps
+2026-06-04,Rosca Bayesiana (Cabo),Braços,3,7,12.5,64,Costas e bíceps
+2026-06-04,Rosca Scott (Halter),Braços,1,8,25.0,64,Costas e bíceps
+2026-06-04,Rosca Scott (Halter),Braços,2,6,25.0,64,Costas e bíceps
+2026-06-05,Desenvolvimento (Máquina),Ombro,1,9,35.0,86,Peito/Triceps/Ombro
+2026-06-05,Desenvolvimento (Máquina),Ombro,2,8,35.0,86,Peito/Triceps/Ombro
+2026-06-05,Desenvolvimento (Máquina),Ombro,3,7,37.5,86,Peito/Triceps/Ombro
+2026-06-05,Crossover,Peito,1,7,14.0,86,Peito/Triceps/Ombro
+2026-06-05,Crossover,Peito,2,7,14.5,86,Peito/Triceps/Ombro
+2026-06-05,Crossover Baixo,Peito,1,8,13.5,86,Peito/Triceps/Ombro
+2026-06-05,Crossover Baixo,Peito,2,7,13.5,86,Peito/Triceps/Ombro
+2026-06-05,Crossover Baixo,Peito,3,6,13.5,86,Peito/Triceps/Ombro
+2026-06-05,Supino Inclinado (Smith),Peito,1,7,30.0,86,Peito/Triceps/Ombro
+2026-06-05,Supino Inclinado (Smith),Peito,2,5,35.0,86,Peito/Triceps/Ombro
+2026-06-05,Tríceps Francês (Cabo),Braços,1,6,21.5,86,Peito/Triceps/Ombro
+2026-06-05,Tríceps Testa,Braços,1,9,23.5,86,Peito/Triceps/Ombro
+2026-06-05,Tríceps Testa,Braços,2,7,25.0,86,Peito/Triceps/Ombro
+2026-06-05,Elevação Lateral (Halteres),Ombro,1,10,12.0,86,Peito/Triceps/Ombro
+2026-06-05,Elevação Lateral (Halteres),Ombro,2,7,12.0,86,Peito/Triceps/Ombro
+2026-06-05,Elevação Lateral (Halteres),Ombro,3,9,12.0,86,Peito/Triceps/Ombro
+2026-06-05,Supino (Máquina),Peito,1,6,60.0,86,Peito/Triceps/Ombro
+2026-06-05,Supino (Máquina),Peito,2,6,60.0,86,Peito/Triceps/Ombro
+2026-06-06,Extensora (Máquina),Pernas,1,7,117.5,71,Lower
+2026-06-06,Extensora (Máquina),Pernas,2,7,122.5,71,Lower
+2026-06-06,Extensora (Máquina),Pernas,3,7,122.5,71,Lower
+2026-06-06,Agachamento Hack,Pernas,1,7,140.0,71,Lower
+2026-06-06,Agachamento Hack,Pernas,2,6,140.0,71,Lower
+2026-06-06,Agachamento Hack,Pernas,3,6,140.0,71,Lower
+2026-06-06,Leg Press (Máquina),Pernas,1,8,180.0,71,Lower
+2026-06-06,Leg Press (Máquina),Pernas,2,7,180.0,71,Lower
+2026-06-06,Panturrilha (Máquina),Pernas,1,9,87.5,71,Lower
+2026-06-06,Panturrilha (Máquina),Pernas,2,9,87.5,71,Lower
+2026-06-06,Panturrilha (Máquina),Pernas,3,8,95.0,71,Lower
+2026-06-06,Afundo Cruzado (Halteres),Pernas,1,8,45.0,71,Lower
+2026-06-06,Afundo Cruzado (Halteres),Pernas,2,7,45.0,71,Lower
+2026-06-08,Puxada Frente (Cabo),Costas,1,8,82.0,59,Upper
+2026-06-08,Puxada Frente (Cabo),Costas,2,6,82.5,59,Upper
+2026-06-08,Puxada Frente (Cabo),Costas,3,6,82.5,59,Upper
+2026-06-08,Supino Inclinado (Halteres),Peito,1,8,30.0,59,Upper
+2026-06-08,Supino Inclinado (Halteres),Peito,2,6,35.0,59,Upper
+2026-06-08,Crucifixo (Máquina),Peito,1,9,82.5,59,Upper
+2026-06-08,Crucifixo (Máquina),Peito,2,6,87.5,59,Upper
+2026-06-08,Crucifixo (Máquina),Peito,3,6,87.5,59,Upper
+2026-06-08,Remada Baixa (Triângulo),Costas,1,7,59.0,59,Upper
+2026-06-08,Remada Baixa (Triângulo),Costas,2,7,59.0,59,Upper
+2026-06-08,Remada Alta (Halteres),Ombro,1,8,12.0,59,Upper
+2026-06-08,Remada Alta (Halteres),Ombro,2,7,12.0,59,Upper
+2026-06-08,Rosca Martelo (Máquina),Braços,1,9,25.0,59,Upper
+2026-06-08,Rosca Martelo (Máquina),Braços,2,8,25.0,59,Upper
+2026-06-08,Rosca Martelo (Máquina),Braços,3,6,25.0,59,Upper
+2026-06-08,Tríceps Pulley,Braços,1,9,28.5,59,Upper
+2026-06-08,Tríceps Pulley,Braços,2,7,28.5,59,Upper
+2026-06-08,Tríceps Pulley,Braços,3,5,32.5,59,Upper
+2026-06-09,Flexora (Máquina),Pernas,1,9,82.5,67,Lower
+2026-06-09,Flexora (Máquina),Pernas,2,9,82.5,67,Lower
+2026-06-09,Flexora (Máquina),Pernas,3,8,82.5,67,Lower
+2026-06-09,Extensora (Máquina),Pernas,1,9,117.5,67,Lower
+2026-06-09,Extensora (Máquina),Pernas,2,8,122.5,67,Lower
+2026-06-09,Extensora (Máquina),Pernas,3,7,122.5,67,Lower
+2026-06-09,Agachamento Hack,Pernas,1,7,140.0,67,Lower
+2026-06-09,Agachamento Hack,Pernas,2,5,140.0,67,Lower
+2026-06-09,Agachamento Hack,Pernas,3,6,140.0,67,Lower
+2026-06-09,Leg Press (Máquina),Pernas,1,9,180.0,67,Lower
+2026-06-09,Leg Press (Máquina),Pernas,2,7,200.0,67,Lower
+2026-06-09,Panturrilha (Máquina),Pernas,1,9,87.5,67,Lower
+2026-06-09,Panturrilha (Máquina),Pernas,2,9,87.5,67,Lower
+2026-06-09,Panturrilha (Máquina),Pernas,3,8,95.0,67,Lower
+2026-06-09,Panturrilha (Máquina),Pernas,4,8,95.0,67,Lower
+2026-06-10,Remada Curvada (Barra),Costas,1,8,45.0,60,Costas e bíceps
+2026-06-10,Remada Curvada (Barra),Costas,2,8,50.0,60,Costas e bíceps
+2026-06-10,Remada Curvada (Barra),Costas,3,6,55.0,60,Costas e bíceps
+2026-06-10,Remada Articulada,Costas,1,8,50.0,60,Costas e bíceps
+2026-06-10,Remada Articulada,Costas,2,9,50.0,60,Costas e bíceps
+2026-06-10,Puxada Frente (Máquina),Costas,1,7,41.25,60,Costas e bíceps
+2026-06-10,Puxada Frente (Máquina),Costas,2,6,41.25,60,Costas e bíceps
+2026-06-10,Rosca Martelo (Máquina),Braços,1,10,25.0,60,Costas e bíceps
+2026-06-10,Rosca Martelo (Máquina),Braços,2,8,25.0,60,Costas e bíceps
+2026-06-10,Rosca Bayesiana (Cabo),Braços,1,9,12.5,60,Costas e bíceps
+2026-06-10,Rosca Bayesiana (Cabo),Braços,2,8,12.5,60,Costas e bíceps
+2026-06-10,Rosca Bayesiana (Cabo),Braços,3,6,12.5,60,Costas e bíceps
+2026-06-10,Rosca Scott (Halter),Braços,1,7,25.0,60,Costas e bíceps
+2026-06-10,Rosca Scott (Halter),Braços,2,6,25.0,60,Costas e bíceps
+2026-06-10,Pulldown (Corda),Costas,1,7,32.5,60,Costas e bíceps
+2026-06-10,Pulldown (Corda),Costas,2,6,32.5,60,Costas e bíceps
+2026-06-11,Desenvolvimento (Máquina),Ombro,1,10,35.0,79,Peito/Triceps/Ombro
+2026-06-11,Desenvolvimento (Máquina),Ombro,2,8,37.5,79,Peito/Triceps/Ombro
+2026-06-11,Desenvolvimento (Máquina),Ombro,3,5,40.0,79,Peito/Triceps/Ombro
+2026-06-11,Crossover,Peito,1,7,14.0,79,Peito/Triceps/Ombro
+2026-06-11,Crossover,Peito,2,7,14.5,79,Peito/Triceps/Ombro
+2026-06-11,Crossover Baixo,Peito,1,8,13.5,79,Peito/Triceps/Ombro
+2026-06-11,Crossover Baixo,Peito,2,7,13.5,79,Peito/Triceps/Ombro
+2026-06-11,Crossover Baixo,Peito,3,6,13.5,79,Peito/Triceps/Ombro
+2026-06-11,Supino Inclinado (Smith),Peito,1,6,30.0,79,Peito/Triceps/Ombro
+2026-06-11,Supino Inclinado (Smith),Peito,2,5,35.0,79,Peito/Triceps/Ombro
+2026-06-11,Tríceps Francês (Cabo),Braços,1,8,21.5,79,Peito/Triceps/Ombro
+2026-06-11,Tríceps Francês (Cabo),Braços,2,10,21.5,79,Peito/Triceps/Ombro
+2026-06-11,Tríceps Testa,Braços,1,10,23.5,79,Peito/Triceps/Ombro
+2026-06-11,Tríceps Testa,Braços,2,7,25.0,79,Peito/Triceps/Ombro
+2026-06-11,Elevação Lateral (Halteres),Ombro,1,10,12.0,79,Peito/Triceps/Ombro
+2026-06-11,Elevação Lateral (Halteres),Ombro,2,9,12.0,79,Peito/Triceps/Ombro
+2026-06-11,Elevação Lateral (Halteres),Ombro,3,6,14.0,79,Peito/Triceps/Ombro
+2026-06-11,Supino (Máquina),Peito,1,6,60.0,79,Peito/Triceps/Ombro
+2026-06-11,Supino (Máquina),Peito,2,6,60.0,79,Peito/Triceps/Ombro
+2026-06-17,Puxada Frente (Cabo),Costas,1,8,82.0,77,Upper
+2026-06-17,Puxada Frente (Cabo),Costas,2,6,82.5,77,Upper
+2026-06-17,Puxada Frente (Cabo),Costas,3,6,82.5,77,Upper
+2026-06-17,Supino Inclinado (Halteres),Peito,1,8,30.0,77,Upper
+2026-06-17,Supino Inclinado (Halteres),Peito,2,6,35.0,77,Upper
+2026-06-17,Crucifixo (Máquina),Peito,1,10,82.5,77,Upper
+2026-06-17,Crucifixo (Máquina),Peito,2,6,87.5,77,Upper
+2026-06-17,Crucifixo (Máquina),Peito,3,6,87.5,77,Upper
+2026-06-17,Remada Alta (Halteres),Ombro,1,8,12.0,77,Upper
+2026-06-17,Remada Alta (Halteres),Ombro,2,7,12.0,77,Upper
+2026-06-17,Remada Alta (Halteres),Ombro,3,7,12.0,77,Upper
+2026-06-17,Rosca Martelo (Máquina),Braços,1,8,27.5,77,Upper
+2026-06-17,Rosca Martelo (Máquina),Braços,2,8,27.5,77,Upper
+2026-06-17,Rosca Martelo (Máquina),Braços,3,6,27.5,77,Upper
+2026-06-17,Tríceps Pulley,Braços,1,9,28.5,77,Upper
+2026-06-17,Tríceps Pulley,Braços,2,7,28.5,77,Upper
+2026-06-17,Tríceps Pulley,Braços,3,5,32.5,77,Upper
+2026-06-18,Flexora (Máquina),Pernas,1,8,82.5,71,Lower
+2026-06-18,Flexora (Máquina),Pernas,2,8,82.5,71,Lower
+2026-06-18,Flexora (Máquina),Pernas,3,8,82.5,71,Lower
+2026-06-18,Extensora (Máquina),Pernas,1,7,120.0,71,Lower
+2026-06-18,Extensora (Máquina),Pernas,2,7,122.5,71,Lower
+2026-06-18,Extensora (Máquina),Pernas,3,7,122.5,71,Lower
+2026-06-18,Agachamento Hack,Pernas,1,7,140.0,71,Lower
+2026-06-18,Agachamento Hack,Pernas,2,7,140.0,71,Lower
+2026-06-18,Agachamento Hack,Pernas,3,5,140.0,71,Lower
+2026-06-18,Leg Press (Máquina),Pernas,1,8,180.0,71,Lower
+2026-06-18,Leg Press (Máquina),Pernas,2,6,200.0,71,Lower
+2026-06-18,Panturrilha (Máquina),Pernas,1,9,92.5,71,Lower
+2026-06-18,Panturrilha (Máquina),Pernas,2,9,87.5,71,Lower
+2026-06-19,Desenvolvimento (Máquina),Ombro,1,7,37.5,76,Peito/Triceps/Ombro
+2026-06-19,Desenvolvimento (Máquina),Ombro,2,7,37.5,76,Peito/Triceps/Ombro
+2026-06-19,Desenvolvimento (Máquina),Ombro,3,5,40.0,76,Peito/Triceps/Ombro
+2026-06-19,Crossover,Peito,1,7,14.0,76,Peito/Triceps/Ombro
+2026-06-19,Crossover,Peito,2,7,14.5,76,Peito/Triceps/Ombro
+2026-06-19,Crossover Baixo,Peito,1,5,13.5,76,Peito/Triceps/Ombro
+2026-06-19,Crossover Baixo,Peito,2,7,13.5,76,Peito/Triceps/Ombro
+2026-06-19,Crossover Baixo,Peito,3,6,13.5,76,Peito/Triceps/Ombro
+2026-06-19,Supino Inclinado (Smith),Peito,1,10,30.0,76,Peito/Triceps/Ombro
+2026-06-19,Supino Inclinado (Smith),Peito,2,5,35.0,76,Peito/Triceps/Ombro
+2026-06-19,Tríceps Francês (Cabo),Braços,1,8,21.5,76,Peito/Triceps/Ombro
+2026-06-19,Tríceps Francês (Cabo),Braços,2,10,21.5,76,Peito/Triceps/Ombro
+2026-06-19,Tríceps Testa,Braços,1,8,25.0,76,Peito/Triceps/Ombro
+2026-06-19,Tríceps Testa,Braços,2,7,25.0,76,Peito/Triceps/Ombro
+2026-06-19,Elevação Lateral (Halteres),Ombro,1,11,12.0,76,Peito/Triceps/Ombro
+2026-06-19,Elevação Lateral (Halteres),Ombro,2,7,14.0,76,Peito/Triceps/Ombro
+2026-06-19,Elevação Lateral (Halteres),Ombro,3,7,14.0,76,Peito/Triceps/Ombro
+2026-06-19,Supino (Máquina),Peito,1,7,60.0,76,Peito/Triceps/Ombro
+2026-06-19,Supino (Máquina),Peito,2,8,60.0,76,Peito/Triceps/Ombro
+2026-06-22,Crossover,Peito,1,7,14.0,36,Peito/Triceps/Ombro
+2026-06-22,Crossover,Peito,2,7,14.5,36,Peito/Triceps/Ombro
+2026-06-22,Supino Inclinado (Smith),Peito,1,6,30.0,36,Peito/Triceps/Ombro
+2026-06-22,Supino Inclinado (Smith),Peito,2,5,35.0,36,Peito/Triceps/Ombro
+2026-06-22,Tríceps Francês (Cabo),Braços,1,4,25.0,36,Peito/Triceps/Ombro
+2026-06-22,Tríceps Francês (Cabo),Braços,2,10,21.5,36,Peito/Triceps/Ombro
+2026-06-22,Tríceps Testa,Braços,1,10,25.0,36,Peito/Triceps/Ombro
+2026-06-22,Tríceps Testa,Braços,2,7,25.0,36,Peito/Triceps/Ombro
+2026-06-22,Supino (Máquina),Peito,1,7,60.0,36,Peito/Triceps/Ombro
+2026-06-22,Supino (Máquina),Peito,2,8,60.0,36,Peito/Triceps/Ombro
+2026-06-23,Remada Curvada (Barra),Costas,1,10,45.0,60,Costas e bíceps
+2026-06-23,Remada Curvada (Barra),Costas,2,7,50.0,60,Costas e bíceps
+2026-06-23,Remada Curvada (Barra),Costas,3,5,55.0,60,Costas e bíceps
+2026-06-23,Remada Articulada,Costas,1,7,50.0,60,Costas e bíceps
+2026-06-23,Remada Articulada,Costas,2,7,50.0,60,Costas e bíceps
+2026-06-23,Puxada Frente (Máquina),Costas,1,7,41.25,60,Costas e bíceps
+2026-06-23,Puxada Frente (Máquina),Costas,2,7,41.25,60,Costas e bíceps
+2026-06-23,Puxada Frente (Máquina),Costas,3,4,42.25,60,Costas e bíceps
+2026-06-23,Rosca Martelo (Máquina),Braços,1,9,25.0,60,Costas e bíceps
+2026-06-23,Rosca Martelo (Máquina),Braços,2,8,25.0,60,Costas e bíceps
+2026-06-23,Rosca Scott (Halter),Braços,1,8,25.0,60,Costas e bíceps
+2026-06-23,Rosca Scott (Halter),Braços,2,6,25.0,60,Costas e bíceps
+2026-06-23,Pulldown (Corda),Costas,1,7,28.5,60,Costas e bíceps
+2026-06-23,Pulldown (Corda),Costas,2,6,32.5,60,Costas e bíceps
+2026-06-29,Crossover Baixo,Peito,1,5,13.5,51,Peito/Triceps/Ombro
+2026-06-29,Crossover Baixo,Peito,2,7,13.5,51,Peito/Triceps/Ombro
+2026-06-29,Crossover Baixo,Peito,3,6,13.5,51,Peito/Triceps/Ombro
+2026-06-29,Supino Inclinado (Smith),Peito,1,8,30.0,51,Peito/Triceps/Ombro
+2026-06-29,Supino Inclinado (Smith),Peito,2,5,35.0,51,Peito/Triceps/Ombro
+2026-06-29,Tríceps Francês (Cabo),Braços,1,6,23.5,51,Peito/Triceps/Ombro
+2026-06-29,Tríceps Francês (Cabo),Braços,2,10,23.5,51,Peito/Triceps/Ombro
+2026-06-29,Tríceps Testa,Braços,1,10,25.0,51,Peito/Triceps/Ombro
+2026-06-29,Tríceps Testa,Braços,2,8,25.0,51,Peito/Triceps/Ombro
+2026-06-29,Supino (Máquina),Peito,1,7,60.0,51,Peito/Triceps/Ombro
+2026-06-29,Supino (Máquina),Peito,2,7,60.0,51,Peito/Triceps/Ombro
+2026-06-30,Remada Curvada (Barra),Costas,1,10,45.0,55,Costas e bíceps
+2026-06-30,Remada Curvada (Barra),Costas,2,7,50.0,55,Costas e bíceps
+2026-06-30,Remada Curvada (Barra),Costas,3,5,55.0,55,Costas e bíceps
+2026-06-30,Remada Articulada,Costas,1,7,50.0,55,Costas e bíceps
+2026-06-30,Remada Articulada,Costas,2,7,50.0,55,Costas e bíceps
+2026-06-30,Puxada Frente (Máquina),Costas,1,7,41.25,55,Costas e bíceps
+2026-06-30,Puxada Frente (Máquina),Costas,2,6,41.25,55,Costas e bíceps
+2026-06-30,Puxada Frente (Máquina),Costas,3,4,42.25,55,Costas e bíceps
+2026-06-30,Rosca Bayesiana (Cabo),Braços,1,9,12.5,55,Costas e bíceps
+2026-06-30,Rosca Bayesiana (Cabo),Braços,2,8,12.5,55,Costas e bíceps
+2026-06-30,Rosca Bayesiana (Cabo),Braços,3,7,12.5,55,Costas e bíceps
+2026-06-30,Rosca Scott (Halter),Braços,1,8,25.0,55,Costas e bíceps
+2026-06-30,Rosca Scott (Halter),Braços,2,8,25.0,55,Costas e bíceps
+2026-06-30,Pulldown (Corda),Costas,1,7,28.5,55,Costas e bíceps
+2026-06-30,Pulldown (Corda),Costas,2,6,32.5,55,Costas e bíceps
+2026-07-06,Flexora (Máquina),Pernas,1,7,82.5,69,Lower
+2026-07-06,Flexora (Máquina),Pernas,2,8,82.5,69,Lower
+2026-07-06,Flexora (Máquina),Pernas,3,8,82.5,69,Lower
+2026-07-06,Extensora (Máquina),Pernas,1,7,120.0,69,Lower
+2026-07-06,Extensora (Máquina),Pernas,2,7,122.5,69,Lower
+2026-07-06,Extensora (Máquina),Pernas,3,7,122.5,69,Lower
+2026-07-06,Agachamento Hack,Pernas,1,6,140.0,69,Lower
+2026-07-06,Agachamento Hack,Pernas,2,7,140.0,69,Lower
+2026-07-06,Agachamento Hack,Pernas,3,7,140.0,69,Lower
+2026-07-06,Leg Press (Máquina),Pernas,1,8,180.0,69,Lower
+2026-07-06,Leg Press (Máquina),Pernas,2,6,200.0,69,Lower
+2026-07-06,Panturrilha (Máquina),Pernas,1,9,92.5,69,Lower
+2026-07-06,Panturrilha (Máquina),Pernas,2,9,87.5,69,Lower
+2026-07-06,Panturrilha (Máquina),Pernas,3,8,95.0,69,Lower
+2026-07-06,Panturrilha (Máquina),Pernas,4,8,95.0,69,Lower
+2026-07-07,Crossover,Peito,1,7,14.0,62,Peito/Triceps/Ombro
+2026-07-07,Crossover,Peito,2,6,14.5,62,Peito/Triceps/Ombro
+2026-07-07,Crossover Baixo,Peito,1,5,13.5,62,Peito/Triceps/Ombro
+2026-07-07,Crossover Baixo,Peito,2,7,13.5,62,Peito/Triceps/Ombro
+2026-07-07,Crossover Baixo,Peito,3,6,13.5,62,Peito/Triceps/Ombro
+2026-07-07,Supino Inclinado (Smith),Peito,1,8,30.0,62,Peito/Triceps/Ombro
+2026-07-07,Supino Inclinado (Smith),Peito,2,5,35.0,62,Peito/Triceps/Ombro
+2026-07-07,Tríceps Francês (Cabo),Braços,1,6,23.5,62,Peito/Triceps/Ombro
+2026-07-07,Tríceps Francês (Cabo),Braços,2,10,23.5,62,Peito/Triceps/Ombro
+2026-07-07,Tríceps Testa,Braços,1,8,25.0,62,Peito/Triceps/Ombro
+2026-07-07,Tríceps Testa,Braços,2,8,25.0,62,Peito/Triceps/Ombro
+2026-07-07,Elevação Lateral (Halteres),Ombro,1,11,12.0,62,Peito/Triceps/Ombro
+2026-07-07,Supino (Máquina),Peito,1,6,60.0,62,Peito/Triceps/Ombro
+2026-07-07,Supino (Máquina),Peito,2,7,60.0,62,Peito/Triceps/Ombro
+2026-07-09,Remada Curvada (Barra),Costas,1,7,50.0,48,Costas e bíceps
+2026-07-09,Remada Curvada (Barra),Costas,2,7,50.0,48,Costas e bíceps
+2026-07-09,Remada Curvada (Barra),Costas,3,5,55.0,48,Costas e bíceps
+2026-07-09,Remada Articulada,Costas,1,7,50.0,48,Costas e bíceps
+2026-07-09,Remada Articulada,Costas,2,7,50.0,48,Costas e bíceps
+2026-07-09,Puxada Frente (Máquina),Costas,1,7,41.25,48,Costas e bíceps
+2026-07-09,Puxada Frente (Máquina),Costas,2,6,41.25,48,Costas e bíceps
+2026-07-09,Puxada Frente (Máquina),Costas,3,5,41.0,48,Costas e bíceps
+2026-07-09,Rosca Martelo (Máquina),Braços,1,9,25.0,48,Costas e bíceps
+2026-07-09,Rosca Martelo (Máquina),Braços,2,9,25.0,48,Costas e bíceps
+2026-07-09,Rosca Bayesiana (Cabo),Braços,1,9,12.5,48,Costas e bíceps
+2026-07-09,Pulldown (Corda),Costas,1,7,31.0,48,Costas e bíceps
+2026-07-09,Pulldown (Corda),Costas,2,6,32.5,48,Costas e bíceps
+2026-07-10,Supino Inclinado (Halteres),Peito,1,7,30.0,63,Upper
+2026-07-10,Supino Inclinado (Halteres),Peito,2,6,35.0,63,Upper
+2026-07-10,Crucifixo (Máquina),Peito,1,10,82.5,63,Upper
+2026-07-10,Crucifixo (Máquina),Peito,2,6,87.5,63,Upper
+2026-07-10,Crucifixo (Máquina),Peito,3,6,87.5,63,Upper
+2026-07-10,Tríceps Pulley,Braços,1,9,28.5,63,Upper
+2026-07-10,Tríceps Pulley,Braços,2,7,28.5,63,Upper
+2026-07-10,Tríceps Pulley,Braços,3,5,32.5,63,Upper
+2026-07-15,Remada Curvada (Barra),Costas,1,7,50.0,55,Costas e bíceps
+2026-07-15,Remada Curvada (Barra),Costas,2,7,50.0,55,Costas e bíceps
+2026-07-15,Remada Curvada (Barra),Costas,3,5,55.0,55,Costas e bíceps
+2026-07-15,Remada Articulada,Costas,1,7,50.0,55,Costas e bíceps
+2026-07-15,Remada Articulada,Costas,2,7,50.0,55,Costas e bíceps
+2026-07-15,Puxada Frente (Máquina),Costas,1,7,41.25,55,Costas e bíceps
+2026-07-15,Puxada Frente (Máquina),Costas,2,6,41.25,55,Costas e bíceps
+2026-07-15,Puxada Frente (Máquina),Costas,3,6,41.0,55,Costas e bíceps
+2026-07-15,Rosca Martelo (Máquina),Braços,1,9,25.0,55,Costas e bíceps
+2026-07-15,Rosca Martelo (Máquina),Braços,2,9,25.0,55,Costas e bíceps
+2026-07-15,Rosca Bayesiana (Cabo),Braços,1,9,12.5,55,Costas e bíceps
+2026-07-15,Rosca Scott (Halter),Braços,1,8,25.0,55,Costas e bíceps
+2026-07-15,Rosca Scott (Halter),Braços,2,8,25.0,55,Costas e bíceps
+2026-07-15,Pulldown (Corda),Costas,1,7,32.0,55,Costas e bíceps
+2026-07-15,Pulldown (Corda),Costas,2,6,32.5,55,Costas e bíceps
+2026-07-17,Flexora (Máquina),Pernas,1,7,85.0,71,Lower
+2026-07-17,Flexora (Máquina),Pernas,2,7,82.5,71,Lower
+2026-07-17,Extensora (Máquina),Pernas,1,7,122.5,71,Lower
+2026-07-17,Extensora (Máquina),Pernas,2,7,122.5,71,Lower
+2026-07-17,Extensora (Máquina),Pernas,3,7,122.5,71,Lower
+2026-07-17,Agachamento Hack,Pernas,1,7,140.0,71,Lower
+2026-07-17,Agachamento Hack,Pernas,2,5,140.0,71,Lower
+2026-07-17,Agachamento Hack,Pernas,3,7,140.0,71,Lower
+2026-07-17,Leg Press (Máquina),Pernas,1,9,180.0,71,Lower
+2026-07-17,Leg Press (Máquina),Pernas,2,6,200.0,71,Lower
+2026-07-17,Panturrilha (Máquina),Pernas,1,9,92.5,71,Lower
+2026-07-17,Panturrilha (Máquina),Pernas,2,9,87.5,71,Lower
+2026-07-17,Panturrilha (Máquina),Pernas,3,8,95.0,71,Lower
+2026-07-17,Adutora,Pernas,1,9,102.5,71,Lower
+2026-07-17,Adutora,Pernas,2,7,105.0,71,Lower
+2026-07-17,Adutora,Pernas,3,7,105.0,71,Lower
+2026-07-21,Crossover,Peito,1,7,14.0,59,Peito/Triceps/Ombro
+2026-07-21,Crossover,Peito,2,6,14.5,59,Peito/Triceps/Ombro
+2026-07-21,Supino Inclinado (Smith),Peito,1,8,30.0,59,Peito/Triceps/Ombro
+2026-07-21,Supino Inclinado (Smith),Peito,2,5,35.0,59,Peito/Triceps/Ombro
+2026-07-21,Tríceps Francês (Cabo),Braços,1,6,23.5,59,Peito/Triceps/Ombro
+2026-07-21,Tríceps Francês (Cabo),Braços,2,6,23.5,59,Peito/Triceps/Ombro
+2026-07-21,Tríceps Testa,Braços,1,8,25.0,59,Peito/Triceps/Ombro
+2026-07-21,Tríceps Testa,Braços,2,8,25.0,59,Peito/Triceps/Ombro
+2026-07-21,Supino (Máquina),Peito,1,6,60.0,59,Peito/Triceps/Ombro
+2026-07-21,Supino (Máquina),Peito,2,7,60.0,59,Peito/Triceps/Ombro
+2026-07-22,Remada Curvada (Barra),Costas,1,7,50.0,64,Costas e bíceps
+2026-07-22,Remada Curvada (Barra),Costas,2,7,50.0,64,Costas e bíceps
+2026-07-22,Remada Curvada (Barra),Costas,3,7,55.0,64,Costas e bíceps
+2026-07-22,Remada Articulada,Costas,1,7,50.0,64,Costas e bíceps
+2026-07-22,Remada Articulada,Costas,2,7,50.0,64,Costas e bíceps
+2026-07-22,Puxada Frente (Máquina),Costas,1,7,41.25,64,Costas e bíceps
+2026-07-22,Puxada Frente (Máquina),Costas,2,7,41.25,64,Costas e bíceps
+2026-07-22,Puxada Frente (Máquina),Costas,3,6,41.0,64,Costas e bíceps
+2026-07-22,Rosca Bayesiana (Cabo),Braços,1,9,12.5,64,Costas e bíceps
+2026-07-22,Rosca Bayesiana (Cabo),Braços,2,8,12.5,64,Costas e bíceps
+2026-07-22,Rosca Bayesiana (Cabo),Braços,3,7,12.5,64,Costas e bíceps
+2026-07-22,Rosca Scott (Halter),Braços,1,8,25.0,64,Costas e bíceps
+2026-07-22,Rosca Scott (Halter),Braços,2,8,25.0,64,Costas e bíceps
+2026-07-22,Pulldown (Corda),Costas,1,7,32.0,64,Costas e bíceps
+2026-07-23,Flexora (Máquina),Pernas,1,9,85.0,82,Lower
+2026-07-23,Flexora (Máquina),Pernas,2,9,85.0,82,Lower
+2026-07-23,Flexora (Máquina),Pernas,3,7,87.0,82,Lower
+2026-07-23,Extensora (Máquina),Pernas,1,8,122.5,82,Lower
+2026-07-23,Extensora (Máquina),Pernas,2,8,122.5,82,Lower
+2026-07-23,Extensora (Máquina),Pernas,3,7,122.5,82,Lower
+2026-07-23,Agachamento Hack,Pernas,1,7,140.0,82,Lower
+2026-07-23,Agachamento Hack,Pernas,2,8,140.0,82,Lower
+2026-07-23,Agachamento Hack,Pernas,3,6,140.0,82,Lower
+2026-07-23,Leg Press (Máquina),Pernas,1,9,180.0,82,Lower
+2026-07-23,Leg Press (Máquina),Pernas,2,8,200.0,82,Lower
+2026-07-23,Panturrilha (Máquina),Pernas,1,9,92.5,82,Lower
+2026-07-23,Panturrilha (Máquina),Pernas,2,9,87.5,82,Lower
+2026-07-23,Panturrilha (Máquina),Pernas,3,8,95.0,82,Lower
+2026-07-23,Adutora,Pernas,1,11,95.0,82,Lower
+2026-07-23,Adutora,Pernas,2,9,102.5,82,Lower
+2026-07-23,Adutora,Pernas,3,7,105.0,82,Lower
+2026-07-24,Desenvolvimento (Halteres),Ombro,1,10,10.0,44,Treinamento Matinal ☀️
+2026-07-24,Desenvolvimento (Halteres),Ombro,2,10,16.0,44,Treinamento Matinal ☀️
+2026-07-24,Desenvolvimento (Halteres),Ombro,3,10,18.0,44,Treinamento Matinal ☀️
+2026-07-24,Desenvolvimento (Halteres),Ombro,4,8,20.0,44,Treinamento Matinal ☀️
+2026-07-24,Elevação Frontal (Cabo),Ombro,1,8,13.5,44,Treinamento Matinal ☀️
+2026-07-24,Elevação Frontal (Cabo),Ombro,2,7,13.5,44,Treinamento Matinal ☀️
+2026-07-24,Elevação Frontal (Cabo),Ombro,3,7,13.5,44,Treinamento Matinal ☀️
+2026-07-24,Elevação Lateral Unilateral (Cabo),Ombro,1,10,8.0,44,Treinamento Matinal ☀️
+2026-07-24,Elevação Lateral Unilateral (Cabo),Ombro,2,10,10.0,44,Treinamento Matinal ☀️
+2026-07-24,Elevação Lateral Unilateral (Cabo),Ombro,3,9,10.0,44,Treinamento Matinal ☀️
+2026-07-24,Crucifixo Inverso (Máquina),Ombro,1,8,52.0,44,Treinamento Matinal ☀️
+2026-07-24,Crucifixo Inverso (Máquina),Ombro,2,8,52.5,44,Treinamento Matinal ☀️
+2026-07-24,Abdominal (Máquina),Abdômen,1,8,11.0,44,Treinamento Matinal ☀️
+2026-07-25,Supino Inclinado (Halteres),Peito,1,7,30.0,79,Upper
+2026-07-25,Supino Inclinado (Halteres),Peito,2,6,35.0,79,Upper
+2026-07-25,Crucifixo (Máquina),Peito,1,10,82.5,79,Upper
+2026-07-25,Crucifixo (Máquina),Peito,2,6,87.5,79,Upper
+2026-07-25,Crucifixo (Máquina),Peito,3,6,87.5,79,Upper
+2026-07-25,Remada Alta (Halteres),Ombro,1,8,12.0,79,Upper
+2026-07-25,Remada Alta (Halteres),Ombro,2,7,12.0,79,Upper
+2026-07-25,Remada Alta (Halteres),Ombro,3,7,12.0,79,Upper
+2026-07-25,Rosca Martelo (Máquina),Braços,1,9,27.5,79,Upper
+2026-07-25,Rosca Martelo (Máquina),Braços,2,6,27.5,79,Upper
+2026-07-25,Tríceps Pulley,Braços,1,9,28.5,79,Upper
+2026-07-25,Tríceps Pulley,Braços,2,7,28.5,79,Upper
+2026-07-25,Tríceps Pulley,Braços,3,5,32.5,79,Upper
+2026-07-27,Crossover,Peito,1,7,14.0,61,Peito/Triceps/Ombro
+2026-07-27,Supino Inclinado (Smith),Peito,1,8,30.0,61,Peito/Triceps/Ombro
+2026-07-27,Supino Inclinado (Smith),Peito,2,5,35.0,61,Peito/Triceps/Ombro
+2026-07-27,Tríceps Francês (Cabo),Braços,1,6,23.5,61,Peito/Triceps/Ombro
+2026-07-27,Tríceps Francês (Cabo),Braços,2,6,23.5,61,Peito/Triceps/Ombro
+2026-07-27,Supino (Máquina),Peito,1,6,60.0,61,Peito/Triceps/Ombro
+2026-07-27,Supino (Máquina),Peito,2,7,60.0,61,Peito/Triceps/Ombro
+2026-07-29,Remada Articulada,Costas,1,7,50.0,44,Costas e bíceps
+2026-07-29,Remada Articulada,Costas,2,7,50.0,44,Costas e bíceps
+2026-07-29,Puxada Frente (Máquina),Costas,1,7,41.25,44,Costas e bíceps
+2026-07-29,Puxada Frente (Máquina),Costas,2,6,41.0,44,Costas e bíceps
+2026-07-29,Rosca Martelo (Máquina),Braços,1,9,25.0,44,Costas e bíceps
+2026-07-29,Rosca Martelo (Máquina),Braços,2,9,25.0,44,Costas e bíceps
+2026-07-29,Rosca Scott (Halter),Braços,1,8,25.0,44,Costas e bíceps
+2026-07-30,Flexora (Máquina),Pernas,1,6,85.0,65,Lower
+2026-07-30,Flexora (Máquina),Pernas,2,6,85.0,65,Lower
+2026-07-30,Extensora (Máquina),Pernas,1,6,125.0,65,Lower
+2026-07-30,Extensora (Máquina),Pernas,2,7,125.5,65,Lower
+2026-07-30,Extensora (Máquina),Pernas,3,6,125.0,65,Lower
+2026-07-30,Agachamento Hack,Pernas,1,7,140.0,65,Lower
+2026-07-30,Agachamento Hack,Pernas,2,7,140.0,65,Lower
+2026-07-30,Agachamento Hack,Pernas,3,8,140.0,65,Lower
+2026-07-30,Adutora,Pernas,1,11,95.0,65,Lower
+2026-07-30,Adutora,Pernas,2,9,102.5,65,Lower
+2026-07-30,Adutora,Pernas,3,7,105.0,65,Lower
+2026-08-01,Crossover,Peito,1,7,14.0,85,Peito/Triceps/Ombro
+2026-08-01,Crossover,Peito,2,6,14.5,85,Peito/Triceps/Ombro
+2026-08-01,Crossover Baixo,Peito,1,5,13.5,85,Peito/Triceps/Ombro
+2026-08-01,Supino Inclinado (Smith),Peito,1,8,30.0,85,Peito/Triceps/Ombro
+2026-08-01,Supino Inclinado (Smith),Peito,2,6,35.0,85,Peito/Triceps/Ombro
+2026-08-01,Tríceps Testa,Braços,1,8,25.0,85,Peito/Triceps/Ombro
+2026-08-01,Tríceps Testa,Braços,2,8,25.0,85,Peito/Triceps/Ombro
+2026-08-01,Elevação Lateral (Halteres),Ombro,1,11,12.0,85,Peito/Triceps/Ombro
+2026-08-01,Elevação Lateral (Halteres),Ombro,2,7,14.0,85,Peito/Triceps/Ombro
+2026-08-01,Elevação Lateral (Halteres),Ombro,3,7,14.0,85,Peito/Triceps/Ombro
+2026-08-03,Crossover Baixo,Peito,1,5,13.5,61,Peito/Triceps/Ombro
+2026-08-03,Crossover Baixo,Peito,2,7,13.5,61,Peito/Triceps/Ombro
+2026-08-03,Crossover Baixo,Peito,3,6,13.5,61,Peito/Triceps/Ombro
+2026-08-03,Supino Inclinado (Smith),Peito,1,8,30.0,61,Peito/Triceps/Ombro
+2026-08-03,Supino Inclinado (Smith),Peito,2,6,35.0,61,Peito/Triceps/Ombro
+2026-08-03,Tríceps Francês (Cabo),Braços,1,6,23.5,61,Peito/Triceps/Ombro
+2026-08-03,Tríceps Francês (Cabo),Braços,2,6,23.5,61,Peito/Triceps/Ombro
+2026-08-03,Tríceps Testa,Braços,1,8,25.0,61,Peito/Triceps/Ombro
+2026-08-03,Tríceps Testa,Braços,2,8,25.0,61,Peito/Triceps/Ombro
+2026-08-03,Supino (Máquina),Peito,1,6,60.0,61,Peito/Triceps/Ombro
+2026-08-04,Remada Curvada (Barra),Costas,1,9,50.0,72,Costas e bíceps
+2026-08-04,Remada Curvada (Barra),Costas,2,8,55.0,72,Costas e bíceps
+2026-08-04,Remada Curvada (Barra),Costas,3,7,55.0,72,Costas e bíceps
+2026-08-04,Remada Articulada,Costas,1,7,50.0,72,Costas e bíceps
+2026-08-04,Remada Articulada,Costas,2,7,50.0,72,Costas e bíceps
+2026-08-04,Puxada Frente (Máquina),Costas,1,7,41.25,72,Costas e bíceps
+2026-08-04,Puxada Frente (Máquina),Costas,2,7,41.25,72,Costas e bíceps
+2026-08-04,Puxada Frente (Máquina),Costas,3,6,41.0,72,Costas e bíceps
+2026-08-04,Rosca Bayesiana (Cabo),Braços,1,9,12.5,72,Costas e bíceps
+2026-08-04,Rosca Bayesiana (Cabo),Braços,2,8,12.5,72,Costas e bíceps
+2026-08-04,Rosca Bayesiana (Cabo),Braços,3,9,12.5,72,Costas e bíceps
+2026-08-04,Rosca Scott (Halter),Braços,1,8,25.0,72,Costas e bíceps
+2026-08-04,Rosca Scott (Halter),Braços,2,8,25.0,72,Costas e bíceps
+2026-08-04,Pulldown (Corda),Costas,1,7,32.0,72,Costas e bíceps
+2026-08-04,Pulldown (Corda),Costas,2,6,32.5,72,Costas e bíceps
+2026-08-06,Extensora (Máquina),Pernas,1,6,125.0,81,Lower
+2026-08-06,Extensora (Máquina),Pernas,2,7,125.5,81,Lower
+2026-08-06,Extensora (Máquina),Pernas,3,7,125.0,81,Lower
+2026-08-06,Agachamento Hack,Pernas,1,7,140.0,81,Lower
+2026-08-06,Leg Press (Máquina),Pernas,1,9,180.0,81,Lower
+2026-08-06,Leg Press (Máquina),Pernas,2,8,200.0,81,Lower
+2026-08-06,Adutora,Pernas,1,11,95.0,81,Lower
+2026-08-06,Adutora,Pernas,2,9,102.5,81,Lower
+2026-08-06,Adutora,Pernas,3,7,105.0,81,Lower
+2026-08-07,Supino Inclinado (Halteres),Peito,1,8,30.0,75,Upper
+2026-08-07,Supino Inclinado (Halteres),Peito,2,6,35.0,75,Upper
+2026-08-07,Crucifixo (Máquina),Peito,1,8,87.5,75,Upper
+2026-08-07,Crucifixo (Máquina),Peito,2,7,87.5,75,Upper
+2026-08-07,Crucifixo (Máquina),Peito,3,6,87.5,75,Upper
+2026-08-07,Remada Alta (Halteres),Ombro,1,8,12.0,75,Upper
+2026-08-07,Remada Alta (Halteres),Ombro,2,7,12.0,75,Upper
+2026-08-07,Remada Alta (Halteres),Ombro,3,7,12.0,75,Upper
+2026-08-07,Tríceps Pulley,Braços,1,9,28.5,75,Upper
+2026-08-07,Tríceps Pulley,Braços,2,7,28.5,75,Upper
+2026-08-07,Tríceps Pulley,Braços,3,5,32.5,75,Upper
+2026-08-10,Crossover,Peito,1,7,14.0,58,Peito/Triceps/Ombro
+2026-08-10,Crossover,Peito,2,6,14.5,58,Peito/Triceps/Ombro
+2026-08-10,Crossover Baixo,Peito,1,5,13.5,58,Peito/Triceps/Ombro
+2026-08-10,Supino Inclinado (Smith),Peito,1,8,30.0,58,Peito/Triceps/Ombro
+2026-08-10,Supino Inclinado (Smith),Peito,2,6,35.0,58,Peito/Triceps/Ombro
+2026-08-10,Tríceps Francês (Cabo),Braços,1,10,26.0,58,Peito/Triceps/Ombro
+2026-08-10,Tríceps Francês (Cabo),Braços,2,8,26.0,58,Peito/Triceps/Ombro
+2026-08-10,Tríceps Testa,Braços,1,8,25.0,58,Peito/Triceps/Ombro
+2026-08-10,Tríceps Testa,Braços,2,8,25.0,58,Peito/Triceps/Ombro
+2026-08-10,Supino (Máquina),Peito,1,9,60.0,58,Peito/Triceps/Ombro
+2026-08-10,Supino (Máquina),Peito,2,7,62.5,58,Peito/Triceps/Ombro
+2026-08-11,Remada Curvada (Barra),Costas,1,9,50.0,60,Costas e bíceps
+2026-08-11,Remada Curvada (Barra),Costas,2,8,55.0,60,Costas e bíceps
+2026-08-11,Remada Curvada (Barra),Costas,3,7,55.0,60,Costas e bíceps
+2026-08-11,Remada Articulada,Costas,1,7,50.0,60,Costas e bíceps
+2026-08-11,Remada Articulada,Costas,2,7,50.0,60,Costas e bíceps
+2026-08-11,Puxada Frente (Máquina),Costas,1,7,41.25,60,Costas e bíceps
+2026-08-11,Puxada Frente (Máquina),Costas,2,7,41.25,60,Costas e bíceps
+2026-08-11,Puxada Frente (Máquina),Costas,3,6,41.0,60,Costas e bíceps
+2026-08-11,Rosca Martelo (Máquina),Braços,1,9,25.0,60,Costas e bíceps
+2026-08-11,Rosca Martelo (Máquina),Braços,2,9,25.0,60,Costas e bíceps
+2026-08-11,Rosca Bayesiana (Cabo),Braços,1,9,12.5,60,Costas e bíceps
+2026-08-11,Rosca Bayesiana (Cabo),Braços,2,8,12.5,60,Costas e bíceps
+2026-08-11,Rosca Bayesiana (Cabo),Braços,3,9,12.5,60,Costas e bíceps
+2026-08-11,Rosca Scott (Halter),Braços,1,8,25.0,60,Costas e bíceps
+2026-08-11,Rosca Scott (Halter),Braços,2,8,25.0,60,Costas e bíceps
+2026-08-11,Pulldown (Corda),Costas,1,7,32.0,60,Costas e bíceps
+2026-08-11,Pulldown (Corda),Costas,2,6,32.5,60,Costas e bíceps
+2026-08-13,Flexora (Máquina),Pernas,1,8,87.0,73,Lower
+2026-08-13,Flexora (Máquina),Pernas,2,7,87.5,73,Lower
+2026-08-13,Flexora (Máquina),Pernas,3,6,87.0,73,Lower
+2026-08-13,Extensora (Máquina),Pernas,1,7,125.0,73,Lower
+2026-08-13,Extensora (Máquina),Pernas,2,8,125.5,73,Lower
+2026-08-13,Extensora (Máquina),Pernas,3,6,125.0,73,Lower
+2026-08-13,Agachamento Hack,Pernas,1,7,140.0,73,Lower
+2026-08-13,Agachamento Hack,Pernas,2,7,140.0,73,Lower
+2026-08-13,Agachamento Hack,Pernas,3,7,140.0,73,Lower
+2026-08-13,Leg Press (Máquina),Pernas,1,7,200.0,73,Lower
+2026-08-13,Leg Press (Máquina),Pernas,2,8,200.0,73,Lower
+2026-08-13,Panturrilha (Máquina),Pernas,1,9,92.5,73,Lower
+2026-08-13,Panturrilha (Máquina),Pernas,2,9,87.5,73,Lower
+2026-08-13,Panturrilha (Máquina),Pernas,3,8,95.0,73,Lower
+2026-08-13,Panturrilha (Máquina),Pernas,4,8,95.0,73,Lower
+2026-08-13,Adutora,Pernas,1,11,95.0,73,Lower
+2026-08-13,Adutora,Pernas,2,9,102.5,73,Lower
+2026-08-13,Adutora,Pernas,3,7,105.0,73,Lower
+2026-08-15,Supino Inclinado (Halteres),Peito,1,6,32.5,67,Upper
+2026-08-15,Supino Inclinado (Halteres),Peito,2,6,35.0,67,Upper
+2026-08-15,Crucifixo (Máquina),Peito,1,9,87.5,67,Upper
+2026-08-15,Crucifixo (Máquina),Peito,2,7,87.5,67,Upper
+2026-08-15,Crucifixo (Máquina),Peito,3,6,87.5,67,Upper
+2026-08-15,Remada Alta (Halteres),Ombro,1,8,12.0,67,Upper
+2026-08-15,Remada Alta (Halteres),Ombro,2,7,12.0,67,Upper
+2026-08-15,Remada Alta (Halteres),Ombro,3,7,12.0,67,Upper
+2026-08-15,Rosca Martelo (Máquina),Braços,1,9,27.5,67,Upper
+2026-08-15,Rosca Martelo (Máquina),Braços,2,9,27.5,67,Upper
+2026-08-15,Rosca Martelo (Máquina),Braços,3,6,27.5,67,Upper
+2026-08-15,Tríceps Pulley,Braços,1,9,28.5,67,Upper
+2026-08-15,Tríceps Pulley,Braços,2,7,28.5,67,Upper
+2026-08-15,Tríceps Pulley,Braços,3,5,32.5,67,Upper
+2026-08-17,Crossover,Peito,1,7,14.0,60,Peito/Triceps/Ombro
+2026-08-17,Crossover,Peito,2,7,14.5,60,Peito/Triceps/Ombro
+2026-08-17,Supino Inclinado (Smith),Peito,1,8,30.0,60,Peito/Triceps/Ombro
+2026-08-17,Supino Inclinado (Smith),Peito,2,6,35.0,60,Peito/Triceps/Ombro
+2026-08-17,Tríceps Francês (Cabo),Braços,1,10,26.0,60,Peito/Triceps/Ombro
+2026-08-17,Tríceps Francês (Cabo),Braços,2,8,26.0,60,Peito/Triceps/Ombro
+2026-08-17,Tríceps Testa,Braços,1,8,25.0,60,Peito/Triceps/Ombro
+2026-08-17,Tríceps Testa,Braços,2,8,25.0,60,Peito/Triceps/Ombro
+2026-08-17,Supino (Máquina),Peito,1,6,65.0,60,Peito/Triceps/Ombro
+2026-08-17,Supino (Máquina),Peito,2,7,62.5,60,Peito/Triceps/Ombro
+2026-08-18,Remada Curvada (Barra),Costas,1,9,50.0,61,Costas e bíceps
+2026-08-18,Remada Curvada (Barra),Costas,2,8,55.0,61,Costas e bíceps
+2026-08-18,Remada Curvada (Barra),Costas,3,7,55.0,61,Costas e bíceps
+2026-08-18,Remada Articulada,Costas,1,7,50.0,61,Costas e bíceps
+2026-08-18,Remada Articulada,Costas,2,7,50.0,61,Costas e bíceps
+2026-08-18,Puxada Frente (Máquina),Costas,1,8,41.25,61,Costas e bíceps
+2026-08-18,Puxada Frente (Máquina),Costas,2,7,41.25,61,Costas e bíceps
+2026-08-18,Puxada Frente (Máquina),Costas,3,6,41.0,61,Costas e bíceps
+2026-08-18,Rosca Bayesiana (Cabo),Braços,1,9,12.5,61,Costas e bíceps
+2026-08-18,Rosca Bayesiana (Cabo),Braços,2,8,12.5,61,Costas e bíceps
+2026-08-18,Rosca Bayesiana (Cabo),Braços,3,9,12.5,61,Costas e bíceps
+2026-08-18,Rosca Scott (Halter),Braços,1,8,25.0,61,Costas e bíceps
+2026-08-18,Rosca Scott (Halter),Braços,2,8,25.0,61,Costas e bíceps
+2026-08-18,Pulldown (Corda),Costas,1,7,32.0,61,Costas e bíceps
+2026-08-18,Pulldown (Corda),Costas,2,6,32.5,61,Costas e bíceps
+2026-08-20,Flexora (Máquina),Pernas,1,7,87.0,76,Lower
+2026-08-20,Extensora (Máquina),Pernas,1,7,125.0,76,Lower
+2026-08-20,Extensora (Máquina),Pernas,2,7,125.5,76,Lower
+2026-08-20,Agachamento Hack,Pernas,1,9,140.0,76,Lower
+2026-08-20,Agachamento Hack,Pernas,2,7,140.0,76,Lower
+2026-08-20,Agachamento Hack,Pernas,3,7,140.0,76,Lower
+2026-08-20,Leg Press (Máquina),Pernas,1,7,200.0,76,Lower
+2026-08-20,Leg Press (Máquina),Pernas,2,8,200.0,76,Lower
+2026-08-20,Panturrilha (Máquina),Pernas,1,9,92.5,76,Lower
+2026-08-20,Adutora,Pernas,1,11,95.0,76,Lower
+2026-08-20,Adutora,Pernas,2,9,102.5,76,Lower
+2026-08-20,Adutora,Pernas,3,7,105.0,76,Lower
+2026-08-20,Abdutora,Pernas,1,10,72.5,76,Lower
+2026-08-23,Supino Inclinado (Halteres),Peito,1,8,30.0,72,Upper
+2026-08-23,Supino Inclinado (Halteres),Peito,2,6,35.0,72,Upper
+2026-08-23,Crucifixo (Máquina),Peito,1,9,87.5,72,Upper
+2026-08-23,Crucifixo (Máquina),Peito,2,7,87.5,72,Upper
+2026-08-23,Crucifixo (Máquina),Peito,3,6,87.5,72,Upper
+2026-08-23,Remada Alta (Halteres),Ombro,1,8,12.0,72,Upper
+2026-08-23,Remada Alta (Halteres),Ombro,2,7,12.0,72,Upper
+2026-08-23,Remada Alta (Halteres),Ombro,3,7,12.0,72,Upper
+2026-08-23,Rosca Martelo (Máquina),Braços,1,9,27.5,72,Upper
+2026-08-23,Rosca Martelo (Máquina),Braços,2,9,27.5,72,Upper
+2026-08-23,Rosca Martelo (Máquina),Braços,3,6,27.5,72,Upper
+2026-08-23,Tríceps Pulley,Braços,1,9,28.5,72,Upper
+2026-08-23,Tríceps Pulley,Braços,2,7,28.5,72,Upper
+2026-08-23,Tríceps Pulley,Braços,3,5,32.5,72,Upper
+2026-08-23,Abdominal (Cabo),Abdômen,1,9,25.0,72,Upper
+2026-08-24,Remada Curvada (Barra),Costas,1,7,55.0,56,Costas e bíceps
+2026-08-24,Remada Curvada (Barra),Costas,2,7,55.0,56,Costas e bíceps
+2026-08-24,Remada Curvada (Barra),Costas,3,7,55.0,56,Costas e bíceps
+2026-08-24,Remada Articulada,Costas,1,7,50.0,56,Costas e bíceps
+2026-08-24,Remada Articulada,Costas,2,7,50.0,56,Costas e bíceps
+2026-08-24,Puxada Frente (Máquina),Costas,1,8,41.25,56,Costas e bíceps
+2026-08-24,Puxada Frente (Máquina),Costas,2,7,41.25,56,Costas e bíceps
+2026-08-24,Puxada Frente (Máquina),Costas,3,6,41.0,56,Costas e bíceps
+2026-08-24,Pulldown (Corda),Costas,1,7,32.0,56,Costas e bíceps
+2026-08-24,Pulldown (Corda),Costas,2,6,32.5,56,Costas e bíceps
+2026-08-26,Crossover,Peito,1,7,14.0,70,Peito/Triceps/Ombro
+2026-08-26,Crossover,Peito,2,7,14.5,70,Peito/Triceps/Ombro
+2026-08-26,Crossover Baixo,Peito,1,5,13.5,70,Peito/Triceps/Ombro
+2026-08-26,Supino Inclinado (Smith),Peito,1,8,30.0,70,Peito/Triceps/Ombro
+2026-08-26,Supino Inclinado (Smith),Peito,2,6,35.0,70,Peito/Triceps/Ombro
+2026-08-26,Tríceps Francês (Cabo),Braços,1,10,26.0,70,Peito/Triceps/Ombro
+2026-08-26,Tríceps Francês (Cabo),Braços,2,8,26.0,70,Peito/Triceps/Ombro
+2026-08-26,Tríceps Testa,Braços,1,8,26.0,70,Peito/Triceps/Ombro
+2026-08-26,Tríceps Testa,Braços,2,8,25.0,70,Peito/Triceps/Ombro
+2026-08-26,Elevação Lateral (Halteres),Ombro,1,11,12.0,70,Peito/Triceps/Ombro
+2026-08-26,Supino (Máquina),Peito,1,6,65.0,70,Peito/Triceps/Ombro
+2026-08-26,Supino (Máquina),Peito,2,7,62.5,70,Peito/Triceps/Ombro
+2026-08-28,Extensora (Máquina),Pernas,1,10,125.0,72,Lower
+2026-08-28,Extensora (Máquina),Pernas,2,6,125.5,72,Lower
+2026-08-28,Agachamento Hack,Pernas,1,12,140.0,72,Lower
+2026-08-28,Agachamento Hack,Pernas,2,9,140.0,72,Lower
+2026-08-28,Agachamento Hack,Pernas,3,7,140.0,72,Lower
+2026-08-28,Leg Press (Máquina),Pernas,1,7,200.0,72,Lower
+2026-08-28,Leg Press (Máquina),Pernas,2,8,200.0,72,Lower
+2026-08-28,Adutora,Pernas,1,11,95.0,72,Lower
+2026-08-28,Adutora,Pernas,2,9,102.5,72,Lower
+2026-08-28,Adutora,Pernas,3,7,105.0,72,Lower
+2026-08-28,Abdutora,Pernas,1,10,72.5,72,Lower
+2026-08-28,Abdutora,Pernas,2,12,57.5,72,Lower
+2026-08-28,Abdutora,Pernas,3,10,65.0,72,Lower
+2026-08-29,Puxada Frente (Cabo),Costas,1,12,82.0,65,Upper
+2026-08-29,Puxada Frente (Cabo),Costas,2,8,82.5,65,Upper
+2026-08-29,Puxada Frente (Cabo),Costas,3,6,82.5,65,Upper
+2026-08-29,Supino Inclinado (Halteres),Peito,1,8,30.0,65,Upper
+2026-08-29,Supino Inclinado (Halteres),Peito,2,6,35.0,65,Upper
+2026-08-29,Remada Baixa (Triângulo),Costas,1,7,59.0,65,Upper
+2026-08-29,Remada Baixa (Triângulo),Costas,2,7,59.0,65,Upper
+2026-08-29,Remada Alta (Halteres),Ombro,1,8,12.0,65,Upper
+2026-08-29,Remada Alta (Halteres),Ombro,2,7,12.0,65,Upper
+2026-08-29,Rosca Martelo (Máquina),Braços,1,9,27.5,65,Upper
+2026-08-31,Remada Articulada,Costas,1,7,50.0,56,Costas e bíceps
+2026-08-31,Remada Articulada,Costas,2,7,50.0,56,Costas e bíceps
+2026-08-31,Puxada Frente (Máquina),Costas,1,8,41.25,56,Costas e bíceps
+2026-08-31,Puxada Frente (Máquina),Costas,2,7,41.25,56,Costas e bíceps
+2026-08-31,Puxada Frente (Máquina),Costas,3,6,41.0,56,Costas e bíceps
+2026-08-31,Rosca Martelo (Máquina),Braços,1,9,25.0,56,Costas e bíceps
+2026-08-31,Rosca Martelo (Máquina),Braços,2,9,25.0,56,Costas e bíceps
+2026-08-31,Rosca Bayesiana (Cabo),Braços,1,9,12.5,56,Costas e bíceps
+2026-08-31,Rosca Bayesiana (Cabo),Braços,2,8,12.5,56,Costas e bíceps
+2026-09-01,Desenvolvimento (Máquina),Ombro,1,7,37.5,67,Peito/Triceps/Ombro
+2026-09-01,Desenvolvimento (Máquina),Ombro,2,7,37.5,67,Peito/Triceps/Ombro
+2026-09-01,Crossover,Peito,1,7,14.0,67,Peito/Triceps/Ombro
+2026-09-01,Crossover,Peito,2,7,14.5,67,Peito/Triceps/Ombro
+2026-09-01,Supino Inclinado (Smith),Peito,1,8,30.0,67,Peito/Triceps/Ombro
+2026-09-01,Supino Inclinado (Smith),Peito,2,6,35.0,67,Peito/Triceps/Ombro
+2026-09-01,Supino (Máquina),Peito,1,6,65.0,67,Peito/Triceps/Ombro
+2026-09-01,Supino (Máquina),Peito,2,7,62.5,67,Peito/Triceps/Ombro
