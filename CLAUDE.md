@@ -13,8 +13,8 @@ Quero **aprender enquanto o projeto evolui**: explique o que fizer e por quê, e
 ## Estado atual (17/12/2026)
 
 - Remoto: https://github.com/matheusramos20/fitbase-analise
-- Branches: `main` (Fases 1 e 2 mergeadas pelos PRs #1 e #2, merge commits); `dados-app` (dados do app, enviada,
-  PR aberto); `fase3-ml` (Fase 3, criada a partir da `dados-app` porque o PR dela ainda não tinha sido mergeado:
+- Branches: `main` (Fases 1 e 2 mergeadas pelos PRs #1 e #2, merge commits); `dados-app` (dados do app, enviada;
+  PR ainda não aberto em 17/12/2026); `fase3-ml` (Fase 3, criada a partir da `dados-app` porque o PR dela ainda não tinha sido mergeado:
   depois do merge, o PR da Fase 3 mostra só os commits dela).
 - Parte 1, meus treinos em PostgreSQL:
   - `data/workouts.csv` → `python -m src.carregar_dados` (upsert idempotente; `--recarregar` limpa tudo) →
