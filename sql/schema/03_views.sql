@@ -65,3 +65,22 @@ SELECT
 FROM series s
 JOIN exercicios e ON e.id = s.exercicio_id
 GROUP BY e.grupo_muscular;
+
+-- 1RM estimado (Fase 3): a carga máxima para uma única repetição, estimada pela fórmula de Epley:
+--   1RM = peso × (1 + repetições / 30).   Ex.: 100 kg × 8 reps ≈ 126,7 kg.
+-- Junta peso e repetições num número só: 100 kg × 10 conta mais que 100 kg × 6.
+-- Uma linha por exercício e treino. O FILTER limita o 1RM às séries de até 12 repetições,
+-- faixa em que a fórmula é confiável; peso_max considera todas as séries. Peso 0 (abdominais) fica de fora.
+-- As cargas seguem o padrão do projeto: peso por halter / por lado.
+CREATE OR REPLACE VIEW vw_1rm_estimado AS
+SELECT
+  exercicio,
+  grupo_muscular,
+  treino_id,
+  data,
+  COUNT(*)          AS series,
+  MAX(peso_kg)      AS peso_max,
+  ROUND(MAX(peso_kg * (1 + repeticoes / 30.0)) FILTER (WHERE repeticoes <= 12), 1) AS e1rm
+FROM vw_series_detalhadas
+WHERE peso_kg > 0
+GROUP BY exercicio, grupo_muscular, treino_id, data;

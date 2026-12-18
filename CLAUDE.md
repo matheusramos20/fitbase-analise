@@ -10,16 +10,20 @@ Este projeto é o meu principal portfólio para um processo de trainee em Tecnol
 que pede Python, SQL, análise de dados e valoriza ML, IA generativa e nuvem.
 Quero **aprender enquanto o projeto evolui**: explique o que fizer e por quê, em português.
 
-## Estado atual (16/12/2026)
+## Estado atual (17/12/2026)
 
 - Remoto: https://github.com/matheusramos20/fitbase-analise
-- Branches: `main` (Fase 1 incluída via PR #1, merge commit) e `fase2-banco` (Fase 2, criada a partir do
-  último commit da `analise-semanal`, que já está na `main`).
+- Branches: `main` (Fases 1 e 2 mergeadas pelos PRs #1 e #2, merge commits); `dados-app` (dados do app, enviada,
+  PR aberto); `fase3-ml` (Fase 3, criada a partir da `dados-app` porque o PR dela ainda não tinha sido mergeado:
+  depois do merge, o PR da Fase 3 mostra só os commits dela).
 - Parte 1, meus treinos em PostgreSQL:
   - `data/workouts.csv` → `python -m src.carregar_dados` (upsert idempotente; `--recarregar` limpa tudo) →
     tabelas `grupos_musculares`, `exercicios`, `treinos`, `series`
   - Schema em `sql/schema/` (`01_tabelas.sql`, `02_indices.sql`, `03_views.sql`), montado no Docker e executado na 1ª subida
-  - Views: `vw_series_detalhadas`, `vw_resumo_treino`, `vw_progressao_exercicio`, `vw_volume_por_grupo`
+  - Views: `vw_series_detalhadas`, `vw_resumo_treino`, `vw_progressao_exercicio`, `vw_volume_por_grupo`,
+    `vw_1rm_estimado` (Fase 3). Banco já existente: aplicar views novas com
+    `docker exec fitbase-postgres sh -c 'psql -U "$POSTGRES_USER" -d "$POSTGRES_DB" -f /docker-entrypoint-initdb.d/03_views.sql'`
+    (`docker compose exec -T` desta versão beta engole a saída).
   - `sql/consultas/01_basicas.sql`, `sql/consultas/02_analiticas.sql` e `notebooks/02_analise_treinos_sql.ipynb`: JOINs,
     subqueries, CTEs, ROW_NUMBER, RANK × DENSE_RANK, LAG + COALESCE, LEAD, NTILE, CASE, gráficos com seaborn/matplotlib
   - `notebooks/01_exploracao_treinos.ipynb`: exploração inicial do CSV com pandas
@@ -34,9 +38,17 @@ Quero **aprender enquanto o projeto evolui**: explique o que fizer e por quê, e
   - `data/mapa_exercicios_app.csv` traduz os exercícios do app. Os 7 que têm nome igual ao registro manual ganharam o
     equipamento no nome (ex.: "Extensora (Máquina)") porque as cargas não são comparáveis entre as fontes.
   - Grupos: Peito, Costas, Pernas, Ombro, Braços, Abdômen.
+  - `notebooks/05_1rm_e_previsao_carga.ipynb` + `src/features.py` (Fase 3): 1RM por Epley; regressão da próxima carga
+    (o baseline "repete a última" venceu: MAE 0,36 kg); classificação "a carga sobe?" com dois alvos: `sobe` (> atual,
+    AUC ~0,72, inflado por retornos depois de dias leves) e `progride` (> máx. das 3 últimas, AUC ~0,6, regra simples
+    `reps_top_min` empata com os modelos). Divisão temporal com corte em 2026-06-01 e teste de vazamento.
 - Parte 2, dataset público de academia:
   - `data/gym_members_exercise_tracking.csv` e `notebooks/03_wrangling_gym.ipynb` (Dias 8 a 12): outliers (IQR), correlações
     (duração × calorias ≈ 0,91), análise por tipo de treino, experiência e gordura corporal
+  - `notebooks/06_regressao_calorias.ipynb` (Fase 3): Pipelines + KFold; modelo físico kcal = duração × (a + b·BPM + c·idade)
+    por gênero (6 coeficientes, MAE ~21 kcal CV, 17,5 no teste) ≈ HistGradientBoosting (18) > Random Forest (34).
+    Dataset sintético: calorias geradas por fórmula (R² 0,99, peso não influencia). Tipo de treino e experiência não
+    mudam kcal/hora: as diferenças do notebook 03 vêm da duração (confusão).
 - `.env` usa as variáveis `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT`, `DB_NAME`, lidas por `src/db.py`
   (`get_connection()` / `get_engine()`). Os notebooks importam de `src` com `sys.path.append('..')`.
 - Banco do projeto: `docker compose up -d` sobe o PostgreSQL 16 na porta **5433** (o PostgreSQL 18 local do Windows usa a 5432).
@@ -47,11 +59,12 @@ Quero **aprender enquanto o projeto evolui**: explique o que fizer e por quê, e
 
 ## Problemas ainda abertos
 
-1. Testes dos notebooks: o `.venv` não tem nbconvert/nbclient; os notebooks foram executados por um ambiente temporário.
+1. Resolvido (17/12/2026): `nbclient` está no `.venv` e no requirements; os notebooks rodam com o kernel do próprio `.venv`.
 2. Soma dos dois lados (confirmado pelo Matheus para halteres e máquinas articuladas): `src/converter_app.py` divide por 2
    as séries a partir de `soma_desde` com peso acima de `soma_acima_kg` (colunas do mapa). Supino Inclinado (Halteres) 40 kg,
    Rosca Martelo 30, Remada Alta (Halteres) 18 (desde 06/04/2026); Puxada Frente (Máquina) 50 (desde 15/04/2026);
-   Remada Articulada 60 (desde 11/12/2025). 242 séries no total. Padrão do projeto: peso por halter / por lado.
+   Remada Articulada 60 (desde 11/12/2025); Rosca Bayesiana (Cabo) 15 (desde 30/06/2026, confirmado na Fase 3).
+   250 séries no total. Varredura "série com o dobro de outra na mesma sessão" não achou outros casos. Padrão do projeto: peso por halter / por lado.
    Rosca Martelo resolvida (Matheus, 17/12/2026): desde abril alternava halter de 16 kg e máquina (registrada como
    soma ~50 kg), com o mesmo nome no app. A coluna `exercicio_soma` do mapa manda as séries da soma para
    "Rosca Martelo (Máquina)"; as demais ficam em "Rosca Martelo (Halteres)". Sessão mista = erro na conversão.
@@ -68,11 +81,13 @@ Quero **aprender enquanto o projeto evolui**: explique o que fizer e por quê, e
   decisões de modelagem (CASCADE × RESTRICT, CHECK, UNIQUE), como rodar, estrutura, próximos passos
 - Depois: Pull Request de `analise-semanal` para `main`
 
-**Fase 2, banco (feita em 17/12/2026 na branch `fase2-banco`, aguardando revisão e commit):** grupos unificados
+**Fase 2, banco (feita em 17/12/2026, mergeada pelo PR #2):** grupos unificados
 (tabela `grupos_musculares` + FK pela chave natural), UNIQUE em series, CHECKs, índice em `series.exercicio_id`,
 4 views, carga com upsert, notebook 04 de desempenho.
-**Fase 3, ML:** estimativa de 1RM (Epley) e modelo baseline de previsão de carga; na Parte 2, regressão de calorias.
-**Fase 4, dashboard:** Streamlit e depois Power BI ligado ao PostgreSQL.
+**Fase 3, ML (feita em 17/12/2026 na branch `fase3-ml`, aguardando revisão e commit):** view `vw_1rm_estimado`,
+`src/features.py`, notebooks 05 e 06, scikit-learn e nbclient no requirements.
+**Fase 4, dashboard:** Streamlit e depois Power BI ligado ao PostgreSQL; incluir 1RM por exercício e o indicador
+"pronto para subir?" pela regra das repetições na carga máxima (reaproveitar `src/features.py`).
 **Fase 5 (opcional), IA generativa:** perguntas em português viram SQL, com usuário do banco só de leitura.
 
 ## Regras

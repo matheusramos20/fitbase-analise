@@ -2,8 +2,10 @@
 
 Análise de dados de treinos de academia em duas partes: **meus próprios treinos**, modelados e consultados em
 **PostgreSQL**, e um **dataset público** com 973 sessões de alunos de academia, tratado e explorado com **pandas**.
+Nas duas partes, modelos de **Machine Learning** com scikit-learn (Fase 3), sempre comparados com um baseline.
 
-**Stack:** Python 3.13 · pandas · SQLAlchemy · psycopg2 · PostgreSQL 16 (Docker) · matplotlib · seaborn · Jupyter
+**Stack:** Python 3.13 · pandas · SQLAlchemy · psycopg2 · PostgreSQL 16 (Docker) · scikit-learn · matplotlib ·
+seaborn · Jupyter
 
 ---
 
@@ -54,6 +56,11 @@ série, e não só a data. Para cada exercício afetado, o mapa tem um limite (`
 | Remada Alta (Halteres) | 18 kg | 06/04/2026 | 23 | 24 → 12 kg |
 | Puxada Frente (Máquina) | 50 kg | 15/04/2026 | 56 | 82 → 41 kg |
 | Remada Articulada | 60 kg | 11/12/2025 (desde o início) | 80 | 100 → 50 kg |
+| Rosca Bayesiana (Cabo) | 15 kg | 30/06/2026 | 8 | 25 → 12,5 kg |
+
+São 250 séries corrigidas no total. A Rosca Bayesiana apareceu na Fase 3: o 1RM estimado dela subia 127%, e a
+1ª série de cada sessão tinha exatamente o dobro das outras. Uma varredura em todos os exercícios ("alguma série
+com o dobro de outra na mesma sessão?") não achou outros casos.
 
 **Rosca Martelo: dois equipamentos com o mesmo nome no app.** A partir de abril, a Rosca Martelo foi feita às
 vezes com halteres de 16 kg e às vezes na máquina, sempre registrada no app como "Hammer Curl (Dumbbell)". As
@@ -84,12 +91,67 @@ colunas próprias e removidos numa cópia `gym_clean`), e criação de métricas
 
 **Resultados**
 - **A duração da sessão é o principal fator:** correlação de **0,91** com as calorias. Depois vêm a frequência
-  semanal (0,58) e o BPM médio (0,34). A idade quase não influencia.
+  semanal (0,58) e o BPM médio (0,34). Olhando o total de calorias, a idade quase não influencia; nas calorias
+  **por hora**, ela pesa (ver "Machine Learning").
 - **HIIT** tem a maior média de calorias, mas a diferença entre os tipos de treino é pequena: duração e
-  intensidade pesam mais.
+  intensidade pesam mais. A Fase 3 confirmou: as calorias por hora são praticamente iguais em todos os tipos.
 - **Os mais experientes têm menos gordura corporal.** Isso não acontece porque eles queimam calorias mais rápido,
   e sim porque fazem treinos mais longos e mantêm uma rotina mais constante.
 - *Limitação:* são correlações, não relações de causa e efeito.
+
+---
+
+## Machine Learning (Fase 3)
+
+Regra seguida nos dois notebooks: todo modelo é comparado com um **baseline** (uma regra simples, sem
+aprendizado). Um modelo que não vence o baseline não tem valor.
+
+### Meus treinos: 1RM estimado e previsão de carga (`notebooks/05_1rm_e_previsao_carga.ipynb`)
+
+- **1RM estimado** pela fórmula de Epley, `peso × (1 + reps/30)`, na view `vw_1rm_estimado` (séries de até 12
+  repetições). Junta peso e repetições num número só. **24 dos 29 exercícios** com 10+ sessões ficaram mais
+  fortes: Tríceps Francês +52%, Supino Inclinado com halteres +37%, Crucifixo na máquina +26%, Leg Press +25%.
+  **As remadas estagnaram** (Remada Articulada +0%, Remada Curvada −5%).
+- **Prever a carga da próxima sessão (regressão):** o baseline "repete a última carga" erra **0,36 kg** em média e
+  venceu Ridge (0,95 kg) e Random Forest (0,82 kg). A carga só muda em 21% das sessões; tentar antecipar
+  mudanças só acrescenta erro.
+- **Prever quando a carga sobe (classificação):** o sinal real é o número de repetições na carga máxima
+  (progressão dupla): com 5 repetições a carga sobe em 2% das vezes; com 10, em 27%.
+- **A definição do alvo pesou mais que o algoritmo.** Com o alvo "a próxima carga é maior que a atual", a
+  regressão logística chega a AUC 0,72 (validação cruzada temporal). Mas boa parte disso era prever a **volta**
+  ao peso normal depois de um dia mais leve. Contando só progressão de verdade (superar a maior carga das 3
+  últimas sessões), todos caem para AUC ~0,57–0,64, e uma **regra simples** com as repetições empata com os
+  modelos. É ela que vai para o dashboard.
+- **Cuidados contra vazamento de dados:** divisão temporal (treino até mai/2026, teste de jun a set), sem
+  embaralhar; linhas de treino cujo alvo cai no período de teste são descartadas; e um teste que confirma que
+  cortar o futuro não muda as features do passado. As features ficam em `src/features.py`.
+
+![1RM estimado](assets/1rm_estimado.png)
+![Chance de subir a carga](assets/chance_de_subir.png)
+
+### Dataset público: regressão de calorias (`notebooks/06_regressao_calorias.ipynb`)
+
+| Modelo | Erro médio (MAE, validação cruzada) | R² |
+|---|---|---|
+| Média (piso) | 212 kcal | 0,00 |
+| Linear, só duração | 89 kcal | 0,82 |
+| Linear, sessão + aluno (todas as colunas: igual) | 30 kcal | 0,98 |
+| Random Forest | 34 kcal | 0,97 |
+| HistGradientBoosting | 18 kcal | 0,99 |
+| **Modelo físico: duração × (BPM, idade), por gênero** | **21 kcal** | **0,99** |
+
+- Dividindo as calorias pela duração, o mecanismo aparece: **kcal/hora ≈ a + b·BPM médio − c·idade**, com
+  coeficientes diferentes para homens e mulheres. Um modelo com só **6 coeficientes**, construído a partir disso,
+  quase empata com o HistGradientBoosting e vence a Random Forest. No teste final (20% separados desde o início),
+  o modelo físico errou **17,5 kcal** (R² 0,994).
+- **Tipo de treino e experiência não mudam as calorias por hora.** O "HIIT queima mais" e o "nível 3 queima
+  mais" vinham da **duração** das sessões (variável de confusão): o nível 3 treina 1,76 h por sessão, contra
+  1,01 h do nível 1.
+- **Por que desconfiar de um R² de 0,99:** o dataset é sintético, e as calorias parecem ter sido geradas por uma
+  fórmula que o modelo reencontrou. Um sinal disso: o peso corporal não acrescenta nada ao modelo, o que não
+  faz sentido na fisiologia real. O modelo descreve este dataset, não o corpo humano.
+
+![Calorias: previsto × real](assets/calorias_previsto_real.png)
 
 ---
 
@@ -103,8 +165,10 @@ flowchart LR
     S[sql/schema/<br/>tabelas · índices · views] -->|1ª subida do container| B
     B -->|src/db.py · SQLAlchemy| C[notebooks/02_analise_treinos_sql]
     B --> H[notebooks/04_desempenho_indices]
+    B -->|src/features.py| M[notebooks/05_1rm_e_previsao_carga]
     A --> D[notebooks/01_exploracao_treinos]
     E[data/gym_members_exercise_tracking.csv] --> F[notebooks/03_wrangling_gym]
+    E --> N[notebooks/06_regressao_calorias]
     C --> G[assets/analise_treinos.png]
 ```
 
@@ -197,6 +261,7 @@ dashboards:
 | `vw_resumo_treino` | Por treino: séries, repetições, volume total e quartil de intensidade (`NTILE`) |
 | `vw_progressao_exercicio` | Carga máxima por exercício e data, comparada com o treino anterior (`LAG`) |
 | `vw_volume_por_grupo` | Volume total e ranking por grupo muscular (`RANK`) |
+| `vw_1rm_estimado` | Por exercício e treino: carga máxima e 1RM estimado por Epley (`MAX ... FILTER`) |
 
 ## Desempenho
 
@@ -242,6 +307,9 @@ python -m src.carregar_dados      # use --recarregar para apagar e carregar do z
 # Opcional: nova exportação do app? Salve em data/brutos/treinos_app.csv e converta antes da carga
 python -m src.converter_app
 
+# Banco criado antes de uma view nova? Os scripts de sql/schema/ só rodam na 1ª subida; aplique as views assim:
+docker exec fitbase-postgres sh -c 'psql -U "$POSTGRES_USER" -d "$POSTGRES_DB" -f /docker-entrypoint-initdb.d/03_views.sql'
+
 # 5. Abra os notebooks em notebooks/ (VS Code ou Jupyter) e rode de cima para baixo
 ```
 
@@ -266,12 +334,15 @@ fitbase-analise/
 ├── src/
 │   ├── db.py                      # conexão (lê o .env)
 │   ├── converter_app.py           # exportação do app → formato do workouts.csv
-│   └── carregar_dados.py          # CSV → PostgreSQL: upsert idempotente em transação única
+│   ├── carregar_dados.py          # CSV → PostgreSQL: upsert idempotente em transação única
+│   └── features.py                # features e alvos dos modelos de carga (Fase 3)
 ├── notebooks/
 │   ├── 01_exploracao_treinos.ipynb
 │   ├── 02_analise_treinos_sql.ipynb
 │   ├── 03_wrangling_gym.ipynb
-│   └── 04_desempenho_indices.ipynb # EXPLAIN ANALYZE com 1 milhão de linhas
+│   ├── 04_desempenho_indices.ipynb # EXPLAIN ANALYZE com 1 milhão de linhas
+│   ├── 05_1rm_e_previsao_carga.ipynb # 1RM, regressão e classificação da carga
+│   └── 06_regressao_calorias.ipynb # regressão de calorias (dataset público)
 ├── assets/                # imagens geradas pelos notebooks
 ├── docker-compose.yml
 ├── requirements.txt
@@ -280,7 +351,8 @@ fitbase-analise/
 
 ## Próximos passos
 
-1. **Machine Learning:** estimar a 1RM (fórmula de Epley) e criar um modelo baseline de previsão de carga.
-   Na Parte 2, uma regressão de calorias.
-2. **Dashboard:** Streamlit e depois Power BI, lendo as views do PostgreSQL.
+1. **Dashboard:** Streamlit e depois Power BI, lendo as views do PostgreSQL, com o 1RM por exercício e um
+   indicador "pronto para subir a carga?" baseado nas repetições na carga máxima.
+2. **Registrar esforço percebido (RPE)** nos treinos: provavelmente explica parte do que os modelos de carga
+   não capturam.
 3. **IA generativa:** perguntas em português viram SQL, com um usuário de banco só de leitura.
