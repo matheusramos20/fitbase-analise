@@ -10,11 +10,11 @@ Este projeto é o meu principal portfólio em Dados: mostra Python, SQL e análi
 ML, IA generativa e nuvem.
 Quero **aprender enquanto o projeto evolui**: explique o que fizer e por quê, em português.
 
-## Estado atual (17/12/2026)
+## Estado atual (21/12/2026)
 
 - Remoto: https://github.com/matheusramos20/fitbase-analise
-- Branches: `main` com as Fases 1, 2 e 3 e os dados do app (PRs #1 a #4, merge commits; os commits da `dados-app`
-  entraram pelo PR #3, da `fase3-ml`, que foi criada em cima dela). `fase4-dashboard` (Fase 4, a partir da `main`).
+- Branches: `main` com as Fases 1 a 4 e os dados do app (PRs #1 a #5, merge commits; os commits da `dados-app`
+  entraram pelo PR #3, da `fase3-ml`, que foi criada em cima dela). Próxima etapa: criar uma branch nova a partir da `main`.
   Para conferir merges, usar `git fetch` + `git log origin/main` (o `gh` não está instalado).
 - Parte 1, meus treinos em PostgreSQL:
   - `data/workouts.csv` → `python -m src.carregar_dados` (upsert idempotente; `--recarregar` limpa tudo) →
@@ -97,7 +97,7 @@ Quero **aprender enquanto o projeto evolui**: explique o que fizer e por quê, e
 4 views, carga com upsert, notebook 04 de desempenho.
 **Fase 3, ML (feita em 17/12/2026, mergeada pelos PRs #3 e #4):** view `vw_1rm_estimado`,
 `src/features.py`, notebooks 05 e 06, scikit-learn e nbclient no requirements.
-**Fase 4, dashboard (Streamlit feito em 17/12/2026 na branch `fase4-dashboard`, aguardando revisão e commit):**
+**Fase 4, dashboard (Streamlit e base do Power BI mergeados pelo PR #5 em 21/12/2026):**
 3 páginas, usuário só de leitura, `src/consultas.py`, streamlit e plotly no requirements. Power BI: views
 `04_views_bi.sql` e guia prontos em 20/12/2026, relatório a montar pelo Matheus. Depois: nuvem (PostgreSQL gerenciado +
 dashboard publicado).
