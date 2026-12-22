@@ -4,7 +4,8 @@ Análise de dados de treinos de academia em duas partes: **meus próprios treino
 **PostgreSQL**, e um **dataset público** com 973 sessões de alunos de academia, tratado e explorado com **pandas**.
 Nas duas partes, modelos de **Machine Learning** com scikit-learn (Fase 3), sempre comparados com um baseline.
 
-**Stack:** Python 3.13 · pandas · SQLAlchemy · psycopg2 · PostgreSQL 16 (Docker) · scikit-learn · matplotlib ·
+**Stack:** Python 3.13 · pandas · SQLAlchemy · psycopg2 · PostgreSQL 16 (Docker) · scikit-learn · Streamlit · Plotly ·
+matplotlib ·
 seaborn · Jupyter
 
 ---
@@ -155,6 +156,41 @@ aprendizado). Um modelo que não vence o baseline não tem valor.
 
 ---
 
+## Dashboard (Fase 4)
+
+Um app em **Streamlit** (`dashboard/`), com gráficos interativos em **Plotly**, que lê as views do PostgreSQL:
+
+| Página | O que mostra |
+|---|---|
+| **Visão geral** | Treinos por semana, duração média, séries por treino, maior pausa; treinos por mês e volume mensal por grupo muscular |
+| **Progressão** | Para o exercício escolhido: 1RM estimado de cada sessão, média móvel e carga máxima; variação desde o início |
+| **Pronto para subir?** | A última sessão de cada exercício ativo e um sinal (subir / quase lá / manter) pela regra das repetições na carga máxima, com o limite ajustável |
+
+**Decisões:**
+- **Usuário só de leitura** (`fit_leitura`), criado por `src/criar_usuario_leitura.py`: faz `SELECT` apenas nas
+  views (não enxerga as tabelas), toda transação dele é somente leitura, e ele não cria nem apaga nada. É o
+  **princípio do menor privilégio**: um painel que só mostra dados não deve poder alterá-los. A senha fica no `.env`.
+- **Consultas fora da tela:** `src/consultas.py` devolve DataFrames prontos e não depende do Streamlit, então pode
+  ser testado e reaproveitado (notebooks, Fase 5). O dashboard só desenha.
+- **Cache:** a conexão é criada uma vez (`st.cache_resource`) e o resultado de cada consulta fica guardado por
+  10 minutos (`st.cache_data`): trocar de página não vai ao banco de novo.
+- **Regra simples no lugar de modelo:** o sinal "pronto para subir?" usa a regra que, no notebook 05, se saiu
+  tão bem quanto os modelos e é fácil de explicar. O painel avisa que é um guia, não uma previsão.
+
+![Dashboard: visão geral](assets/dashboard_visao_geral.jpg)
+![Dashboard: progressão](assets/dashboard_progressao.jpg)
+![Dashboard: pronto para subir?](assets/dashboard_pronto_para_subir.jpg)
+
+### Power BI
+
+O mesmo banco também alimenta um relatório no **Power BI Desktop**, com o mesmo usuário só de leitura. Para ele
+há três views em **modelo estrela** (`sql/schema/04_views_bi.sql`): a fato `vw_bi_series` (uma linha por série,
+com volume e 1RM de Epley) e as dimensões `vw_bi_treinos` e `vw_bi_exercicios`. O calendário e as medidas
+(treinos por semana, volume contra o mês anterior com `CALCULATE` + `DATEADD`) ficam em DAX. O passo a passo
+completo, com os números para conferir, está em [`powerbi/GUIA_POWER_BI.md`](powerbi/GUIA_POWER_BI.md).
+
+---
+
 ## Arquitetura
 
 ```mermaid
@@ -170,6 +206,7 @@ flowchart LR
     E[data/gym_members_exercise_tracking.csv] --> F[notebooks/03_wrangling_gym]
     E --> N[notebooks/06_regressao_calorias]
     C --> G[assets/analise_treinos.png]
+    B -->|usuário só de leitura<br/>src/consultas.py| P[dashboard/ · Streamlit]
 ```
 
 ## Modelo de dados
@@ -252,8 +289,8 @@ erDiagram
 
 ## Views
 
-Consultas salvas no banco (`sql/schema/03_views.sql`), usadas como tabelas pelos notebooks e, depois, pelos
-dashboards:
+Consultas salvas no banco (`sql/schema/03_views.sql` e `04_views_bi.sql`), usadas como tabelas pelos notebooks
+e pelos dashboards:
 
 | View | O que entrega |
 |---|---|
@@ -262,6 +299,7 @@ dashboards:
 | `vw_progressao_exercicio` | Carga máxima por exercício e data, comparada com o treino anterior (`LAG`) |
 | `vw_volume_por_grupo` | Volume total e ranking por grupo muscular (`RANK`) |
 | `vw_1rm_estimado` | Por exercício e treino: carga máxima e 1RM estimado por Epley (`MAX ... FILTER`) |
+| `vw_bi_series`, `vw_bi_treinos`, `vw_bi_exercicios` | Modelo estrela para o Power BI: fato de séries e dimensões de treino e exercício |
 
 ## Desempenho
 
@@ -309,8 +347,13 @@ python -m src.converter_app
 
 # Banco criado antes de uma view nova? Os scripts de sql/schema/ só rodam na 1ª subida; aplique as views assim:
 docker exec fitbase-postgres sh -c 'psql -U "$POSTGRES_USER" -d "$POSTGRES_DB" -f /docker-entrypoint-initdb.d/03_views.sql'
+docker exec fitbase-postgres sh -c 'psql -U "$POSTGRES_USER" -d "$POSTGRES_DB" -f /docker-entrypoint-initdb.d/04_views_bi.sql'
 
 # 5. Abra os notebooks em notebooks/ (VS Code ou Jupyter) e rode de cima para baixo
+
+# 6. Dashboard: crie o usuário só de leitura (rode de novo se criar uma view nova) e abra o app
+python -m src.criar_usuario_leitura
+streamlit run dashboard/app.py    # abre em http://localhost:8501
 ```
 
 ## Estrutura
@@ -327,7 +370,8 @@ fitbase-analise/
 │   ├── schema/                    # roda sozinho na criação do banco (Docker), em ordem
 │   │   ├── 01_tabelas.sql         # tabelas, FKs, CHECKs, UNIQUEs
 │   │   ├── 02_indices.sql         # índices
-│   │   └── 03_views.sql           # views
+│   │   ├── 03_views.sql           # views
+│   │   └── 04_views_bi.sql        # views em modelo estrela para o Power BI
 │   └── consultas/                 # SQLs de estudo, para rodar à mão
 │       ├── 01_basicas.sql         # contagens, máximos, JOINs simples
 │       └── 02_analiticas.sql      # CTEs e funções de janela
@@ -335,7 +379,15 @@ fitbase-analise/
 │   ├── db.py                      # conexão (lê o .env)
 │   ├── converter_app.py           # exportação do app → formato do workouts.csv
 │   ├── carregar_dados.py          # CSV → PostgreSQL: upsert idempotente em transação única
-│   └── features.py                # features e alvos dos modelos de carga (Fase 3)
+│   ├── features.py                # features e alvos dos modelos de carga (Fase 3)
+│   ├── consultas.py               # consultas do dashboard (só views)
+│   └── criar_usuario_leitura.py   # cria o usuário só de leitura do banco
+├── dashboard/
+│   ├── app.py                     # entrada do Streamlit: páginas e menu
+│   ├── dados.py                   # cache, cores e formatação em português
+│   └── paginas/                   # visão geral, progressão, pronto para subir
+├── powerbi/
+│   └── GUIA_POWER_BI.md           # passo a passo do relatório no Power BI
 ├── notebooks/
 │   ├── 01_exploracao_treinos.ipynb
 │   ├── 02_analise_treinos_sql.ipynb
@@ -343,7 +395,7 @@ fitbase-analise/
 │   ├── 04_desempenho_indices.ipynb # EXPLAIN ANALYZE com 1 milhão de linhas
 │   ├── 05_1rm_e_previsao_carga.ipynb # 1RM, regressão e classificação da carga
 │   └── 06_regressao_calorias.ipynb # regressão de calorias (dataset público)
-├── assets/                # imagens geradas pelos notebooks
+├── assets/                # imagens dos notebooks e telas do dashboard
 ├── docker-compose.yml
 ├── requirements.txt
 └── .env.example
@@ -351,8 +403,8 @@ fitbase-analise/
 
 ## Próximos passos
 
-1. **Dashboard:** Streamlit e depois Power BI, lendo as views do PostgreSQL, com o 1RM por exercício e um
-   indicador "pronto para subir a carga?" baseado nas repetições na carga máxima.
-2. **Registrar esforço percebido (RPE)** nos treinos: provavelmente explica parte do que os modelos de carga
+1. **Montar o relatório do Power BI** seguindo o guia e publicar os prints aqui.
+2. **Nuvem:** banco num PostgreSQL gerenciado e o dashboard publicado, com um link público.
+3. **Registrar esforço percebido (RPE)** nos treinos: provavelmente explica parte do que os modelos de carga
    não capturam.
-3. **IA generativa:** perguntas em português viram SQL, com um usuário de banco só de leitura.
+4. **IA generativa:** perguntas em português viram SQL, executadas com o usuário só de leitura.

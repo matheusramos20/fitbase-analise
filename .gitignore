@@ -7,3 +7,6 @@ __pycache__/
 # Exportações brutas do app de treino: têm o horário de cada sessão (rotina pessoal).
 # Vai para o Git só a versão convertida (data/workouts_app.csv), sem horários.
 data/brutos/
+
+# Configuração local do Claude Code (aponta para arquivos temporários da máquina)
+.claude/launch.json
