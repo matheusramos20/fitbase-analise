@@ -6,22 +6,23 @@ Leia antes de mexer no projeto.
 ## Quem sou e por que este projeto existe
 
 Sou o Matheus, formado em Ciência da Computação (IESB, 2024), hoje em suporte de TI e migrando para Dados.
-Este projeto é o meu principal portfólio para um processo de trainee em Tecnologia/Dados (início abr/2027),
-que pede Python, SQL, análise de dados e valoriza ML, IA generativa e nuvem.
+Este projeto é o meu principal portfólio em Dados: mostra Python, SQL e análise de dados, e avança para
+ML, IA generativa e nuvem.
 Quero **aprender enquanto o projeto evolui**: explique o que fizer e por quê, em português.
 
 ## Estado atual (17/12/2026)
 
 - Remoto: https://github.com/matheusramos20/fitbase-analise
-- Branches: `main` (Fases 1 e 2 mergeadas pelos PRs #1 e #2, merge commits); `dados-app` (dados do app, enviada;
-  PR ainda não aberto em 17/12/2026); `fase3-ml` (Fase 3, criada a partir da `dados-app` porque o PR dela ainda não tinha sido mergeado:
-  depois do merge, o PR da Fase 3 mostra só os commits dela).
+- Branches: `main` com as Fases 1, 2 e 3 e os dados do app (PRs #1 a #4, merge commits; os commits da `dados-app`
+  entraram pelo PR #3, da `fase3-ml`, que foi criada em cima dela). `fase4-dashboard` (Fase 4, a partir da `main`).
+  Para conferir merges, usar `git fetch` + `git log origin/main` (o `gh` não está instalado).
 - Parte 1, meus treinos em PostgreSQL:
   - `data/workouts.csv` → `python -m src.carregar_dados` (upsert idempotente; `--recarregar` limpa tudo) →
     tabelas `grupos_musculares`, `exercicios`, `treinos`, `series`
-  - Schema em `sql/schema/` (`01_tabelas.sql`, `02_indices.sql`, `03_views.sql`), montado no Docker e executado na 1ª subida
+  - Schema em `sql/schema/` (`01_tabelas.sql`, `02_indices.sql`, `03_views.sql`, `04_views_bi.sql`), montado no Docker e executado na 1ª subida
   - Views: `vw_series_detalhadas`, `vw_resumo_treino`, `vw_progressao_exercicio`, `vw_volume_por_grupo`,
-    `vw_1rm_estimado` (Fase 3). Banco já existente: aplicar views novas com
+    `vw_1rm_estimado` (Fase 3); para o Power BI, em modelo estrela: `vw_bi_series` (fato), `vw_bi_treinos`, `vw_bi_exercicios`.
+    Banco já existente: aplicar views novas (trocar o arquivo para `04_views_bi.sql`) com
     `docker exec fitbase-postgres sh -c 'psql -U "$POSTGRES_USER" -d "$POSTGRES_DB" -f /docker-entrypoint-initdb.d/03_views.sql'`
     (`docker compose exec -T` desta versão beta engole a saída).
   - `sql/consultas/01_basicas.sql`, `sql/consultas/02_analiticas.sql` e `notebooks/02_analise_treinos_sql.ipynb`: JOINs,
@@ -50,12 +51,22 @@ Quero **aprender enquanto o projeto evolui**: explique o que fizer e por quê, e
     Dataset sintético: calorias geradas por fórmula (R² 0,99, peso não influencia). Tipo de treino e experiência não
     mudam kcal/hora: as diferenças do notebook 03 vêm da duração (confusão).
 - `.env` usa as variáveis `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT`, `DB_NAME`, lidas por `src/db.py`
-  (`get_connection()` / `get_engine()`). Os notebooks importam de `src` com `sys.path.append('..')`.
+  (`get_connection()` / `get_engine()`), e `DB_READ_USER` / `DB_READ_PASSWORD` do usuário só de leitura
+  (`get_engine_leitura()`, usado pelo dashboard). Os notebooks importam de `src` com `sys.path.append('..')`.
 - Banco do projeto: `docker compose up -d` sobe o PostgreSQL 16 na porta **5433** (o PostgreSQL 18 local do Windows usa a 5432).
 - Recriar o banco: o Docker Compose instalado (2.0.0-beta) **ignora o `-v`** de `docker compose down -v`. Usar
   `docker compose down` e depois `docker volume rm fitbase-project_fitbase_dados`, e então `up -d` e a carga.
 - Senha do `fituser` já foi trocada (17/12/2026), por uma senha aleatória que só está no `.env`. A senha antiga continua no
   histórico do Git, mas não funciona mais.
+
+- Dashboard (Fase 4): `streamlit run dashboard/app.py` (porta 8501). `dashboard/app.py` (st.navigation), `dashboard/dados.py`
+  (cache, cores por grupo, meses e números em português), `dashboard/paginas/` (visão geral, progressão, pronto para subir).
+  Consultas em `src/consultas.py` (sem Streamlit). Usuário `fit_leitura` criado por `python -m src.criar_usuario_leitura`:
+  SELECT só nas views `vw_*`, `default_transaction_read_only = on`; rodar de novo ao criar view nova.
+  O Streamlit não recarrega módulos auxiliares (`dados.py`) ao salvar: reiniciar o servidor depois de mudar eles.
+- Power BI (Fase 4): o Matheus monta seguindo `powerbi/GUIA_POWER_BI.md` (conexão `localhost:5433` com `fit_leitura`,
+  modo Importar, calendário e medidas em DAX, números de conferência). O `.pbix` vai para `powerbi/fitbase.pbix`.
+  Power BI Desktop ainda não instalado em 20/12/2026. O Docker Desktop precisa estar aberto (o banco cai quando ele fecha).
 
 ## Problemas ainda abertos
 
@@ -84,10 +95,12 @@ Quero **aprender enquanto o projeto evolui**: explique o que fizer e por quê, e
 **Fase 2, banco (feita em 17/12/2026, mergeada pelo PR #2):** grupos unificados
 (tabela `grupos_musculares` + FK pela chave natural), UNIQUE em series, CHECKs, índice em `series.exercicio_id`,
 4 views, carga com upsert, notebook 04 de desempenho.
-**Fase 3, ML (feita em 17/12/2026 na branch `fase3-ml`, aguardando revisão e commit):** view `vw_1rm_estimado`,
+**Fase 3, ML (feita em 17/12/2026, mergeada pelos PRs #3 e #4):** view `vw_1rm_estimado`,
 `src/features.py`, notebooks 05 e 06, scikit-learn e nbclient no requirements.
-**Fase 4, dashboard:** Streamlit e depois Power BI ligado ao PostgreSQL; incluir 1RM por exercício e o indicador
-"pronto para subir?" pela regra das repetições na carga máxima (reaproveitar `src/features.py`).
+**Fase 4, dashboard (Streamlit feito em 17/12/2026 na branch `fase4-dashboard`, aguardando revisão e commit):**
+3 páginas, usuário só de leitura, `src/consultas.py`, streamlit e plotly no requirements. Power BI: views
+`04_views_bi.sql` e guia prontos em 20/12/2026, relatório a montar pelo Matheus. Depois: nuvem (PostgreSQL gerenciado +
+dashboard publicado).
 **Fase 5 (opcional), IA generativa:** perguntas em português viram SQL, com usuário do banco só de leitura.
 
 ## Regras
