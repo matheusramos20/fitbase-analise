@@ -4,9 +4,8 @@ Análise de dados de treinos de academia em duas partes: **meus próprios treino
 **PostgreSQL**, e um **dataset público** com 973 sessões de alunos de academia, tratado e explorado com **pandas**.
 Nas duas partes, modelos de **Machine Learning** com scikit-learn (Fase 3), sempre comparados com um baseline.
 
-**Stack:** Python 3.13 · pandas · SQLAlchemy · psycopg2 · PostgreSQL 16 (Docker) · scikit-learn · Streamlit · Plotly ·
-matplotlib ·
-seaborn · Jupyter
+**Stack:** Python 3.13 · pandas · SQLAlchemy · psycopg2 · PostgreSQL 16 (Docker e Neon) · scikit-learn · Streamlit ·
+Plotly · Power BI · matplotlib · seaborn · Jupyter
 
 ---
 
@@ -189,6 +188,22 @@ com volume e 1RM de Epley) e as dimensões `vw_bi_treinos` e `vw_bi_exercicios`.
 (treinos por semana, volume contra o mês anterior com `CALCULATE` + `DATEADD`) ficam em DAX. O passo a passo
 completo, com os números para conferir, está em [`powerbi/GUIA_POWER_BI.md`](powerbi/GUIA_POWER_BI.md).
 
+### Na nuvem
+
+O dashboard pode ser publicado com um link público: banco num **PostgreSQL gerenciado (Neon)** e app no
+**Streamlit Community Cloud**, os dois no plano gratuito. O código é o mesmo do ambiente local; só mudam as
+variáveis de ambiente:
+
+- `src/db.py` lê `DB_SSLMODE` (o Neon exige SSL) e `FITBASE_ENV`, que escolhe outro arquivo de credenciais
+  (`.env.nuvem`) para rodar os scripts contra a nuvem sem mexer no `.env` local.
+- `src/criar_schema.py` monta o banco vazio (no Docker isso acontece sozinho na 1ª subida), com uma trava que
+  impede apagar um banco que já tem dados.
+- O app público recebe só o **usuário só de leitura**, pelos *secrets* do Streamlit, que viram variáveis de
+  ambiente. A senha que grava dados nunca sai do computador.
+- `dashboard/requirements.txt` tem só as 7 bibliotecas do app, para o deploy ser rápido.
+
+Passo a passo em [`nuvem/GUIA_NUVEM.md`](nuvem/GUIA_NUVEM.md).
+
 ---
 
 ## Arquitetura
@@ -207,6 +222,9 @@ flowchart LR
     E --> N[notebooks/06_regressao_calorias]
     C --> G[assets/analise_treinos.png]
     B -->|usuário só de leitura<br/>src/consultas.py| P[dashboard/ · Streamlit]
+    B -->|views vw_bi_*| Q[Power BI]
+    B -.->|src/criar_schema.py + carga<br/>FITBASE_ENV=.env.nuvem| NE[(Neon<br/>PostgreSQL gerenciado)]
+    NE -->|só leitura · SSL| SC[Streamlit Community Cloud<br/>link público]
 ```
 
 ## Modelo de dados
@@ -354,6 +372,8 @@ docker exec fitbase-postgres sh -c 'psql -U "$POSTGRES_USER" -d "$POSTGRES_DB" -
 # 6. Dashboard: crie o usuário só de leitura (rode de novo se criar uma view nova) e abra o app
 python -m src.criar_usuario_leitura
 streamlit run dashboard/app.py    # abre em http://localhost:8501
+
+# 7. Opcional, nuvem (Neon + Streamlit Community Cloud): ver nuvem/GUIA_NUVEM.md
 ```
 
 ## Estrutura
@@ -381,13 +401,17 @@ fitbase-analise/
 │   ├── carregar_dados.py          # CSV → PostgreSQL: upsert idempotente em transação única
 │   ├── features.py                # features e alvos dos modelos de carga (Fase 3)
 │   ├── consultas.py               # consultas do dashboard (só views)
-│   └── criar_usuario_leitura.py   # cria o usuário só de leitura do banco
+│   ├── criar_usuario_leitura.py   # cria o usuário só de leitura do banco
+│   └── criar_schema.py            # monta o schema num banco vazio (nuvem)
 ├── dashboard/
 │   ├── app.py                     # entrada do Streamlit: páginas e menu
 │   ├── dados.py                   # cache, cores e formatação em português
-│   └── paginas/                   # visão geral, progressão, pronto para subir
+│   ├── paginas/                   # visão geral, progressão, pronto para subir
+│   └── requirements.txt           # dependências só do app (usadas no deploy)
 ├── powerbi/
 │   └── GUIA_POWER_BI.md           # passo a passo do relatório no Power BI
+├── nuvem/
+│   └── GUIA_NUVEM.md              # passo a passo do deploy (Neon + Streamlit Community Cloud)
 ├── notebooks/
 │   ├── 01_exploracao_treinos.ipynb
 │   ├── 02_analise_treinos_sql.ipynb
@@ -404,7 +428,8 @@ fitbase-analise/
 ## Próximos passos
 
 1. **Montar o relatório do Power BI** seguindo o guia e publicar os prints aqui.
-2. **Nuvem:** banco num PostgreSQL gerenciado e o dashboard publicado, com um link público.
+2. **Publicar na nuvem** seguindo o guia e colocar o link do dashboard no topo deste README.
+   Depois: agendar a atualização dos dados (ex.: GitHub Actions).
 3. **Registrar esforço percebido (RPE)** nos treinos: provavelmente explica parte do que os modelos de carga
    não capturam.
 4. **IA generativa:** perguntas em português viram SQL, executadas com o usuário só de leitura.

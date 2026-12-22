@@ -53,6 +53,8 @@ Quero **aprender enquanto o projeto evolui**: explique o que fizer e por quê, e
 - `.env` usa as variáveis `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT`, `DB_NAME`, lidas por `src/db.py`
   (`get_connection()` / `get_engine()`), e `DB_READ_USER` / `DB_READ_PASSWORD` do usuário só de leitura
   (`get_engine_leitura()`, usado pelo dashboard). Os notebooks importam de `src` com `sys.path.append('..')`.
+  `DB_SSLMODE` (opcional, `require` no Neon) e `FITBASE_ENV` (escolhe outro arquivo, ex.: `.env.nuvem`; variáveis já
+  definidas no ambiente têm prioridade, que é como o Streamlit Cloud entrega os secrets). `.env.*` está no .gitignore.
 - Banco do projeto: `docker compose up -d` sobe o PostgreSQL 16 na porta **5433** (o PostgreSQL 18 local do Windows usa a 5432).
 - Recriar o banco: o Docker Compose instalado (2.0.0-beta) **ignora o `-v`** de `docker compose down -v`. Usar
   `docker compose down` e depois `docker volume rm fitbase-project_fitbase_dados`, e então `up -d` e a carga.
@@ -67,6 +69,10 @@ Quero **aprender enquanto o projeto evolui**: explique o que fizer e por quê, e
 - Power BI (Fase 4): o Matheus monta seguindo `powerbi/GUIA_POWER_BI.md` (conexão `localhost:5433` com `fit_leitura`,
   modo Importar, calendário e medidas em DAX, números de conferência). O `.pbix` vai para `powerbi/fitbase.pbix`.
   Power BI Desktop ainda não instalado em 20/12/2026. O Docker Desktop precisa estar aberto (o banco cai quando ele fecha).
+- Nuvem (Fase 4, branch `fase4-nuvem`): guia em `nuvem/GUIA_NUVEM.md`. Neon (PostgreSQL 16, região EUA, banco `neondb`,
+  conexão direta) + Streamlit Community Cloud (`dashboard/app.py`, Python 3.13, deps em `dashboard/requirements.txt`,
+  secrets só com DB_READ_* + host/porta/banco + `DB_SSLMODE`). `python -m src.criar_schema` monta um banco vazio
+  (trava se já houver séries; `--recriar` apaga). Contas no Neon e no Streamlit Cloud: o Matheus cria.
 
 ## Problemas ainda abertos
 
@@ -99,8 +105,8 @@ Quero **aprender enquanto o projeto evolui**: explique o que fizer e por quê, e
 `src/features.py`, notebooks 05 e 06, scikit-learn e nbclient no requirements.
 **Fase 4, dashboard (Streamlit e base do Power BI mergeados pelo PR #5 em 21/12/2026):**
 3 páginas, usuário só de leitura, `src/consultas.py`, streamlit e plotly no requirements. Power BI: views
-`04_views_bi.sql` e guia prontos em 20/12/2026, relatório a montar pelo Matheus. Depois: nuvem (PostgreSQL gerenciado +
-dashboard publicado).
+`04_views_bi.sql` e guia prontos em 20/12/2026, relatório a montar pelo Matheus. Nuvem: código e guia prontos em
+21/12/2026 na branch `fase4-nuvem` (testados num banco vazio local), deploy a fazer pelo Matheus.
 **Fase 5 (opcional), IA generativa:** perguntas em português viram SQL, com usuário do banco só de leitura.
 
 ## Regras

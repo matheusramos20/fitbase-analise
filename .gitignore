@@ -1,4 +1,7 @@
 .env
+# Credenciais de outros bancos (ex.: .env.nuvem). O .env.example é a exceção, vai para o Git.
+.env.*
+!.env.example
 .venv/
 __pycache__/
 *.pyc
